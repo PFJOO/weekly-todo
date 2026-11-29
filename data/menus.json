@@ -796,129 +796,6 @@
       ]
     },
     {
-      "id": "twosome",
-      "name": "투썸플레이스",
-      "site": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-      "mode": "official",
-      "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
-      "status": "error",
-      "error": "HTTP 403 (https://mo.twosome.co.kr/mn/menuInfoListAjax.json)",
-      "checkedAt": "2026-11-28T19:45:10.039Z",
-      "lastOk": "2026-11-26T07:44:23.423Z",
-      "items": [
-        {
-          "key": "ts-10193884",
-          "name": "솔티드 카라멜 라떼",
-          "en": "Salted Caramel Latte",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/10193884_01_01_20260921043831.jpg?width=600&height=600&q=100",
-          "category": "커피/음료 · 커피",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        },
-        {
-          "key": "ts-10303195",
-          "name": "자바칩 프라페",
-          "en": "Java Chip Frappe",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/10303195_01_01_20260921045843.jpg?width=600&height=600&q=100",
-          "category": "커피/음료 · 음료",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        },
-        {
-          "key": "ts-10201921",
-          "name": "윈터 뱅쇼",
-          "en": "Winter Vin Chaud",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/10201921_01_01_20261008111815.jpg?width=600&height=600&q=100",
-          "category": "커피/음료 · 티/티라떼",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        },
-        {
-          "key": "ts-10201922",
-          "name": "뱅쇼 로우 슈거",
-          "en": "Vin Chaud Low Sugar",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/10201922_01_01_20261020035203.jpg?width=600&height=600&q=100",
-          "category": "커피/음료 · 티/티라떼",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        },
-        {
-          "key": "ts-30702597",
-          "name": "크림탑 스초생(크초생)",
-          "en": "Cream Top Strawberry Chocolate Cream Cake",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702597_01_01_20261112080246.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        },
-        {
-          "key": "ts-30702612",
-          "name": "패딩 베어",
-          "en": "Puffer Bear",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702612_01_01_20261027120412.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        },
-        {
-          "key": "ts-30702615",
-          "name": "윈터 딥 쇼콜라",
-          "en": "Winter Deep Chocolat",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702615_01_01_20261027013418.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        },
-        {
-          "key": "ts-30702616",
-          "name": "화이트 스노우 생크림",
-          "en": "White Snow Fresh Cream Cake",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702616_01_01_20261027014230.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        },
-        {
-          "key": "ts-30702430",
-          "name": "브라우니 루돌프",
-          "en": "Brownie Rudolph",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702430_01_01_20261027014343.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        },
-        {
-          "key": "ts-30702157",
-          "name": "스트로베리 요거트 트리",
-          "en": "Strawberry Yogurt Tree",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702157_01_01_20261027014406.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        }
-      ]
-    },
-    {
       "id": "paik",
       "name": "빽다방",
       "site": "https://paikdabang.com/menu/menu_new/",
@@ -1174,16 +1051,6 @@
       ]
     },
     {
-      "id": "hollys",
-      "name": "할리스",
-      "site": "https://www.hollys.co.kr/menu/signature.do",
-      "mode": "unsupported",
-      "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
-      "status": "unsupported",
-      "checkedAt": "2026-11-28T19:45:10.039Z",
-      "items": []
-    },
-    {
       "id": "compose",
       "name": "컴포즈커피",
       "site": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
@@ -1327,6 +1194,139 @@
           "firstSeen": null
         }
       ]
+    },
+    {
+      "id": "twosome",
+      "name": "투썸플레이스",
+      "site": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+      "mode": "official",
+      "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
+      "status": "error",
+      "error": "HTTP 403 (https://mo.twosome.co.kr/mn/menuInfoListAjax.json)",
+      "checkedAt": "2026-11-28T19:45:10.039Z",
+      "lastOk": "2026-11-26T07:44:23.423Z",
+      "items": [
+        {
+          "key": "ts-10193884",
+          "name": "솔티드 카라멜 라떼",
+          "en": "Salted Caramel Latte",
+          "desc": "",
+          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/10193884_01_01_20260921043831.jpg?width=600&height=600&q=100",
+          "category": "커피/음료 · 커피",
+          "released": null,
+          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+          "firstSeen": null
+        },
+        {
+          "key": "ts-10303195",
+          "name": "자바칩 프라페",
+          "en": "Java Chip Frappe",
+          "desc": "",
+          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/10303195_01_01_20260921045843.jpg?width=600&height=600&q=100",
+          "category": "커피/음료 · 음료",
+          "released": null,
+          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+          "firstSeen": null
+        },
+        {
+          "key": "ts-10201921",
+          "name": "윈터 뱅쇼",
+          "en": "Winter Vin Chaud",
+          "desc": "",
+          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/10201921_01_01_20261008111815.jpg?width=600&height=600&q=100",
+          "category": "커피/음료 · 티/티라떼",
+          "released": null,
+          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+          "firstSeen": null
+        },
+        {
+          "key": "ts-10201922",
+          "name": "뱅쇼 로우 슈거",
+          "en": "Vin Chaud Low Sugar",
+          "desc": "",
+          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/10201922_01_01_20261020035203.jpg?width=600&height=600&q=100",
+          "category": "커피/음료 · 티/티라떼",
+          "released": null,
+          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+          "firstSeen": null
+        },
+        {
+          "key": "ts-30702597",
+          "name": "크림탑 스초생(크초생)",
+          "en": "Cream Top Strawberry Chocolate Cream Cake",
+          "desc": "",
+          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702597_01_01_20261112080246.jpg?width=600&height=600&q=100",
+          "category": "홀케이크 · 홀케이크",
+          "released": null,
+          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+          "firstSeen": null
+        },
+        {
+          "key": "ts-30702612",
+          "name": "패딩 베어",
+          "en": "Puffer Bear",
+          "desc": "",
+          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702612_01_01_20261027120412.jpg?width=600&height=600&q=100",
+          "category": "홀케이크 · 홀케이크",
+          "released": null,
+          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+          "firstSeen": null
+        },
+        {
+          "key": "ts-30702615",
+          "name": "윈터 딥 쇼콜라",
+          "en": "Winter Deep Chocolat",
+          "desc": "",
+          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702615_01_01_20261027013418.jpg?width=600&height=600&q=100",
+          "category": "홀케이크 · 홀케이크",
+          "released": null,
+          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+          "firstSeen": null
+        },
+        {
+          "key": "ts-30702616",
+          "name": "화이트 스노우 생크림",
+          "en": "White Snow Fresh Cream Cake",
+          "desc": "",
+          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702616_01_01_20261027014230.jpg?width=600&height=600&q=100",
+          "category": "홀케이크 · 홀케이크",
+          "released": null,
+          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+          "firstSeen": null
+        },
+        {
+          "key": "ts-30702430",
+          "name": "브라우니 루돌프",
+          "en": "Brownie Rudolph",
+          "desc": "",
+          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702430_01_01_20261027014343.jpg?width=600&height=600&q=100",
+          "category": "홀케이크 · 홀케이크",
+          "released": null,
+          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+          "firstSeen": null
+        },
+        {
+          "key": "ts-30702157",
+          "name": "스트로베리 요거트 트리",
+          "en": "Strawberry Yogurt Tree",
+          "desc": "",
+          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702157_01_01_20261027014406.jpg?width=600&height=600&q=100",
+          "category": "홀케이크 · 홀케이크",
+          "released": null,
+          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+          "firstSeen": null
+        }
+      ]
+    },
+    {
+      "id": "hollys",
+      "name": "할리스",
+      "site": "https://www.hollys.co.kr/menu/signature.do",
+      "mode": "unsupported",
+      "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
+      "status": "unsupported",
+      "checkedAt": "2026-11-28T19:45:10.039Z",
+      "items": []
     }
   ]
 }

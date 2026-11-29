@@ -256,16 +256,16 @@ const BRANDS = [
     note: "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요." },
   { id: "ediya", name: "이디야커피", site: "https://www.ediya.com/contents/drink.html", mode: "official", run: ediya,
     note: "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요." },
-  { id: "twosome", name: "투썸플레이스", site: "https://mo.twosome.co.kr/mn/menuInfoList.do", mode: "official", run: twosome,
-    note: "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요." },
   { id: "paik", name: "빽다방", site: "https://paikdabang.com/menu/menu_new/", mode: "official", run: paik,
     note: "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요." },
   { id: "mega", name: "메가커피", site: "https://www.mega-mgccoffee.com/menu/", mode: "estimated", run: mega,
     note: `공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 ${RECENT_DAYS_FOR_ESTIMATE}일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.` },
-  { id: "hollys", name: "할리스", site: "https://www.hollys.co.kr/menu/signature.do", mode: "unsupported", run: null,
-    note: "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요." },
   { id: "compose", name: "컴포즈커피", site: "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298", mode: "estimated", run: compose,
     note: `공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 ${COMPOSE_LATEST_COUNT}개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.` },
+  { id: "twosome", name: "투썸플레이스", site: "https://mo.twosome.co.kr/mn/menuInfoList.do", mode: "official", run: twosome,
+    note: "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요." },
+  { id: "hollys", name: "할리스", site: "https://www.hollys.co.kr/menu/signature.do", mode: "unsupported", run: null,
+    note: "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요." },
 ];
 
 // ---------- 실행 ----------
