@@ -1,12 +1,15 @@
 import type { DesignSystem, Page, SlideMeta } from '@open-slide/core';
 import type { ReactNode } from 'react';
+import banner from './assets/banner.jpg';
 import compose from './assets/compose.png';
 import hollys from './assets/hollys.png';
+import intro from './assets/intro.png';
 import qr from './assets/qr.png';
 import starbucks from './assets/starbucks.png';
 
+// 크리스마스 카페 분위기: 소개서(intro.html)와 같은 남색 밤 + 따뜻한 주황 포인트
 export const design: DesignSystem = {
-  palette: { bg: '#fbf7f1', text: '#2a1f18', accent: '#b4532a' },
+  palette: { bg: '#14233f', text: '#f4f1ea', accent: '#ffb347' },
   fonts: {
     display: '"Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif',
     body: '"Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif',
@@ -16,12 +19,14 @@ export const design: DesignSystem = {
 };
 
 // 팔레트 밖에서 추가로 쓰는 색
-const muted = '#7a6a5e';
-const card = '#ffffff';
-const line = '#e8dccd';
-const green = '#2f7d4f';
-const amber = '#a8741a';
-const gray = '#8a8178';
+const muted = '#a9b8d6';
+const card = '#1d3157';
+const line = '#34507f';
+const green = '#7fd6a0';
+const amber = '#ffc766';
+const gray = '#a9b8d6';
+const candy =
+  'repeating-linear-gradient(135deg, #d94f4f 0 22px, #f7efe2 22px 44px)';
 
 const fill = {
   width: '100%',
@@ -65,15 +70,22 @@ const Eyebrow = ({ children }: { children: string }) => (
 
 /* ---------- 1. 표지 ---------- */
 const Cover: Page = () => (
-  <div
-    style={{
-      ...fill,
-      padding: '0 160px',
-      display: 'flex',
-      flexDirection: 'column',
-      justifyContent: 'center',
-    }}
-  >
+  <div style={{ ...fill, display: 'flex', flexDirection: 'column' }}>
+    <img
+      src={banner}
+      alt="눈 내리는 크리스마스 마켓 배너"
+      style={{ width: '100%', height: 340, objectFit: 'cover', objectPosition: 'center 40%', display: 'block' }}
+    />
+    <div style={{ height: 16, background: candy }} />
+    <div
+      style={{
+        flex: 1,
+        padding: '0 160px',
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'center',
+      }}
+    >
     <Eyebrow>AX-STARTUP 부트캠프 · 프로젝트 발표</Eyebrow>
     <h1
       style={{
@@ -91,6 +103,7 @@ const Cover: Page = () => (
     <p style={{ fontSize: 44, color: muted, margin: 0, lineHeight: 1.5 }}>
       카페를 고르면, 최신 신메뉴가 바로 보여요
     </p>
+    </div>
   </div>
 );
 
@@ -134,7 +147,7 @@ const FlowStep = ({ n, title, desc }: { n: string; title: string; desc: string }
         height: 96,
         borderRadius: 48,
         background: 'var(--osd-accent)',
-        color: '#fff',
+        color: 'var(--osd-bg)',
         fontSize: 48,
         fontWeight: 800,
         display: 'flex',
@@ -254,7 +267,7 @@ const Levels: Page = () => (
     <H2>카페마다 얻을 수 있는 정보가 달라요</H2>
     <div style={{ display: 'flex', gap: 40, marginTop: 56 }}>
       <Level badge="공식" color={green} desc="공식 사이트의 NEW 표시를 그대로 가져와요">
-        <BrandRow name="스타벅스" count="56개" />
+        <BrandRow name="스타벅스" count="61개" />
         <BrandRow name="빽다방" count="15개" />
         <BrandRow name="투썸플레이스" count="10개" />
         <BrandRow name="이디야커피" count="9개" />
@@ -267,7 +280,7 @@ const Levels: Page = () => (
         <BrandRow name="할리스" count="—" />
       </Level>
     </div>
-    <p style={{ fontSize: 28, color: muted, marginTop: 32 }}>2026-11-26 수집 기준 개수</p>
+    <p style={{ fontSize: 28, color: muted, marginTop: 32 }}>2026-11-27 배포 화면 기준 개수</p>
   </div>
 );
 
@@ -360,7 +373,7 @@ const Honesty: Page = () => (
     <H2>확인 안 된 정보는 만들지 않아요</H2>
     <div style={{ display: 'flex', gap: 80, marginTop: 48 }}>
       <Shot src={compose} h={524} caption="컴포즈: ‘신메뉴 추정’이라고 눈에 띄게 표시해요" />
-      <Shot src={hollys} h={475} caption="할리스: 이유를 밝히고 공식 사이트 링크를 줘요" />
+      <Shot src={hollys} h={299} caption="할리스: 이유를 밝히고 공식 사이트 링크를 줘요" />
     </div>
   </div>
 );
@@ -396,6 +409,151 @@ const Limits: Page = () => (
       <Risk title="추정은 틀릴 수 있어요" desc="메가·컴포즈는 실제 신메뉴와 다를 수 있어요" />
       <Risk title="사용자 조사 전" desc="대상 사용자는 아직 가정이에요" />
       <Risk title="이용약관 미검토" desc="상업적으로 쓰기 전에 약관 확인이 필요해요" />
+    </div>
+  </div>
+);
+
+/* ---------- 서비스 소개서 (배포된 /intro 내용) ---------- */
+const IntroOverview: Page = () => (
+  <div style={page}>
+    <Eyebrow>GUIDE · 서비스 소개서</Eyebrow>
+    <H2>카페를 고르면, 최신 신메뉴가 바로 보여요</H2>
+    <div style={{ display: 'flex', gap: 64, marginTop: 36, alignItems: 'flex-start' }}>
+      <img
+        src={intro}
+        alt="배포된 서비스 소개서 화면"
+        style={{
+          width: 800,
+          height: 594,
+          objectFit: 'cover',
+          objectPosition: 'top',
+          borderRadius: 'var(--osd-radius)',
+          border: `2px solid ${line}`,
+          flexShrink: 0,
+        }}
+      />
+      <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 24 }}>
+        <Callout title="새로 올라옴 알림" desc="최근 7일 안에 올라온 메뉴를 상단 배너와 빨간 점으로 알려줘요" />
+        <Callout title="최근 출시만 보기" desc="출시일이 있는 카페는 ‘최근 30일 출시’로 좁혀볼 수 있어요" />
+        <Callout title="폰·PC 모두 OK" desc="화면 크기에 맞춰 열 수가 바뀌어요" />
+      </div>
+    </div>
+    <p style={{ fontSize: 30, color: muted, marginTop: 28 }}>
+      입력할 것은 없어요. 로그인도, 개인정보 입력도 필요 없어요. · weekly-todo-lac.vercel.app/intro
+    </p>
+  </div>
+);
+
+const Badge = ({ text, color }: { text: string; color: string }) => (
+  <span
+    style={{
+      display: 'inline-block',
+      border: `2px solid ${color}`,
+      color,
+      borderRadius: 999,
+      padding: '2px 18px',
+      fontSize: 28,
+      fontWeight: 800,
+      whiteSpace: 'nowrap',
+    }}
+  >
+    {text}
+  </span>
+);
+
+const CafeRow = ({
+  name,
+  badge,
+  color,
+  how,
+  count,
+}: {
+  name: string;
+  badge: string;
+  color: string;
+  how: string;
+  count: string;
+}) => (
+  <div
+    style={{
+      display: 'flex',
+      alignItems: 'center',
+      padding: '16px 0',
+      borderBottom: `1px solid ${line}`,
+      fontSize: 32,
+    }}
+  >
+    <div style={{ width: 300, fontWeight: 800 }}>{name}</div>
+    <div style={{ width: 220 }}>
+      <Badge text={badge} color={color} />
+    </div>
+    <div style={{ flex: 1, color: muted, fontSize: 30 }}>{how}</div>
+    <div style={{ width: 140, textAlign: 'right', fontWeight: 800 }}>{count}</div>
+  </div>
+);
+
+const IntroCafes: Page = () => (
+  <div style={page}>
+    <Eyebrow>GUIDE · 지원하는 카페</Eyebrow>
+    <H2>지원하는 카페 7곳</H2>
+    <div style={{ marginTop: 40 }}>
+      <CafeRow name="스타벅스" badge="공식" color={green} how="공식 메뉴의 신메뉴 표시와 출시일" count="61개" />
+      <CafeRow name="이디야커피" badge="공식" color={green} how="공식 메뉴판의 NEW 표시" count="9개" />
+      <CafeRow name="투썸플레이스" badge="공식" color={green} how="공식 메뉴판의 New 표시" count="10개" />
+      <CafeRow name="빽다방" badge="공식" color={green} how="공식 ‘신메뉴’ 페이지 목록" count="15개" />
+      <CafeRow name="메가커피" badge="추정" color={amber} how="공식 표시가 없어 최근 등록된 메뉴로 추정해요" count="6개" />
+      <CafeRow name="컴포즈커피" badge="추정" color={amber} how="공식 표시가 없어 최근 등록 순서로 추정해요" count="12개" />
+      <CafeRow name="할리스" badge="확인 불가" color={gray} how="신메뉴 표시가 없어 공식 사이트 링크만 안내해요" count="—" />
+    </div>
+    <p style={{ fontSize: 28, color: muted, marginTop: 28 }}>
+      신메뉴 수는 2026-11-27 배포 화면 기준이에요. 이후에는 달라질 수 있어요.
+    </p>
+  </div>
+);
+
+const IntroTrust: Page = () => (
+  <div style={page}>
+    <Eyebrow>GUIDE · 신뢰</Eyebrow>
+    <H2>어떻게 최신으로 유지되나요</H2>
+    <div style={{ display: 'flex', gap: 40, marginTop: 48 }}>
+      <div style={{ flex: 1 }}>
+        <Callout title="자동 확인" desc="공식 사이트를 3시간마다 확인해요" />
+      </div>
+      <div style={{ flex: 1 }}>
+        <Callout title="바뀐 때만 반영" desc="신메뉴 목록이 실제로 바뀐 경우에만 화면에 반영해요" />
+      </div>
+      <div style={{ flex: 1 }}>
+        <Callout title="오류에도 안전" desc="사이트를 못 읽으면 이전 목록을 유지하고 화면에 안내해요" />
+      </div>
+    </div>
+    <div
+      style={{
+        marginTop: 48,
+        background: card,
+        border: `2px solid var(--osd-accent)`,
+        borderRadius: 'var(--osd-radius)',
+        padding: '36px 48px',
+      }}
+    >
+      <div style={{ fontSize: 44, fontWeight: 800, marginBottom: 16 }}>정직하게 보여드려요</div>
+      <div style={{ fontSize: 34, lineHeight: 1.7 }}>
+        <div>• 공식 사이트에서 확인되지 않은 정보는 만들지 않아요</div>
+        <div>• 추정한 메뉴는 화면에 ‘신메뉴 추정’이라고 그대로 표시해요</div>
+        <div>• 자동 확인이 안 되는 카페는 이유를 밝히고 공식 링크를 드려요</div>
+      </div>
+    </div>
+  </div>
+);
+
+const IntroNotes: Page = () => (
+  <div style={page}>
+    <Eyebrow>GUIDE · 알아두면 좋아요</Eyebrow>
+    <H2>알아두면 좋아요</H2>
+    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 40, marginTop: 56 }}>
+      <Risk title="가격·매장·재고는 안 다뤄요" desc="주문 전에 공식 앱이나 매장에서 확인해 주세요" />
+      <Risk title="사이트 개편 시 잠시 멈춰요" desc="카페가 사이트를 개편하면 그 카페의 수집이 잠시 멈출 수 있어요" />
+      <Risk title="‘새로 올라옴’ 기준" desc="이디야·투썸·빽다방은 출시일이 공개되지 않아 처음 발견한 날 기준이에요" />
+      <Risk title="추정은 틀릴 수 있어요" desc="메가커피·컴포즈커피는 추정이라 실제 신메뉴와 다를 수 있어요" />
     </div>
   </div>
 );
@@ -468,7 +626,7 @@ export const notes: (string | undefined)[] = [
 공식(스타벅스·빽다방·투썸·이디야)은 공식 사이트의 NEW 표시를 그대로 가져옵니다.
 추정(컴포즈·메가)은 공식 표시가 없어서 최근 등록 기준으로 추정합니다.
 할리스는 자동 확인이 불가능해서 링크만 안내합니다.
-개수는 2026년 11월 26일 수집 기준입니다.`,
+개수는 2026년 11월 27일 배포 화면 기준입니다.`,
   `구조는 공식 사이트 → 수집 프로그램 → 데이터 파일 → 웹 화면입니다.
 GitHub Actions가 3시간마다 확인하고, 신메뉴 목록이 실제로 바뀐 때만 저장·배포합니다.
 투썸과 컴포즈는 GitHub 서버에서 접속이 막혀서 제 PC의 예약 작업으로 갱신합니다.
@@ -477,6 +635,15 @@ GitHub Actions가 3시간마다 확인하고, 신메뉴 목록이 실제로 바�
 추정인 카페는 '신메뉴 추정'이라고 화면에 그대로 표시하고, 할리스는 이유를 밝힙니다.`,
   `한계도 있습니다. 공식 사이트가 개편되면 수집이 실패할 수 있고, 추정은 틀릴 수 있습니다.
 실제 사용자 조사는 아직 안 했고, 사이트 이용약관도 아직 검토하지 못했습니다.`,
+  `여기부터는 배포해 둔 서비스 소개서의 내용입니다. 주소는 weekly-todo-lac.vercel.app/intro 입니다.
+카페를 고르면 최신 신메뉴가 바로 보이고, 새로 올라옴 알림, 최근 30일 출시 보기, 폰·PC 모두 사용 가능합니다.
+로그인이나 개인정보 입력은 필요 없습니다.`,
+  `지원하는 카페는 7곳입니다. 스타벅스·이디야·투썸·빽다방은 공식 표시를 그대로 가져오고,
+메가·컴포즈는 추정, 할리스는 확인 불가라서 링크만 안내합니다. 개수는 2026년 11월 27일 배포 화면 기준입니다.`,
+  `최신 유지 방법입니다. 공식 사이트를 3시간마다 확인하고, 목록이 바뀐 때만 반영하며, 사이트를 못 읽으면 이전 목록을 유지하고 화면에 알립니다.
+확인되지 않은 정보는 만들지 않고, 추정은 추정이라고 표시하는 것이 원칙입니다.`,
+  `알아둘 점입니다. 가격·매장·재고는 다루지 않고, 사이트가 개편되면 수집이 잠시 멈출 수 있습니다.
+이디야·투썸·빽다방은 출시일이 공개되지 않아 처음 발견한 날 기준이고, 메가·컴포즈는 추정이라 다를 수 있습니다.`,
   `다음 단계는 실제 사용자 의견 듣기, 이용약관 확인, 할리스 확인 방법 찾기, 알림 기능 검토입니다.
 화면 오른쪽 QR을 휴대폰 카메라로 찍으면 서비스 소개서가 열립니다. 링크가 필요한 분은 지금 찍어 가세요.
 들어주셔서 감사합니다. 질문 받겠습니다.`,
@@ -491,5 +658,9 @@ export default [
   Pipeline,
   Honesty,
   Limits,
+  IntroOverview,
+  IntroCafes,
+  IntroTrust,
+  IntroNotes,
   Closing,
 ] satisfies Page[];
