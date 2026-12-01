@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:12:07.252Z",
+  "generatedAt": "2026-12-01T05:37:34.923Z",
   "brands": [
     {
       "id": "starbucks",
@@ -8,8 +8,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요.",
       "status": "ok",
-      "checkedAt": "2026-11-29T20:12:07.252Z",
-      "lastOk": "2026-11-29T20:12:07.252Z",
+      "checkedAt": "2026-12-01T05:37:34.923Z",
+      "lastOk": "2026-12-01T05:37:34.923Z",
       "items": [
         {
           "key": "sb-9200000006412",
@@ -177,17 +177,6 @@
           "firstSeen": null
         },
         {
-          "key": "sb-135608",
-          "name": "차이 티 라떼",
-          "en": "",
-          "desc": "많은 고객 성원에 힘입어 다시 돌아온 차이 티 라떼 미국에서 사랑받는 글로벌 플레이버로 스파이시한 향과 은은한 계피 풍미를 더한 부드러운 티 라떼",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2021/04/%5B135608%5D_20210415154244810.jpg",
-          "category": "티 라떼",
-          "released": "2026-10-30",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": null
-        },
-        {
           "key": "sb-9200000007430",
           "name": "피넛 크림 쿠키 아인슈페너",
           "en": "",
@@ -228,28 +217,6 @@
           "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/10/%5B9300000006287%5D_20261029162310671.jpg",
           "category": "홀케이크(크리스마스)",
           "released": "2026-11-09",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9900000002004",
-          "name": "무지방 그릭요거트 세트",
-          "en": "",
-          "desc": "무지방 그릭요거트와 초콜릿 바닐라 그래놀라를 함께 즐길 수 있는 세트 상품입니다. * 신세계 임직원 할인 비대상입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/10/%5B9900000002004%5D_20261026091937241.jpg",
-          "category": "요거트",
-          "released": "2026-10-30",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9900000002007",
-          "name": "별별꾸러미(핑크)",
-          "en": "",
-          "desc": "6가지 스낵을 꾸러미백과 구성하여 다양하게 즐길 수 있는 상품입니다. ※ 상품구성 : 꾸러미백, 치즈 감자 베이글칩, 카라멜 팝콘&프레첼, 오도독 하루 넛&블루베리, 오리지널 템페칩, 초콜릿 바닐라 그래놀라, 돌체 핑거 초콜릿",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/10/%5B9900000002007%5D_20261028090253245.jpg",
-          "category": "기타",
-          "released": "2026-10-30",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
           "firstSeen": null
         },
@@ -433,7 +400,7 @@
           "key": "sb-9300000006947",
           "name": "미니 슈톨렌",
           "en": "",
-          "desc": "부담 없이 즐길 수 있는 미니 사이즈 슈톨렌으로, 숙성된 건과일과 향긋한 향신료, 마지팬이 어우러진 깊은 풍미를 즐길 수 있는 홀리데이 한정 디저트입니다.",
+          "desc": "부담 없이 즐길 수 있는 미니 사이즈 슈톨렌으로, 숙성된 건과일과 향긋한 향신료, 마지팬이 어우러진 깊은 풍미를 즐길 수 있는 홀리데이 한정 디저트입니다. * 슈톨렌 이란? 독일에서 크리스마스를 기다리며 즐기는 대표적인 시즌 디저트입니다. 한 조각씩 얇게 잘라 커피 또는 티와 곁들이면 더욱 맛있게 즐길 수 있습니다.",
           "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006947%5D_20261104130124804.jpg",
           "category": "마카롱",
           "released": "2026-11-13",
@@ -573,17 +540,6 @@
           "firstSeen": null
         },
         {
-          "key": "sb-9300000006750",
-          "name": "SS 남산마루 단테 스트랩 텀블러 355ml",
-          "en": "",
-          "desc": "한국의 전통 회화와 남산 풍경을 담은 챰과, 한국 전통 매듭을 모티프로 현대적으로 풀어낸 SS 남산마루 단테 스트랩 텀블러 355ml입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006750%5D_20261124105913344.jpg",
-          "category": "지역/매장 특화",
-          "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-11-30"
-        },
-        {
           "key": "sb-9300000006749",
           "name": "SS 남산마루 모카 텀블러 444ml",
           "en": "",
@@ -591,39 +547,6 @@
           "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006749%5D_20261124105558987.jpg",
           "category": "지역/매장 특화",
           "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-11-29"
-        },
-        {
-          "key": "sb-9300000006747",
-          "name": "SS 벚꽃 나들이 조이 텀블러 473ml",
-          "en": "",
-          "desc": "벚꽃이 만개한 남산의 봄 풍경을 담아낸 SS 벚꽃 나들이 조이 텀블러 473ml입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006747%5D_20261124105141229.jpg",
-          "category": "지역/매장 특화",
-          "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-11-29"
-        },
-        {
-          "key": "sb-9300000006746",
-          "name": "SS 야경 달빛 조이 텀블러 473ml",
-          "en": "",
-          "desc": "남산 케이블카에서 바라본 서울 야경을 담아낸 SS 야경 달빛 조이 텀블러 473ml입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006746%5D_20261124104924872.jpg",
-          "category": "지역/매장 특화",
-          "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-11-29"
-        },
-        {
-          "key": "sb-9300000006238",
-          "name": "광장마켓 에코백",
-          "en": "",
-          "desc": "[광장마켓 특화 MD] 광장시장의 활기찬 모습을 일러스트로 한눈에 담은 광장마켓 에코백입니다",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2025/10/%5B9300000006238%5D_20251031095712191.jpg",
-          "category": "지역/매장 특화",
-          "released": "2025-11-06",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
           "firstSeen": "2026-11-29"
         },
@@ -644,21 +567,10 @@
           "en": "",
           "desc": "서울의 활기찬 밤 풍경을 담아낸 남산마루 마그넷 (Night)입니다.",
           "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006744%5D_20261125123637067.jpg",
-          "category": "기타",
-          "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-11-27"
-        },
-        {
-          "key": "sb-9300000006752",
-          "name": "남산마루 시온 머그 355ml",
-          "en": "",
-          "desc": "남산의 낮과 밤 풍경을 담아낸 남산마루 시온 머그 355ml입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006752%5D_20261124110341491.jpg",
           "category": "지역/매장 특화",
           "released": "2026-11-27",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-11-30"
+          "firstSeen": "2026-11-27"
         }
       ]
     },
@@ -669,8 +581,8 @@
       "mode": "official",
       "note": "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-11-29T20:12:07.252Z",
-      "lastOk": "2026-11-29T20:12:07.252Z",
+      "checkedAt": "2026-12-01T05:37:34.923Z",
+      "lastOk": "2026-12-01T05:37:34.923Z",
       "items": [
         {
           "key": "ed-ICED 대추 수정과",
@@ -769,8 +681,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-11-29T20:12:07.252Z",
-      "lastOk": "2026-11-29T20:12:07.252Z",
+      "checkedAt": "2026-12-01T05:37:34.923Z",
+      "lastOk": "2026-12-01T05:37:34.923Z",
       "items": [
         {
           "key": "pk-씨앗호떡라떼 (HOT)",
@@ -946,8 +858,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 60일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-11-29T20:12:07.252Z",
-      "lastOk": "2026-11-29T20:12:07.252Z",
+      "checkedAt": "2026-12-01T05:37:34.923Z",
+      "lastOk": "2026-12-01T05:37:34.923Z",
       "items": [
         {
           "key": "mg-딥 초코 체리 프라페",
@@ -1025,7 +937,7 @@
       "note": "공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 12개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "error",
       "error": "컴포즈 메뉴 페이지를 하나도 읽지 못했어요",
-      "checkedAt": "2026-11-29T20:12:07.252Z",
+      "checkedAt": "2026-12-01T05:37:34.923Z",
       "lastOk": "2026-11-26T07:44:23.423Z",
       "items": [
         {
@@ -1170,7 +1082,7 @@
       "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
       "status": "error",
       "error": "HTTP 403 (https://mo.twosome.co.kr/mn/menuInfoListAjax.json)",
-      "checkedAt": "2026-11-29T20:12:07.252Z",
+      "checkedAt": "2026-12-01T05:37:34.923Z",
       "lastOk": "2026-11-26T07:44:23.423Z",
       "items": [
         {
@@ -1292,7 +1204,7 @@
       "mode": "unsupported",
       "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
       "status": "unsupported",
-      "checkedAt": "2026-11-29T20:12:07.252Z",
+      "checkedAt": "2026-12-01T05:37:34.923Z",
       "items": []
     }
   ]
