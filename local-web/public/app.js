@@ -10,6 +10,23 @@ const POLL_MS = 2000;                // 갱신 중일 때 진행 상태를 확�
 const POLL_MAX_MS = 4 * 60 * 1000;    // 이 시간 넘게 안 끝나면 기다리기를 멈춰요 (서버 제한은 3분)
 const POLL_FAIL_MAX = 3;              // 연속으로 이만큼 연결이 실패하면 서버가 꺼진 것으로 봐요
 
+// 찜·알림·방문 기록 (모두 이 기기의 브라우저에만 저장돼요. 서버로 보내지 않아요)
+const FAV_KEY = "cafe-favs-v1";             // ["브랜드id|메뉴key", ...]
+const NAMES_KEY = "cafe-fav-names-v1";      // 찜한 메뉴 이름 기억용 (목록에서 사라져도 이름을 보여 주려고)
+const FOLLOW_KEY = "cafe-follow-v1";        // 관심 카페 id 목록
+const VISIT_KEY = "cafe-last-visit-v1";     // 마지막 방문 시각(ISO)
+const PREV_KEY = "cafe-prev-visit-v1";      // (세션) 이번 방문 전의 방문 시각 — 새로고침해도 같은 기준
+const ACK_KEY = "cafe-ack-v1";              // (세션) '확인했어요'를 눌렀는가
+const DAYS_KEY = "cafe-visit-days-v1";      // 방문한 날짜 목록 (한국 날짜 기준)
+const DAYS_KEEP = 60;                       // 방문 날짜는 최근 60일까지만 보관
+const MINI_MAX = 6;                         // 알림 카드에 보여줄 대표 메뉴 수
+const FAVS_ID = "__favs";
+const NUTRI = [                             // [데이터 이름, 화면 라벨, 단위]
+  ["kcal", "칼로리", "kcal"], ["sugar_g", "당류", "g"], ["caffeine_mg", "카페인", "mg"],
+  ["protein_g", "단백질", "g"], ["fat_g", "지방", "g"], ["sodium_mg", "나트륨", "mg"],
+  ["carbs_g", "탄수화물", "g"], ["volume_ml", "용량", "ml"],
+];
+
 const SERVER_OFF_MSG = "서버가 꺼져 있어요. local-web\\start.bat 을 더블클릭해 주세요.";
 
 const $ = (id) => document.getElementById(id);
@@ -35,6 +52,13 @@ const S = {
   cooldownEnd: 0,        // 쿨다운이 끝나는 시각(ms)
   msg: null,             // 일시적 안내 { tone, text, help }
   ready: false,          // 쿨다운이 막 끝났는가? ("이제 다시 갱신할 수 있어요" 덧붙이기)
+  view: "brand",         // brand(카페 보기) | favs(찜 보기)
+  favs: [],              // 찜한 메뉴 ["브랜드id|key", ...]
+  favNames: {},          // { "브랜드id|key": 이름 }
+  follows: [],           // 관심 카페 id 목록
+  prevVisit: null,       // 이번 방문 전의 방문 시각(ISO). 첫 방문이면 null
+  acked: false,          // 알림 카드를 '확인했어요'로 접었는가(세션 동안)
+  opener: null,          // 상세 창을 열기 전에 포커스가 있던 곳
 };
 
 // ---------- 작은 도구들 ----------
@@ -47,6 +71,25 @@ function el(tag, cls, text) {
 function setText(node, text) { if (node.textContent !== text) node.textContent = text; }
 function safeGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
 function safeSet(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* 저장이 막혀도 괜찮아요 */ } }
+function sGet(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
+function sSet(k, v) { try { sessionStorage.setItem(k, v); } catch (e) { /* 막혀도 괜찮아요 */ } }
+function sDel(k) { try { sessionStorage.removeItem(k); } catch (e) { /* 막혀도 괜찮아요 */ } }
+function readList(k) {   // 저장된 글자 목록을 안전하게 읽어요 (깨져 있으면 빈 목록)
+  try { const a = JSON.parse(safeGet(k) || "[]"); return Array.isArray(a) ? a.filter((x) => typeof x === "string") : []; } catch (e) { return []; }
+}
+function readMap(k) {
+  try { const o = JSON.parse(safeGet(k) || "{}"); return o && typeof o === "object" && !Array.isArray(o) ? o : {}; } catch (e) { return {}; }
+}
+function dayStr(d) { return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+function koreaToday() {   // 한국 날짜(YYYY-MM-DD). 시간대를 못 쓰는 브라우저면 이 기기의 날짜를 써요
+  try {
+    const t = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+    if (/^\d{4}-\d{2}-\d{2}$/.test(t)) return t;
+  } catch (e) { /* 아래로 */ }
+  return dayStr(new Date());
+}
+const fmtMD = (s) => { const m = /^\d{4}-(\d{2})-(\d{2})$/.exec(s || ""); return m ? Number(m[1]) + "/" + Number(m[2]) : ""; };
+function announce(t) { const p = $("liveMsg"); if (p) { p.textContent = ""; setTimeout(() => { p.textContent = t; }, 30); } }
 const isHttps = (u) => typeof u === "string" && /^https:\/\//i.test(u);
 const isHttp = (u) => typeof u === "string" && /^https?:\/\//i.test(u);
 
@@ -168,9 +211,11 @@ async function loadMenus() {
   if (!j.brands.length) S.menusMsg = "카페 목록이 비어 있어요. '지금 최신으로 갱신'을 눌러 새로 받아 보세요.";
   if (!S.data.brands.some((b) => b.id === S.current)) {
     const last = safeGet(LAST_KEY);
-    const pick = S.data.brands.find((b) => b.id === last) || S.data.brands.find((b) => b.items.length) || S.data.brands[0];
+    const followed = S.follows.map((id) => S.data.brands.find((b) => b.id === id)).find(Boolean);   // 관심 카페 중 첫 번째가 먼저
+    const pick = followed || S.data.brands.find((b) => b.id === last) || S.data.brands.find((b) => b.items.length) || S.data.brands[0];
     S.current = pick ? pick.id : null;
   }
+  rememberNames();
   renderAll();
   return true;
 }
@@ -204,35 +249,233 @@ function renderUpdated() {
   setText(p, text);
 }
 
-function renderBanner() {
-  const banner = $("banner");
-  if (!S.data) { banner.hidden = true; return; }
-  const fresh = S.data.brands.map((b) => ({ b, n: b.items.filter(isFresh).length })).filter((x) => x.n > 0);
-  const total = fresh.reduce((s, x) => s + x.n, 0);
-  banner.hidden = false;
-  banner.className = "banner" + (total ? " has-new" : "");
-  banner.textContent = "";
-  if (total) {
-    banner.append("🔔 최근 " + FRESH_DAYS + "일 안에 새로 올라온 메뉴가 ");
-    banner.append(el("b", "", total + "개"));
-    banner.append(" 있어요 — " + fresh.map((x) => (x.b.name || x.b.id) + " " + x.n).join(", "));
-  } else {
-    banner.textContent = "최근 " + FRESH_DAYS + "일 안에 새로 올라온 메뉴는 아직 없어요. 카페를 눌러 현재 신메뉴를 확인해 보세요.";
+// ---------- 새 메뉴 알림 카드 (앱 안 알림) ----------
+// 방문 기준 시각: 이 세션의 '이전 방문 시각'을 sessionStorage 에 고정해서, 새로고침해도 같은 기준으로 보여 줘요.
+function initVisit() {
+  let prev = null, have = false;
+  const v = sGet(PREV_KEY);
+  if (v !== null) { prev = v === "none" ? null : v; have = true; }
+  if (!have) {
+    prev = safeGet(VISIT_KEY) || null;
+    sSet(PREV_KEY, prev || "none");
+    safeSet(VISIT_KEY, new Date().toISOString());   // 세션 시작: 마지막 방문을 '지금'으로 갱신
+  }
+  if (prev && isNaN(new Date(prev))) prev = null;
+  S.prevVisit = prev;
+  S.acked = sGet(ACK_KEY) === "1";
+  recordVisitDay();
+}
+// 방문한 날짜 기록 (하루 한 번, 최근 60일까지만)
+function readVisitDays() {
+  return readList(DAYS_KEY).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort();
+}
+function recordVisitDay() {
+  const today = koreaToday();
+  const days = readVisitDays();
+  if (!days.includes(today)) {
+    days.push(today);
+    safeSet(DAYS_KEY, JSON.stringify(days.slice(-DAYS_KEEP)));
   }
 }
 
+// '마지막 방문 이후 새 메뉴'를 날짜 단위로 계산해요 (released 또는 firstSeen 이 기준일 이후)
+function computeNews() {
+  const today = dayStr(new Date());
+  let first = true, cutoff;
+  const pv = S.prevVisit ? new Date(S.prevVisit) : null;
+  if (pv && !isNaN(pv)) { first = false; cutoff = dayStr(pv); }
+  else { const c = new Date(); c.setDate(c.getDate() - FRESH_DAYS); cutoff = dayStr(c); }
+  const entries = [];
+  S.data.brands.forEach((b) => {
+    if (b.status === "unsupported") return;
+    b.items.forEach((i) => {
+      const ds = [i.released, i.firstSeen].filter((d) => parseDay(d) && d >= cutoff && d <= today);
+      if (ds.length) entries.push({ b, i, date: ds.sort().pop(), follow: S.follows.includes(b.id) });
+    });
+  });
+  entries.sort((x, y) => (y.follow - x.follow) || y.date.localeCompare(x.date));
+  const byBrand = [];
+  S.data.brands.forEach((b) => {
+    const n = entries.filter((e) => e.b === b).length;
+    if (n) byBrand.push({ b, n, follow: S.follows.includes(b.id) });
+  });
+  byBrand.sort((x, y) => (y.follow - x.follow));
+  return { first, cutoff, entries, byBrand, followN: entries.filter((e) => e.follow).length };
+}
+
+function renderAlert() {
+  const box = $("news");
+  if (!S.data) { box.hidden = true; return; }
+  box.hidden = false;
+  box.textContent = "";
+  const nw = computeNews();
+  const n = nw.entries.length;
+  box.className = "news" + (n ? " has-new" : "");
+
+  if (S.acked) {   // 접힌 모양
+    box.classList.add("done");
+    box.append(el("span", "", "🔔 새 메뉴 알림을 확인했어요" + (n ? " (" + n + "개)" : "") + "."));
+    const re = el("button", "linkbtn", "다시 보기");
+    re.type = "button";
+    re.onclick = () => { S.acked = false; sDel(ACK_KEY); renderAlert(); const t = $("newsTitle"); if (t) t.focus(); };
+    box.append(re);
+    return;
+  }
+
+  const title = el("h2", "", nw.first
+    ? (n ? "처음 오셨네요! 최근 " + FRESH_DAYS + "일에 올라온 메뉴예요" : "처음 오셨네요! 최근 " + FRESH_DAYS + "일에 새로 올라온 메뉴는 없어요")
+    : (n ? "마지막 방문(" + fmtMD(nw.cutoff) + ") 이후 새 메뉴 " + n + "개" : "마지막 방문 이후 새로 올라온 메뉴는 없어요 ✅"));
+  title.id = "newsTitle"; title.tabIndex = -1;
+  box.append(title);
+  if (nw.first && n) box.append(el("p", "news-note", "새 메뉴 " + n + "개"));
+
+  if (S.follows.length) {
+    const f = el("p", "follow-line");
+    f.append("🔔 ");
+    if (nw.followN) { f.append("관심 카페 새 메뉴 ", el("b", "", nw.followN + "개")); }
+    else f.append("관심 카페에는 새 메뉴가 없어요");
+    box.append(f);
+  } else if (n) {
+    box.append(el("p", "news-note", "카페 화면에서 '🔔 이 카페 새 메뉴 알림 받기'를 켜면, 그 카페 새 메뉴를 맨 앞에 보여 드려요."));
+  }
+
+  if (n) {
+    const pills = el("div", "pills");
+    nw.byBrand.forEach((x) => {
+      const pb = el("button", "pill" + (x.follow ? " follow" : ""), (x.follow ? "🔔 " : "") + (x.b.name || x.b.id) + " " + x.n + "개");
+      pb.type = "button";
+      pb.onclick = () => { selectBrand(x.b.id); $("panel").focus(); };
+      pills.append(pb);
+    });
+    box.append(pills);
+    const ul = el("ul", "minis");
+    nw.entries.slice(0, MINI_MAX).forEach((e) => {
+      const li = el("li");
+      const mb = el("button", "mini");
+      mb.type = "button";
+      const th = el("span", "thumb");
+      if (isHttps(e.i.image)) {
+        const img = document.createElement("img");
+        img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+        img.onerror = () => { th.textContent = "☕"; };
+        img.src = e.i.image;
+        th.append(img);
+      } else th.textContent = "☕";
+      const tx = el("span", "mtext");
+      tx.append(el("span", "mname", String(e.i.name || "이름 없음")), el("span", "mbrand", (e.follow ? "🔔 " : "") + (e.b.name || e.b.id)));
+      mb.append(th, tx);
+      mb.onclick = () => openDetail(e.b, e.i, mb);
+      li.append(mb);
+      ul.append(li);
+    });
+    box.append(ul);
+    if (n > MINI_MAX) box.append(el("p", "news-note", "그 밖의 " + (n - MINI_MAX) + "개는 카페 버튼을 눌러 확인해 보세요."));
+  } else {
+    const have = S.data.brands.filter((b) => b.status !== "unsupported" && b.items.length);
+    if (have.length) box.append(el("p", "news-note", "지금 신메뉴가 있는 카페: " + have.map((b) => (b.name || b.id) + " " + b.items.length + "개").join(", ") + ". 카페 버튼을 눌러 보세요."));
+  }
+
+  const ok = el("button", "btn ack", "확인했어요");
+  ok.type = "button";
+  ok.onclick = () => {
+    S.acked = true; sSet(ACK_KEY, "1");
+    safeSet(VISIT_KEY, new Date().toISOString());   // 이번 확인 시각을 기억해요
+    renderAlert();
+    const re = box.querySelector(".linkbtn"); if (re) re.focus();
+    announce("새 메뉴 알림을 확인했어요.");
+  };
+  box.append(ok);
+}
+
+// ---------- 찜 · 관심 카페 ----------
+const favId = (bid, key) => bid + "|" + key;
+function saveFavs() { safeSet(FAV_KEY, JSON.stringify(S.favs)); safeSet(NAMES_KEY, JSON.stringify(S.favNames)); }
+function isFav(bid, key) { return S.favs.includes(favId(bid, key)); }
+function toggleFav(bid, item) {
+  const id = favId(bid, item.key);
+  const on = S.favs.includes(id);
+  if (on) { S.favs = S.favs.filter((x) => x !== id); }
+  else { S.favs.push(id); S.favNames[id] = String(item.name || ""); }
+  saveFavs();
+  syncFavUi();
+  announce(on ? "찜을 해제했어요: " + (item.name || "") : "찜했어요: " + (item.name || ""));
+  return !on;
+}
+function removeFavById(id) {
+  S.favs = S.favs.filter((x) => x !== id);
+  saveFavs(); syncFavUi();
+}
+function rememberNames() {   // 찜한 메뉴의 이름을 최신으로 맞춰요 (나중에 목록에서 사라져도 이름을 보여 주려고)
+  let changed = false;
+  S.favs.forEach((id) => {
+    const [bid, ...rest] = id.split("|");
+    const key = rest.join("|");
+    const b = S.data && S.data.brands.find((x) => x.id === bid);
+    const it = b && b.items.find((x) => x.key === key);
+    if (it && it.name && S.favNames[id] !== String(it.name)) { S.favNames[id] = String(it.name); changed = true; }
+  });
+  if (changed) safeSet(NAMES_KEY, JSON.stringify(S.favNames));
+}
+// 하트 버튼: 카드·상세 창에서 같은 모양
+function makeFavBtn(bid, item, cls, withLabel) {
+  const b = el("button", "fav " + cls);
+  b.type = "button";
+  b.dataset.fid = favId(bid, item.key);
+  b.setAttribute("aria-label", "찜: " + String(item.name || "이름 없음"));
+  const on = isFav(bid, item.key);
+  b.setAttribute("aria-pressed", on ? "true" : "false");
+  const heart = el("span", "heart", on ? "♥" : "♡");
+  heart.setAttribute("aria-hidden", "true");
+  b.append(heart);
+  if (withLabel) b.append(el("span", "flabel", "찜"));
+  b.onclick = (ev) => {
+    ev.stopPropagation();   // 카드 안의 하트를 눌러도 상세가 열리지 않게 해요
+    toggleFav(bid, item);
+    if (S.view === "favs" && !$("detail").open) { renderPanel(); const h = $("favsTitle"); if (h) h.focus(); }
+  };
+  return b;
+}
+function syncFavUi() {
+  const set = new Set(S.favs);
+  document.querySelectorAll(".fav[data-fid]").forEach((b) => {
+    const on = set.has(b.dataset.fid);
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+    setText(b.querySelector(".heart"), on ? "♥" : "♡");
+  });
+  const fc = document.querySelector(".favchip .favn");
+  if (fc) setText(fc, String(S.favs.length));
+  renderUsage();
+}
+function toggleFollow(b) {
+  const on = S.follows.includes(b.id);
+  S.follows = on ? S.follows.filter((x) => x !== b.id) : S.follows.concat(b.id);
+  safeSet(FOLLOW_KEY, JSON.stringify(S.follows));
+  renderChips();
+  renderAlert();
+  renderUsage();
+  announce((b.name || b.id) + (on ? " 새 메뉴 알림을 껐어요." : " 새 메뉴 알림을 켰어요."));
+  return !on;
+}
+
+// ---------- 화면 그리기: 카페 칩 ----------
 function renderChips() {
   const chips = $("chips");
   const focusId = document.activeElement && document.activeElement.parentNode === chips ? document.activeElement.dataset.id : null;
   chips.textContent = "";
   if (!S.data) return;
   S.data.brands.forEach((b) => {
-    const btn = el("button", "chip" + (b.id === S.current ? " active" : ""));
+    const on = S.view === "brand" && b.id === S.current;
+    const btn = el("button", "chip" + (on ? " active" : ""));
     btn.type = "button";
     btn.dataset.id = b.id;
-    btn.setAttribute("aria-pressed", b.id === S.current ? "true" : "false");
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
     btn.append(b.name || b.id);
     if (b.status !== "unsupported") btn.append(el("span", "cnt", b.items.length + "개"));
+    if (S.follows.includes(b.id)) {
+      const f = el("span", "bell", "🔔");
+      f.setAttribute("aria-hidden", "true");
+      btn.append(f, el("span", "sr-only", " (관심 카페)"));
+    }
     if (b.status === "error") {
       const w = el("span", "warnmark", "⚠");
       w.setAttribute("aria-hidden", "true");
@@ -246,19 +489,37 @@ function renderChips() {
     chips.append(btn);
     if (b.id === focusId) btn.focus();
   });
+  const fb = el("button", "chip favchip" + (S.view === "favs" ? " active" : ""));
+  fb.type = "button";
+  fb.dataset.id = FAVS_ID;
+  fb.setAttribute("aria-pressed", S.view === "favs" ? "true" : "false");
+  const h = el("span", "", "♥");
+  h.setAttribute("aria-hidden", "true");
+  fb.append(h, " 찜 ", el("span", "favn", String(S.favs.length)));
+  fb.onclick = showFavs;
+  chips.append(fb);
+  if (focusId === FAVS_ID) fb.focus();
 }
 
-function selectBrand(id) {
-  S.current = id;
-  S.recentOnly = false;
-  S.limit = PAGE_SIZE;
-  safeSet(LAST_KEY, id);
-  const chips = $("chips").children;
-  for (const c of chips) {
-    const on = c.dataset.id === id;
+function syncChipState() {
+  for (const c of $("chips").children) {
+    const on = S.view === "favs" ? c.dataset.id === FAVS_ID : c.dataset.id === S.current;
     c.classList.toggle("active", on);
     c.setAttribute("aria-pressed", on ? "true" : "false");
   }
+}
+function selectBrand(id) {
+  S.current = id;
+  S.view = "brand";
+  S.recentOnly = false;
+  S.limit = PAGE_SIZE;
+  safeSet(LAST_KEY, id);
+  syncChipState();
+  renderPanel();
+}
+function showFavs() {
+  S.view = "favs";
+  syncChipState();
   renderPanel();
 }
 
@@ -300,15 +561,17 @@ function renderPanel() {
     return;
   }
 
+  if (S.serverDown) {
+    const a = el("div", "alert", "⚠ 서버와 연결되지 않아서, 화면에 이미 불러온 이전 목록을 보여 드리고 있어요. 최신과 다를 수 있어요.");
+    panel.append(a);
+  }
+
+  if (S.view === "favs") { renderFavsView(panel); return; }
+
   const b = S.data.brands.find((x) => x.id === S.current);
   if (!b) {
     panel.append(stateCard("카페를 골라 주세요", "위의 카페 버튼을 누르면 그 카페의 신메뉴가 보여요."));
     return;
-  }
-
-  if (S.serverDown) {
-    const a = el("div", "alert", "⚠ 서버와 연결되지 않아서, 화면에 이미 불러온 이전 목록을 보여 드리고 있어요. 최신과 다를 수 있어요.");
-    panel.append(a);
   }
 
   const head = el("div", "panel-head");
@@ -322,6 +585,19 @@ function renderPanel() {
     head.append(a);
   }
   panel.append(head);
+  if (b.status !== "unsupported") {   // 관심 카페 🔔 토글
+    const fl = el("button", "follow-btn");
+    fl.type = "button";
+    const paint = (on) => {
+      fl.classList.toggle("on", on);
+      fl.setAttribute("aria-pressed", on ? "true" : "false");
+      fl.textContent = "";
+      fl.append(el("span", "", "🔔 이 카페 새 메뉴 알림 받기"), el("span", "fstate", on ? "켜짐" : "꺼짐"));
+    };
+    paint(S.follows.includes(b.id));
+    fl.onclick = () => paint(toggleFollow(b));
+    panel.append(fl);
+  }
   if (b.note) panel.append(el("p", "note", b.note));
 
   // 확인 시각: 오류 카페의 checkedAt 은 '실패한 시도'의 시각이라, 성공한 시각(lastOk)만 보여줘요
@@ -332,7 +608,7 @@ function renderPanel() {
 
   if (isErr) {
     const when = fmtDateTime(b.lastOk) || "기록 없음";
-    panel.append(el("div", "alert", "⚠ 최근 갱신에서 " + friendlyReason(b.error) + ". 아래는 " + when + "에 마지막으로 확인한 목록(이전 목록)이라 최신과 다를 수 있어요. PC에서 '신메뉴갱신.bat'을 실행하거나 위의 '지금 최신으로 갱신' 버튼으로 다시 시도해 보세요."));
+    panel.append(el("div", "alert", "⚠ 최근 갱신에서 " + friendlyReason(b.error) + ". 아래는 " + when + "에 마지막으로 확인한 목록(이전 목록)이라 최신과 다를 수 있어요. PC에서 '신메뉴갱신.bat'을 실행하거나 아래쪽 '지금 최신으로 갱신' 버튼으로 다시 시도해 보세요."));
   }
   if (b.mode === "estimated" && !isErr) {
     panel.append(el("div", "alert", "공식 신메뉴 표시가 아니에요. 최근 등록된 메뉴를 추정한 거예요."));
@@ -373,6 +649,52 @@ function renderPanel() {
   renderGrid(gridBox, b);
 }
 
+// 메뉴 카드: 카드(사진+글자) 전체가 '상세 보기' 버튼이고, ♥ 버튼은 따로 있어서 서로 방해하지 않아요
+function badgesFor(b, i) {
+  const badges = el("span", "badges");
+  if (isFresh(i)) badges.append(el("span", "badge fresh", "새로 올라옴"));
+  if (b.status === "error") badges.append(el("span", "badge est", "이전 목록"));
+  else badges.append(el("span", b.mode === "estimated" ? "badge est" : "badge", b.mode === "estimated" ? "신메뉴 추정" : "공식 NEW"));
+  return badges;
+}
+function picFor(i, cls) {
+  const pic = el("span", cls || "pic");
+  const fallback = () => {
+    pic.textContent = "";
+    pic.append(el("span", "", "☕"), el("small", "", "사진 없음"));
+    pic.firstChild.setAttribute("aria-hidden", "true");
+  };
+  if (isHttps(i.image)) {
+    const img = document.createElement("img");
+    img.alt = "";                       // 바로 아래에 메뉴 이름이 있어서 사진 설명은 비워요
+    img.loading = "lazy";
+    img.referrerPolicy = "no-referrer";
+    img.onerror = fallback;             // 사진이 안 열리면 컵 모양으로 대신해요
+    img.src = i.image;
+    pic.append(img);
+  } else { fallback(); }
+  return pic;
+}
+function buildCard(b, i, showBrand) {
+  const card = el("li", "item");
+  const open = el("button", "open");
+  open.type = "button";
+  open.append(picFor(i));
+  const body = el("span", "body");
+  body.append(badgesFor(b, i));
+  body.append(el("span", "name", String(i.name || "이름 없음")));
+  if (i.en) body.append(el("span", "en", String(i.en)));
+  const day = fmtDay(i.released);
+  const meta = [showBrand ? (b.name || b.id) : "", cleanCategory(i.category), day ? (b.mode === "estimated" ? "사이트 등록 " + day : day + " 출시") : ""].filter(Boolean).join(" · ");
+  if (meta) body.append(el("span", "cat", meta));
+  if (i.desc) body.append(el("span", "desc", String(i.desc)));
+  open.append(body);
+  open.onclick = () => openDetail(b, i, open);
+  card.append(open);
+  card.append(makeFavBtn(b.id, i, "on-card", false));
+  return card;
+}
+
 function renderGrid(box, b) {
   box.textContent = "";
   let items = sorted(b.items);
@@ -384,40 +706,7 @@ function renderGrid(box, b) {
     return;
   }
   const grid = el("ul", "grid");
-  items.slice(0, S.limit).forEach((i) => {
-    const card = el("li", "item");
-    const pic = el("div", "pic");
-    const fallback = () => {
-      pic.textContent = "";
-      pic.append(el("span", "", "☕"), el("small", "", "사진 없음"));
-      pic.firstChild.setAttribute("aria-hidden", "true");
-    };
-    if (isHttps(i.image)) {
-      const img = document.createElement("img");
-      img.alt = "";                       // 바로 아래에 메뉴 이름이 있어서 사진 설명은 비워요
-      img.loading = "lazy";
-      img.referrerPolicy = "no-referrer";
-      img.onerror = fallback;             // 사진이 안 열리면 컵 모양으로 대신해요
-      img.src = i.image;
-      pic.append(img);
-    } else { fallback(); }
-    card.append(pic);
-
-    const body = el("div", "body");
-    const badges = el("div", "badges");
-    if (isFresh(i)) badges.append(el("span", "badge fresh", "새로 올라옴"));
-    if (b.status === "error") badges.append(el("span", "badge est", "이전 목록"));
-    else badges.append(el("span", b.mode === "estimated" ? "badge est" : "badge", b.mode === "estimated" ? "신메뉴 추정" : "공식 NEW"));
-    body.append(badges);
-    body.append(el("div", "name", String(i.name || "이름 없음")));
-    if (i.en) body.append(el("div", "en", String(i.en)));
-    const day = fmtDay(i.released);
-    const meta = [cleanCategory(i.category), day ? (b.mode === "estimated" ? "사이트 등록 " + day : day + " 출시") : ""].filter(Boolean).join(" · ");
-    if (meta) body.append(el("div", "cat", meta));
-    if (i.desc) body.append(el("div", "desc", String(i.desc)));
-    card.append(body);
-    grid.append(card);
-  });
+  items.slice(0, S.limit).forEach((i) => grid.append(buildCard(b, i, false)));
   box.append(grid);
   const rest = items.length - S.limit;
   if (rest > 0) {
@@ -430,18 +719,184 @@ function renderGrid(box, b) {
       renderGrid(box, b);
       const again = box.querySelector(".more .btn");
       if (again) again.focus();                                   // 계속 누를 수 있게 버튼에 포커스 유지
-      else { const c = box.querySelectorAll(".item")[firstNew]; if (c) { c.tabIndex = -1; c.focus(); } }
+      else { const c = box.querySelectorAll(".item .open")[firstNew]; if (c) c.focus(); }
     };
     wrap.append(more);
     box.append(wrap);
   }
 }
 
+// ---------- 찜 보기: 모든 카페에서 찜한 메뉴를 한 목록으로 ----------
+function renderFavsView(panel) {
+  const head = el("div", "panel-head");
+  const h = el("h2", "", "♥ 내가 찜한 메뉴");
+  h.id = "favsTitle"; h.tabIndex = -1;
+  head.append(h, el("span", "tag official", S.favs.length + "개"));
+  panel.append(head);
+  if (!S.favs.length) {
+    panel.append(el("div", "empty", "카드의 ♥를 눌러 마음에 드는 메뉴를 모아 보세요"));
+    return;
+  }
+  const grid = el("ul", "grid");
+  S.favs.slice().reverse().forEach((id) => {
+    const [bid, ...rest] = id.split("|");
+    const key = rest.join("|");
+    const b = S.data.brands.find((x) => x.id === bid);
+    const it = b && b.items.find((x) => x.key === key);
+    if (it) { grid.append(buildCard(b, it, true)); return; }
+    // 지금 데이터에 없는 찜 (신메뉴 목록에서 빠졌거나 카페를 읽지 못한 경우)
+    const li = el("li", "item gone");
+    const body = el("div", "body");
+    const nm = S.favNames[id] || "저장해 둔 메뉴";
+    body.append(el("span", "name", nm));
+    body.append(el("span", "cat", b ? (b.name || b.id) : bid));
+    body.append(el("span", "gone-msg", "지금은 신메뉴 목록에 없어요"));
+    const rm = el("button", "btn small", "찜 해제");
+    rm.type = "button";
+    rm.setAttribute("aria-label", "찜 해제: " + nm);
+    rm.onclick = () => {
+      removeFavById(id);
+      announce("찜을 해제했어요: " + nm);
+      renderPanel();
+      const t = $("favsTitle"); if (t) t.focus();
+    };
+    body.append(rm);
+    li.append(body);
+    grid.append(li);
+  });
+  panel.append(grid);
+}
+
+// ---------- 상세 보기 (dialog) ----------
+function fmtLongDay(s) { const d = parseDay(s); return d ? d.getFullYear() + "년 " + (d.getMonth() + 1) + "월 " + d.getDate() + "일" : ""; }
+function openDetail(b, i, opener) {
+  const dlg = $("detail");
+  S.opener = opener || document.activeElement;
+  dlg.textContent = "";
+
+  const top = el("div", "d-top");
+  const close = el("button", "btn small d-close", "닫기 ✕");
+  close.type = "button";
+  close.onclick = () => dlg.close();
+  top.append(close);
+  dlg.append(top);
+
+  dlg.append(picFor(i, "d-pic"));
+  const body = el("div", "d-body");
+  body.append(badgesFor(b, i));
+  const h = el("h2", "d-title", String(i.name || "이름 없음"));
+  h.id = "dTitle";
+  body.append(h);
+  if (i.en) body.append(el("p", "en", String(i.en)));
+  const cat = cleanCategory(i.category);
+  body.append(el("p", "cat", [b.name || b.id, cat].filter(Boolean).join(" · ")));
+  const rel = fmtLongDay(i.released), seen = fmtLongDay(i.firstSeen);
+  if (rel) body.append(el("p", "cat", (b.mode === "estimated" ? "사이트 등록일: " : "출시일: ") + rel));
+  else if (seen) body.append(el("p", "cat", "처음 발견한 날: " + seen));
+  if (i.desc) body.append(el("p", "d-desc", String(i.desc)));
+
+  // 영양정보: 숫자로 온 항목만 보여줘요
+  const nu = i.nutrition && typeof i.nutrition === "object" ? i.nutrition : {};
+  const rows = NUTRI.filter(([k]) => typeof nu[k] === "number" && isFinite(nu[k]));
+  if (rows.length) {
+    const t = el("table", "nutri");
+    t.append(el("caption", "", "영양정보"));
+    const tb = el("tbody");
+    rows.forEach(([k, label, unit]) => {
+      const tr = el("tr");
+      const th = el("th", "", label); th.scope = "row";
+      tr.append(th, el("td", "", nu[k].toLocaleString("ko-KR") + " " + unit));
+      tb.append(tr);
+    });
+    t.append(tb);
+    body.append(t);
+    body.append(el("p", "note", "기준(사이즈·1회 제공량)은 카페마다 달라요. 정확한 값은 공식 사이트에서 확인해 주세요."));
+  } else {
+    body.append(el("p", "nonutri", "영양정보: 이 카페는 공식 사이트에서 가져오지 못했어요"));
+  }
+  body.append(el("p", "price", "가격: 공식 앱·매장에서 확인해 주세요"));
+
+  const acts = el("div", "d-actions");
+  const link = isHttp(i.detailUrl) ? i.detailUrl : (isHttp(i.url) ? i.url : (isHttp(b.site) ? b.site : ""));
+  if (link) {
+    const a = el("a", "btn", "공식 사이트에서 보기 ↗");
+    a.href = link; a.target = "_blank"; a.rel = "noopener noreferrer";
+    acts.append(a);
+  }
+  acts.append(makeFavBtn(b.id, i, "on-dialog", true));
+  body.append(acts);
+  dlg.append(body);
+
+  document.body.classList.add("modal-open");    // 뒤 화면이 같이 스크롤되지 않게 해요
+  if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
+}
+function setupDialog() {
+  const dlg = $("detail");
+  dlg.addEventListener("close", () => {
+    document.body.classList.remove("modal-open");
+    const o = S.opener; S.opener = null;
+    if (S.view === "favs") renderPanel();       // 상세에서 찜을 해제했으면 찜 목록에서도 빠져요
+    if (o && o.isConnected) o.focus();          // 열기 전 자리로 돌아가요
+    else { const t = $("favsTitle") || $("panel"); t.focus(); }
+  });
+  dlg.addEventListener("click", (ev) => { if (ev.target === dlg) dlg.close(); });   // 바깥(어두운 곳)을 눌러도 닫혀요
+}
+
+// ---------- 내 사용 기록 (이 기기 안에만 저장돼요) ----------
+function usageSummary() {
+  const days = readVisitDays();
+  return { n: days.length, first: days[0] || "", last: days[days.length - 1] || "" };
+}
+function usageLine() {
+  const u = usageSummary();
+  return "방문일수 " + u.n + " / 찜 " + S.favs.length + " / 관심 카페 " + S.follows.length + " / 첫 방문 " + (u.first || "기록 없음");
+}
+function renderUsage() {
+  const box = $("usage");
+  const keep = box.querySelector(".u-out");   // 복사 결과 문구는 다시 그려도 유지해요
+  const keepText = keep ? keep.textContent : "";
+  box.hidden = false;
+  box.textContent = "";
+  const u = usageSummary();
+  const h = el("h2", "", "내 사용 기록");
+  h.id = "usageTitle";
+  box.append(h);
+  const p = el("p", "u-main");
+  if (u.n <= 1) p.textContent = "첫 방문이에요 · 찜 " + S.favs.length + "개 · 관심 카페 " + S.follows.length + "곳";
+  else p.textContent = "이 기기에서 방문한 날 " + u.n + "일 (첫 방문 " + fmtMD(u.first) + " · 가장 최근 " + fmtMD(u.last) + ") · 찜 " + S.favs.length + "개 · 관심 카페 " + S.follows.length + "곳";
+  box.append(p);
+  box.append(el("p", "note", "이 기록은 이 기기 안에만 저장되고 서버로 보내지 않아요. 개인정보를 모으지 않아요."));
+  const row = el("div", "u-row");
+  const cp = el("button", "btn small", "기록 복사");
+  cp.type = "button";
+  const out = el("p", "note u-out", keepText && keepText.indexOf("복사했어요") === 0 ? keepText : "");
+  out.setAttribute("role", "status");
+  const manual = (line) => {   // 복사가 막힌 브라우저: 선택하기 쉬운 글자로 보여줘요
+    const inp = el("input", "u-input");
+    inp.type = "text"; inp.readOnly = true; inp.value = line;
+    inp.setAttribute("aria-label", "복사할 기록 한 줄");
+    out.textContent = "복사가 막혀 있어요. 아래 글자를 직접 복사해 주세요. ";
+    out.append(inp);
+    inp.focus(); inp.select();
+  };
+  cp.onclick = async () => {
+    const line = usageLine();
+    try {
+      if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error("no-clipboard");
+      await navigator.clipboard.writeText(line);
+      out.textContent = "복사했어요: " + line;
+    } catch (e) { manual(line); }
+  };
+  row.append(cp);
+  box.append(row, out);
+}
+
 function renderAll() {
   renderUpdated();
-  renderBanner();
+  renderAlert();
   renderChips();
   renderPanel();
+  renderUsage();
 }
 
 // ---------- 갱신 영역 ----------
@@ -724,5 +1179,10 @@ async function init() {
   renderAll();
   renderRefresh();
 }
+S.favs = readList(FAV_KEY);
+S.favNames = readMap(NAMES_KEY);
+S.follows = readList(FOLLOW_KEY);
+initVisit();
+setupDialog();
 renderRefresh();
 init();

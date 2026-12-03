@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T01:52:21.687Z",
+  "generatedAt": "2026-12-03T13:41:37.925Z",
   "brands": [
     {
       "id": "starbucks",
@@ -8,8 +8,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요.",
       "status": "ok",
-      "checkedAt": "2026-12-03T01:52:21.687Z",
-      "lastOk": "2026-12-03T01:52:21.687Z",
+      "checkedAt": "2026-12-03T13:41:37.925Z",
+      "lastOk": "2026-12-03T13:41:37.925Z",
       "items": [
         {
           "key": "sb-9200000006412",
@@ -20,6 +20,16 @@
           "category": "티 라떼",
           "released": "2026-09-29",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000006412",
+          "nutrition": {
+            "kcal": 310,
+            "sugar_g": 29,
+            "caffeine_mg": 65,
+            "protein_g": 9,
+            "fat_g": 16,
+            "sodium_mg": 180,
+            "carbs_g": 32
+          },
           "firstSeen": null
         },
         {
@@ -31,6 +41,16 @@
           "category": "라떼",
           "released": "2026-08-26",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000002259",
+          "nutrition": {
+            "kcal": 345,
+            "sugar_g": 35,
+            "caffeine_mg": 75,
+            "protein_g": 9,
+            "fat_g": 17,
+            "sodium_mg": 200,
+            "carbs_g": 39
+          },
           "firstSeen": null
         },
         {
@@ -42,6 +62,16 @@
           "category": "티 라떼",
           "released": "2026-10-21",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007324",
+          "nutrition": {
+            "kcal": 300,
+            "sugar_g": 36,
+            "caffeine_mg": 80,
+            "protein_g": 6,
+            "fat_g": 14,
+            "sodium_mg": 90,
+            "carbs_g": 38
+          },
           "firstSeen": null
         },
         {
@@ -53,6 +83,16 @@
           "category": "라떼",
           "released": "2026-10-22",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000006514",
+          "nutrition": {
+            "kcal": 285,
+            "sugar_g": 28,
+            "caffeine_mg": 100,
+            "protein_g": 8,
+            "fat_g": 13,
+            "sodium_mg": 180,
+            "carbs_g": 34
+          },
           "firstSeen": null
         },
         {
@@ -64,6 +104,15 @@
           "category": "브루드 티",
           "released": "2026-10-21",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000006555",
+          "nutrition": {
+            "kcal": 210,
+            "sugar_g": 44,
+            "caffeine_mg": 0,
+            "protein_g": 0,
+            "sodium_mg": 10,
+            "carbs_g": 52
+          },
           "firstSeen": null
         },
         {
@@ -75,6 +124,16 @@
           "category": "라떼",
           "released": "2026-10-22",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=128198",
+          "nutrition": {
+            "kcal": 285,
+            "sugar_g": 31,
+            "caffeine_mg": 75,
+            "protein_g": 8,
+            "fat_g": 13,
+            "sodium_mg": 220,
+            "carbs_g": 33
+          },
           "firstSeen": null
         },
         {
@@ -86,6 +145,15 @@
           "category": "브루드 티",
           "released": "2026-08-28",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007178",
+          "nutrition": {
+            "kcal": 11,
+            "sugar_g": 0,
+            "caffeine_mg": 75,
+            "protein_g": 1,
+            "sodium_mg": 5,
+            "carbs_g": 2
+          },
           "firstSeen": null
         },
         {
@@ -97,6 +165,15 @@
           "category": "브루드 티",
           "released": "2026-08-28",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007181",
+          "nutrition": {
+            "kcal": 8,
+            "sugar_g": 0,
+            "caffeine_mg": 25,
+            "protein_g": 1,
+            "sodium_mg": 0,
+            "carbs_g": 2
+          },
           "firstSeen": null
         },
         {
@@ -108,6 +185,16 @@
           "category": "초콜릿",
           "released": "2026-11-18",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007330",
+          "nutrition": {
+            "kcal": 335,
+            "sugar_g": 36,
+            "caffeine_mg": 11,
+            "protein_g": 9,
+            "fat_g": 17,
+            "sodium_mg": 190,
+            "carbs_g": 37
+          },
           "firstSeen": null
         },
         {
@@ -119,6 +206,16 @@
           "category": "티 라떼",
           "released": "2026-08-28",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007161",
+          "nutrition": {
+            "kcal": 295,
+            "sugar_g": 28,
+            "caffeine_mg": 20,
+            "protein_g": 9,
+            "fat_g": 15,
+            "sodium_mg": 150,
+            "carbs_g": 31
+          },
           "firstSeen": null
         },
         {
@@ -130,6 +227,16 @@
           "category": "브루드 티",
           "released": "2026-11-18",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007336",
+          "nutrition": {
+            "kcal": 220,
+            "sugar_g": 40,
+            "caffeine_mg": 1,
+            "protein_g": 0,
+            "fat_g": 0,
+            "sodium_mg": 15,
+            "carbs_g": 54
+          },
           "firstSeen": null
         },
         {
@@ -141,6 +248,16 @@
           "category": "라떼",
           "released": "2026-11-27",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007353",
+          "nutrition": {
+            "kcal": 385,
+            "sugar_g": 41,
+            "caffeine_mg": 75,
+            "protein_g": 7,
+            "fat_g": 14,
+            "sodium_mg": 190,
+            "carbs_g": 58
+          },
           "firstSeen": "2026-11-27"
         },
         {
@@ -152,6 +269,16 @@
           "category": "아메리카노",
           "released": "2026-02-24",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000006840",
+          "nutrition": {
+            "kcal": 10,
+            "sugar_g": 0,
+            "caffeine_mg": 150,
+            "protein_g": 1,
+            "fat_g": 0,
+            "sodium_mg": 0,
+            "carbs_g": 2
+          },
           "firstSeen": null
         },
         {
@@ -163,6 +290,15 @@
           "category": "기타",
           "released": "2026-11-25",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007428",
+          "nutrition": {
+            "kcal": 195,
+            "sugar_g": 44,
+            "caffeine_mg": 88,
+            "protein_g": 0,
+            "sodium_mg": 25,
+            "carbs_g": 52
+          },
           "firstSeen": null
         },
         {
@@ -174,6 +310,16 @@
           "category": "블렌디드 크림",
           "released": "2026-11-25",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007427",
+          "nutrition": {
+            "kcal": 295,
+            "sugar_g": 35,
+            "caffeine_mg": 0,
+            "protein_g": 2,
+            "fat_g": 13,
+            "sodium_mg": 270,
+            "carbs_g": 46
+          },
           "firstSeen": null
         },
         {
@@ -185,6 +331,16 @@
           "category": "라떼",
           "released": "2026-11-25",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007430",
+          "nutrition": {
+            "kcal": 470,
+            "sugar_g": 33,
+            "caffeine_mg": 75,
+            "protein_g": 11,
+            "fat_g": 29,
+            "sodium_mg": 200,
+            "carbs_g": 42
+          },
           "firstSeen": null
         },
         {
@@ -196,6 +352,7 @@
           "category": "(CF)Crafted Food",
           "released": "2026-11-26",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006960",
           "firstSeen": null
         },
         {
@@ -207,6 +364,7 @@
           "category": "(CF)Crafted Food",
           "released": "2026-11-26",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006961",
           "firstSeen": null
         },
         {
@@ -218,6 +376,7 @@
           "category": "홀케이크(크리스마스)",
           "released": "2026-11-09",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006287",
           "firstSeen": null
         },
         {
@@ -229,6 +388,7 @@
           "category": "홀케이크(크리스마스)",
           "released": "2026-11-09",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006952",
           "firstSeen": null
         },
         {
@@ -240,6 +400,7 @@
           "category": "(CF)Crafted Food",
           "released": "2026-11-26",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006988",
           "firstSeen": null
         },
         {
@@ -251,6 +412,7 @@
           "category": "홀케이크(크리스마스)",
           "released": "2026-11-09",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006950",
           "firstSeen": null
         },
         {
@@ -262,6 +424,7 @@
           "category": "홀케이크(크리스마스)",
           "released": "2026-11-09",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006951",
           "firstSeen": null
         },
         {
@@ -273,6 +436,7 @@
           "category": "(CF)Crafted Food",
           "released": "2026-11-26",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006986",
           "firstSeen": null
         },
         {
@@ -284,6 +448,7 @@
           "category": "홀케이크(크리스마스)",
           "released": "2026-11-09",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006953",
           "firstSeen": null
         },
         {
@@ -295,6 +460,7 @@
           "category": "홀케이크(크리스마스)",
           "released": "2026-11-09",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006954",
           "firstSeen": null
         },
         {
@@ -306,6 +472,7 @@
           "category": "(CF)Crafted Food",
           "released": "2026-11-26",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006989",
           "firstSeen": null
         },
         {
@@ -317,6 +484,7 @@
           "category": "(CF)Crafted Food",
           "released": "2026-11-26",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006987",
           "firstSeen": null
         },
         {
@@ -328,6 +496,16 @@
           "category": "패스츄리",
           "released": "2026-10-21",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006892",
+          "nutrition": {
+            "kcal": 369,
+            "sugar_g": 15,
+            "caffeine_mg": 0,
+            "protein_g": 7,
+            "fat_g": 17,
+            "sodium_mg": 490,
+            "carbs_g": 47
+          },
           "firstSeen": null
         },
         {
@@ -339,6 +517,16 @@
           "category": "조각케이크",
           "released": "2026-10-21",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006895",
+          "nutrition": {
+            "kcal": 978,
+            "sugar_g": 75,
+            "caffeine_mg": 0,
+            "protein_g": 16,
+            "fat_g": 54,
+            "sodium_mg": 310,
+            "carbs_g": 107
+          },
           "firstSeen": null
         },
         {
@@ -350,6 +538,7 @@
           "category": "조각케이크",
           "released": "2026-11-13",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000004969",
           "firstSeen": null
         },
         {
@@ -361,6 +550,7 @@
           "category": "쿠키",
           "released": "2026-11-13",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006906",
           "firstSeen": null
         },
         {
@@ -372,6 +562,7 @@
           "category": "조각케이크",
           "released": "2026-11-13",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006922",
           "firstSeen": null
         },
         {
@@ -383,6 +574,16 @@
           "category": "조각케이크",
           "released": "2026-10-21",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006893",
+          "nutrition": {
+            "kcal": 1028,
+            "sugar_g": 80,
+            "caffeine_mg": 0,
+            "protein_g": 10,
+            "fat_g": 72,
+            "sodium_mg": 904,
+            "carbs_g": 85
+          },
           "firstSeen": null
         },
         {
@@ -394,6 +595,7 @@
           "category": "샌드위치",
           "released": "2026-11-13",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006829",
           "firstSeen": null
         },
         {
@@ -405,6 +607,7 @@
           "category": "마카롱",
           "released": "2026-11-13",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006947",
           "firstSeen": null
         },
         {
@@ -416,6 +619,16 @@
           "category": "샌드위치",
           "released": "2026-10-21",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006885",
+          "nutrition": {
+            "kcal": 474,
+            "sugar_g": 6,
+            "caffeine_mg": 0,
+            "protein_g": 16,
+            "fat_g": 26,
+            "sodium_mg": 847,
+            "carbs_g": 44
+          },
           "firstSeen": null
         },
         {
@@ -427,6 +640,16 @@
           "category": "조각케이크",
           "released": "2026-10-21",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006894",
+          "nutrition": {
+            "kcal": 640,
+            "sugar_g": 47,
+            "caffeine_mg": 0,
+            "protein_g": 4,
+            "fat_g": 48,
+            "sodium_mg": 440,
+            "carbs_g": 48
+          },
           "firstSeen": null
         },
         {
@@ -438,17 +661,16 @@
           "category": "마카롱",
           "released": "2026-10-21",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006921",
-          "name": "스트로베리 요거트 케이크",
-          "en": "",
-          "desc": "촉촉한 시트와 부드러운 생크림 사이에 상큼 달콤한 딸기 요거트 크림과 딸기 콩포트가 들어간 다채로운 딸기의 매력을 가득 담은 케이크입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006921%5D_20261105132822405.jpg",
-          "category": "조각케이크",
-          "released": "2026-11-13",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006888",
+          "nutrition": {
+            "kcal": 172,
+            "sugar_g": 20,
+            "caffeine_mg": 0,
+            "protein_g": 3,
+            "fat_g": 8,
+            "sodium_mg": 15,
+            "carbs_g": 22
+          },
           "firstSeen": null
         },
         {
@@ -460,6 +682,7 @@
           "category": "초콜릿",
           "released": "2026-11-13",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006141",
           "firstSeen": null
         },
         {
@@ -471,6 +694,7 @@
           "category": "초콜릿",
           "released": "2026-11-13",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006949",
           "firstSeen": null
         },
         {
@@ -482,6 +706,16 @@
           "category": "조각케이크",
           "released": "2026-10-21",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006896",
+          "nutrition": {
+            "kcal": 288,
+            "sugar_g": 23,
+            "caffeine_mg": 0,
+            "protein_g": 3,
+            "fat_g": 20,
+            "sodium_mg": 140,
+            "carbs_g": 24
+          },
           "firstSeen": null
         },
         {
@@ -493,6 +727,7 @@
           "category": "마카롱",
           "released": "2026-11-13",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006948",
           "firstSeen": null
         },
         {
@@ -504,150 +739,8 @@
           "category": "쿠키",
           "released": "2026-11-13",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006907",
           "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006228",
-          "name": "코리아 리유저블백 M",
-          "en": "",
-          "desc": "한국의 멋을 담아낸 코리아 리유저블 백 M 입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2025/11/%5B9300000006228%5D_20251128095517514.jpg",
-          "category": "기타",
-          "released": "2025-12-11",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006229",
-          "name": "코리아 리유저블백 XL",
-          "en": "",
-          "desc": "한국의 멋을 담아낸 코리아 리유저블 백 XL입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2025/11/%5B9300000006229%5D_20251128095639154.jpg",
-          "category": "기타",
-          "released": "2025-12-11",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006150",
-          "name": "호작도 핀배지",
-          "en": "",
-          "desc": "전통 호작도의 상징인 호랑이와 까치를 현대적으로 풀어낸 호작도 핀배지입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2025/10/%5B9300000006150%5D_20251015105128345.jpg",
-          "category": "기타",
-          "released": "2025-10-16",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006749",
-          "name": "SS 남산마루 모카 텀블러 444ml",
-          "en": "",
-          "desc": "일월오봉도와 남산의 풍경을 모티프로 현대적으로 풀어낸 SS 남산마루 모카 텀블러 444ml입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006749%5D_20261124105558987.jpg",
-          "category": "지역/매장 특화",
-          "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-11-29"
-        },
-        {
-          "key": "sb-9300000006748",
-          "name": "SS 단풍 마중 조이 텀블러 473ml",
-          "en": "",
-          "desc": "노랗게 물든 단풍이 아름다운 남산의 가을 풍경을 담아낸 SS 단풍 마중 조이 텀블러 473ml입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006748%5D_20261124105359027.jpg",
-          "category": "지역/매장 특화",
-          "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-12-03"
-        },
-        {
-          "key": "sb-9300000006747",
-          "name": "SS 벚꽃 나들이 조이 텀블러 473ml",
-          "en": "",
-          "desc": "벚꽃이 만개한 남산의 봄 풍경을 담아낸 SS 벚꽃 나들이 조이 텀블러 473ml입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006747%5D_20261124105141229.jpg",
-          "category": "지역/매장 특화",
-          "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-12-03"
-        },
-        {
-          "key": "sb-9300000006746",
-          "name": "SS 야경 달빛 조이 텀블러 473ml",
-          "en": "",
-          "desc": "남산 케이블카에서 바라본 서울 야경을 담아낸 SS 야경 달빛 조이 텀블러 473ml입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006746%5D_20261124104924872.jpg",
-          "category": "지역/매장 특화",
-          "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-12-03"
-        },
-        {
-          "key": "sb-9300000006238",
-          "name": "광장마켓 에코백",
-          "en": "",
-          "desc": "[광장마켓 특화 MD] 광장시장의 활기찬 모습을 일러스트로 한눈에 담은 광장마켓 에코백입니다",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2025/10/%5B9300000006238%5D_20251031095712191.jpg",
-          "category": "지역/매장 특화",
-          "released": "2025-11-06",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-12-03"
-        },
-        {
-          "key": "sb-9300000006904",
-          "name": "남산마루 마그넷(Day)",
-          "en": "",
-          "desc": "벚꽃과 까치를 모티프로 남산의 봄 풍경을 담아낸 남산마루 마그넷(Day) 입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006904%5D_20261125123504917.jpg",
-          "category": "기타",
-          "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-11-27"
-        },
-        {
-          "key": "sb-9300000006744",
-          "name": "남산마루 마그넷(Night)",
-          "en": "",
-          "desc": "서울의 활기찬 밤 풍경을 담아낸 남산마루 마그넷 (Night)입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006744%5D_20261125123637067.jpg",
-          "category": "지역/매장 특화",
-          "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-11-27"
-        },
-        {
-          "key": "sb-9300000006929",
-          "name": "SS 스위트 헬로키티 코나 텀블러 237ml",
-          "en": "",
-          "desc": "레드 컬러에 니트 슬리브와 헬로키티 피규어가 포인트인 237ml 용량의 코나 텀블러입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006929%5D_20261125095003997.jpg",
-          "category": "음료",
-          "released": "2026-12-02",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-12-03"
-        },
-        {
-          "key": "sb-9300000006925",
-          "name": "스위트 그린리본 헬로키티 인형",
-          "en": "",
-          "desc": "그린 리본 포인트와 산타 모자를 쓴 헬로키티에 탈부착 가능한 소금빵 참을 더해 소장 가치를 높인 헬로키티 인형입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006925%5D_20261125092703497.jpg",
-          "category": "기타",
-          "released": "2026-12-02",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-12-02"
-        },
-        {
-          "key": "sb-9300000006924",
-          "name": "스위트 헬로키티 미니 오너먼트 세트 (3P)",
-          "en": "",
-          "desc": "소금빵, 케이크, 카스텔라와 헬로키티의 사랑스러운 조합을 담은 미니 오너먼트 세트(3p) 입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006924%5D_20261125092137170.jpg",
-          "category": "오나먼트",
-          "released": "2026-12-02",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-12-02"
         }
       ]
     },
@@ -658,8 +751,8 @@
       "mode": "official",
       "note": "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-03T01:52:21.687Z",
-      "lastOk": "2026-12-03T01:52:21.687Z",
+      "checkedAt": "2026-12-03T13:41:37.925Z",
+      "lastOk": "2026-12-03T13:41:37.925Z",
       "items": [
         {
           "key": "ed-ICED 대추 수정과",
@@ -758,8 +851,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-03T01:52:21.687Z",
-      "lastOk": "2026-12-03T01:52:21.687Z",
+      "checkedAt": "2026-12-03T13:41:37.925Z",
+      "lastOk": "2026-12-03T13:41:37.925Z",
       "items": [
         {
           "key": "pk-미니언즈 초코바나나 라떼 HOT",
@@ -913,8 +1006,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 60일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-03T01:52:21.687Z",
-      "lastOk": "2026-12-03T01:52:21.687Z",
+      "checkedAt": "2026-12-03T13:41:37.925Z",
+      "lastOk": "2026-12-03T13:41:37.925Z",
       "items": [
         {
           "key": "mg-딥 초코 체리 프라페",
@@ -990,11 +1083,31 @@
       "site": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 12개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
-      "status": "error",
-      "error": "컴포즈 메뉴 페이지를 하나도 읽지 못했어요",
-      "checkedAt": "2026-12-03T01:52:21.687Z",
-      "lastOk": "2026-11-26T07:44:23.423Z",
+      "status": "ok",
+      "checkedAt": "2026-12-03T13:41:37.925Z",
+      "lastOk": "2026-12-03T13:41:37.925Z",
       "items": [
+        {
+          "key": "cp-대추쌍화차",
+          "name": "대추쌍화차",
+          "en": "",
+          "desc": "",
+          "image": "https://composecoffee.com/files/attach/images/272857/985/367/77f14d06a77ad85d63d953f04fe0b35c.jpg",
+          "category": "추천메뉴",
+          "released": null,
+          "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
+          "detailUrl": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryItem&category_srl=301298&item_srl=367985",
+          "nutrition": {
+            "volume_ml": 591,
+            "kcal": 228,
+            "sodium_mg": 7,
+            "carbs_g": 43,
+            "sugar_g": 38,
+            "fat_g": 5,
+            "protein_g": 3
+          },
+          "firstSeen": "2026-12-03"
+        },
         {
           "key": "cp-쫄깃분모자떡볶이",
           "name": "쫄깃분모자떡볶이",
@@ -1004,6 +1117,15 @@
           "category": "푸드ㆍ디저트",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=308857",
+          "detailUrl": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryItem&category_srl=308857&item_srl=351025",
+          "nutrition": {
+            "kcal": 465,
+            "sodium_mg": 1295,
+            "carbs_g": 107,
+            "sugar_g": 25,
+            "fat_g": 1.3,
+            "protein_g": 7
+          },
           "firstSeen": null
         },
         {
@@ -1015,6 +1137,15 @@
           "category": "푸드ㆍ디저트",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=308857",
+          "detailUrl": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryItem&category_srl=308857&item_srl=351023",
+          "nutrition": {
+            "kcal": 170,
+            "sodium_mg": 310,
+            "carbs_g": 22,
+            "sugar_g": 4,
+            "fat_g": 7,
+            "protein_g": 5
+          },
           "firstSeen": null
         },
         {
@@ -1026,6 +1157,15 @@
           "category": "푸드ㆍ디저트",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=308857",
+          "detailUrl": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryItem&category_srl=308857&item_srl=351021",
+          "nutrition": {
+            "kcal": 185,
+            "sodium_mg": 370,
+            "carbs_g": 22,
+            "sugar_g": 4,
+            "fat_g": 9,
+            "protein_g": 5
+          },
           "firstSeen": null
         },
         {
@@ -1037,6 +1177,17 @@
           "category": "추천메뉴",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
+          "detailUrl": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryItem&category_srl=301298&item_srl=350348",
+          "nutrition": {
+            "volume_ml": 591,
+            "kcal": 439,
+            "sodium_mg": 249,
+            "carbs_g": 50,
+            "sugar_g": 48,
+            "fat_g": 18,
+            "protein_g": 5,
+            "caffeine_mg": 3
+          },
           "firstSeen": null
         },
         {
@@ -1048,6 +1199,16 @@
           "category": "추천메뉴",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
+          "detailUrl": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryItem&category_srl=301298&item_srl=350346",
+          "nutrition": {
+            "volume_ml": 591,
+            "kcal": 599,
+            "sodium_mg": 352,
+            "carbs_g": 89,
+            "sugar_g": 80,
+            "fat_g": 17,
+            "protein_g": 6
+          },
           "firstSeen": null
         },
         {
@@ -1059,6 +1220,17 @@
           "category": "추천메뉴",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
+          "detailUrl": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryItem&category_srl=301298&item_srl=350344",
+          "nutrition": {
+            "volume_ml": 591,
+            "kcal": 385,
+            "sodium_mg": 246,
+            "carbs_g": 43,
+            "sugar_g": 40,
+            "fat_g": 19,
+            "protein_g": 9,
+            "caffeine_mg": 124
+          },
           "firstSeen": null
         },
         {
@@ -1070,6 +1242,16 @@
           "category": "추천메뉴",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
+          "detailUrl": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryItem&category_srl=301298&item_srl=350340",
+          "nutrition": {
+            "volume_ml": 591,
+            "kcal": 377,
+            "sodium_mg": 242,
+            "carbs_g": 41,
+            "sugar_g": 40,
+            "fat_g": 19,
+            "protein_g": 9
+          },
           "firstSeen": null
         },
         {
@@ -1081,6 +1263,14 @@
           "category": "추천메뉴",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
+          "detailUrl": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryItem&category_srl=301298&item_srl=350336",
+          "nutrition": {
+            "volume_ml": 591,
+            "kcal": 263,
+            "carbs_g": 66,
+            "sugar_g": 54,
+            "protein_g": 1
+          },
           "firstSeen": null
         },
         {
@@ -1092,6 +1282,15 @@
           "category": "추천메뉴",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
+          "detailUrl": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryItem&category_srl=301298&item_srl=350332",
+          "nutrition": {
+            "kcal": 445,
+            "sodium_mg": 300,
+            "carbs_g": 51,
+            "sugar_g": 31,
+            "fat_g": 24,
+            "protein_g": 6
+          },
           "firstSeen": null
         },
         {
@@ -1103,6 +1302,15 @@
           "category": "추천메뉴",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
+          "detailUrl": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryItem&category_srl=301298&item_srl=350330",
+          "nutrition": {
+            "kcal": 436,
+            "sodium_mg": 152,
+            "carbs_g": 50,
+            "sugar_g": 39,
+            "fat_g": 23,
+            "protein_g": 7
+          },
           "firstSeen": null
         },
         {
@@ -1114,17 +1322,15 @@
           "category": "추천메뉴",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
-          "firstSeen": null
-        },
-        {
-          "key": "cp-팥절미 소프트",
-          "name": "팥절미 소프트",
-          "en": "",
-          "desc": "",
-          "image": "https://composecoffee.com/files/attach/images/272857/974/349/605d00821d4c1acc308734c01757a840.jpg",
-          "category": "추천메뉴",
-          "released": null,
-          "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
+          "detailUrl": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryItem&category_srl=301298&item_srl=350328",
+          "nutrition": {
+            "kcal": 307,
+            "sodium_mg": 129,
+            "carbs_g": 22,
+            "sugar_g": 19,
+            "fat_g": 22,
+            "protein_g": 3
+          },
           "firstSeen": null
         }
       ]
@@ -1135,10 +1341,9 @@
       "site": "https://mo.twosome.co.kr/mn/menuInfoList.do",
       "mode": "official",
       "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
-      "status": "error",
-      "error": "HTTP 403 (https://mo.twosome.co.kr/mn/menuInfoListAjax.json)",
-      "checkedAt": "2026-12-03T01:52:21.687Z",
-      "lastOk": "2026-11-26T07:44:23.423Z",
+      "status": "ok",
+      "checkedAt": "2026-12-03T13:41:37.925Z",
+      "lastOk": "2026-12-03T13:41:37.925Z",
       "items": [
         {
           "key": "ts-10193884",
@@ -1207,6 +1412,39 @@
           "firstSeen": null
         },
         {
+          "key": "ts-30702432",
+          "name": "윈터 스노우맨",
+          "en": "Winter Snowman",
+          "desc": "",
+          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702432_01_01_20261027120434.jpg?width=600&height=600&q=100",
+          "category": "홀케이크 · 홀케이크",
+          "released": null,
+          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+          "firstSeen": "2026-12-03"
+        },
+        {
+          "key": "ts-30702613",
+          "name": "스트로베리 썰매",
+          "en": "Strawberry Sleigh",
+          "desc": "",
+          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702613_01_01_20261027013331.jpg?width=600&height=600&q=100",
+          "category": "홀케이크 · 홀케이크",
+          "released": null,
+          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+          "firstSeen": "2026-12-03"
+        },
+        {
+          "key": "ts-30702614",
+          "name": "윈터 레드 베리",
+          "en": "Winter Red Berry",
+          "desc": "",
+          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702614_01_01_20261027013358.jpg?width=600&height=600&q=100",
+          "category": "홀케이크 · 홀케이크",
+          "released": null,
+          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
+          "firstSeen": "2026-12-03"
+        },
+        {
           "key": "ts-30702615",
           "name": "윈터 딥 쇼콜라",
           "en": "Winter Deep Chocolat",
@@ -1259,7 +1497,7 @@
       "mode": "unsupported",
       "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
       "status": "unsupported",
-      "checkedAt": "2026-12-03T01:52:21.687Z",
+      "checkedAt": "2026-12-03T13:41:37.925Z",
       "items": []
     }
   ]

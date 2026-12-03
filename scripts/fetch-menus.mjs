@@ -28,6 +28,24 @@ function decode(s = "") {
 }
 const ymd = (s) => (s && /^\d{8}$/.test(s) ? `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}` : null);
 
+// 영양정보용: "12.5" 같은 글자를 숫자로 바꿔요. 빈 칸·글자가 섞인 값은 undefined (= 없음)
+function toNum(v) {
+  if (typeof v === "number") return Number.isFinite(v) ? v : undefined;
+  if (typeof v !== "string") return undefined;
+  const s = v.replace(/,/g, "").trim();
+  return /^\d+(\.\d+)?$/.test(s) ? Number(s) : undefined;
+}
+// { kcal: "80", sugar_g: "" ... } → 숫자인 것만 남겨요. 읽힌 값이 하나도 없거나 전부 0이면
+// (사이트가 값을 안 채운 것으로 보고) 통째로 생략해요 — 0으로 지어내지 않아요.
+function cleanNutrition(raw) {
+  const out = {};
+  for (const [k, v] of Object.entries(raw)) {
+    const n = toNum(v);
+    if (n !== undefined) out[k] = n;
+  }
+  return Object.values(out).some((n) => n > 0) ? out : undefined;
+}
+
 async function http(url, opts = {}) {
   const res = await fetch(url, {
     ...opts,
@@ -40,6 +58,8 @@ async function http(url, opts = {}) {
 
 // ---------- 카페별 수집 함수 ----------
 // 각 함수는 [{ key, name, en, desc, image, category, released, url }] 를 돌려줘요.
+// 선택 필드(없으면 필드 자체를 생략): detailUrl(공식 상세 주소), nutrition({ kcal, sugar_g, caffeine_mg,
+//   protein_g, fat_g, sodium_mg, carbs_g, volume_ml } — 숫자만, 읽힌 것만)
 
 // 스타벅스: 공식 데이터에 신메뉴 표시(newicon=Y)와 시작일(new_SDATE)이 있어요.
 async function starbucks() {
@@ -76,6 +96,12 @@ async function starbucks() {
           category: isSeasonName ? p.label : (m.cate_NAME || p.label),
           released: ymd(m.new_SDATE),
           url: base + p.path,
+          // 공식 상세 페이지 (음료는 drink_view, 푸드는 food_view — 둘 다 curl 로 200 확인함)
+          detailUrl: `${base}${p.path.replace("_list.do", "_view.do")}?product_cd=${m.product_CD}`,
+          nutrition: cleanNutrition({
+            kcal: m.kcal, sugar_g: m.sugars, caffeine_mg: m.caffeine, protein_g: m.protein,
+            fat_g: m.fat, sodium_mg: m.sodium, carbs_g: m.chabo,
+          }),
           seasonOnly: isSeasonName,
         });
       }
@@ -83,12 +109,19 @@ async function starbucks() {
     }
   }
   // 굿즈(텀블러·머그 등)는 메뉴가 아니라서 빼요.
-  const MERCH = /텀블러|머그|글라스|에코백|패브릭|스트로|케이스|카드|보냉|MD/;
-  let list = [...seen.values()].filter((m) => !MERCH.test(m.category));
+  // 카테고리뿐 아니라 이름으로도 걸러요 (굿즈가 '음료'·'기타' 같은 카테고리로 잘못 올라오는 경우가 있어요).
+  const MERCH = /텀블러|머그|글라스|에코백|패브릭|스트로|케이스|카드|보냉|MD|지역\/매장 특화|오나먼트/;
+  const MERCH_NAME = /텀블러|머그|에코백|리유저블백|핀배지|마그넷|보틀|키링|파우치|인형|담요|쿠션|오너먼트 세트|콜드컵|스트로/;
+  let list = [...seen.values()].filter((m) => !MERCH.test(m.category) && !MERCH_NAME.test(m.name));
   // "X" 와 "아이스 X" 가 둘 다 있으면 "X" 하나만 남겨요 (같은 메뉴의 HOT/ICED 버전)
   const names = new Set(list.map((m) => m.name));
   list = list.filter((m) => !(m.name.startsWith("아이스 ") && names.has(m.name.slice(4))));
-  return list.map(({ seasonOnly, ...rest }) => ({ ...rest, image: encodeURI(rest.image) }));
+  // nutrition 이 비어 있으면(undefined) 필드 자체를 빼요.
+  return list.map(({ seasonOnly, nutrition, ...rest }) => ({
+    ...rest,
+    ...(nutrition ? { nutrition } : {}),
+    image: encodeURI(rest.image),
+  }));
 }
 
 // 투썸플레이스: 전체 메뉴를 받아서 공식 'New' 배지가 붙은 것만 골라요. (카페용품/굿즈는 제외)
@@ -203,9 +236,27 @@ const COMPOSE_CATEGORIES = [       // 컴포즈 메뉴 카테고리 번호와 �
   [301298, "추천메뉴"], [303364, "커피ㆍ콜드브루"], [303365, "베버리지"], [303366, "프라페ㆍ스무디"],
   [303367, "밀크쉐이크"], [303368, "에이드ㆍ주스"], [303369, "티"], [308857, "푸드ㆍ디저트"], [303371, "아이스크림"],
 ];
-async function compose() {
+// 상세 페이지의 '제품 영양 정보' 칸 이름 → 우리 필드 이름
+const COMPOSE_NUTRITION_LABELS = {
+  "컵용량": "volume_ml", "칼로리": "kcal", "나트륨": "sodium_mg", "탄수화물": "carbs_g",
+  "당류": "sugar_g", "지방": "fat_g", "단백질": "protein_g", "카페인": "caffeine_mg",
+};
+async function compose({ old } = {}) {
   const base = "https://composecoffee.com";
   const listUrl = (c) => `${base}/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=${c}`;
+  const detailUrl = (c, srl) => `${base}/index.php?mid=compose&act=dispCafemenuGalleryItem&category_srl=${c}&item_srl=${srl}`;
+  const oldByKey = new Map((old?.items || []).map((i) => [i.key, i]));
+  // 메뉴 하나의 상세 페이지에서 영양정보를 읽어요. 못 읽으면 undefined (그 메뉴만 생략)
+  async function readNutrition(url) {
+    const html = await (await http(url)).text();
+    const raw = {};
+    const re = /cafemenu-nutrition-label">([^<]+)<\/span>\s*<span class="cafemenu-nutrition-value"[^>]*>\s*([^<\s]*)/g;
+    for (const m of html.matchAll(re)) {
+      const field = COMPOSE_NUTRITION_LABELS[m[1].trim()];
+      if (field) raw[field] = m[2];
+    }
+    return cleanNutrition(raw);
+  }
   const all = [];
   let okPages = 0;
   for (const [code, catName] of COMPOSE_CATEGORIES) {
@@ -234,11 +285,22 @@ async function compose() {
     const cur = merged.get(name);
     if (!cur || m.srl > cur.srl) merged.set(name, { ...m, name });
   }
-  return [...merged.values()]
-    .sort((a, b) => b.srl - a.srl)
-    .slice(0, COMPOSE_LATEST_COUNT)
-    .map((m) => ({
-      key: "cp-" + m.name,
+  const picked = [...merged.values()].sort((a, b) => b.srl - a.srl).slice(0, COMPOSE_LATEST_COUNT);
+  const items = [];
+  for (const m of picked) {
+    const key = "cp-" + m.name;
+    const dUrl = detailUrl(m.code, m.srl);
+    let nutrition;
+    try {
+      nutrition = await readNutrition(dUrl);
+    } catch {
+      // 이 메뉴만 실패해도 전체는 계속해요. 이전에 읽어 둔 값(같은 상세 주소)이 있으면 그대로 유지해요.
+      const prevItem = oldByKey.get(key);
+      if (prevItem?.detailUrl === dUrl) nutrition = prevItem.nutrition;
+    }
+    await sleep(300);   // 사이트에 부담을 주지 않도록 쉬어요
+    items.push({
+      key,
       name: m.name,
       en: "",
       desc: "",
@@ -246,7 +308,11 @@ async function compose() {
       category: m.catName,
       released: null,
       url: listUrl(m.code),
-    }));
+      detailUrl: dUrl,
+      ...(nutrition ? { nutrition } : {}),
+    });
+  }
+  return items;
 }
 
 // ---------- 카페 목록 ----------
@@ -308,7 +374,7 @@ export async function runCollector({ onBrand } = {}) {
     }
 
     try {
-      const found = await b.run();
+      const found = await b.run({ old });
       if (found.length === 0 && (old?.items?.length || 0) > 0) {
         // 갑자기 0개가 되면 사이트 구조가 바뀐 것일 수 있어요. 지우지 않고 오류로 표시해요.
         throw new Error("신메뉴가 0개로 읽혔어요 (사이트 구조 변경 가능성). 이전 목록을 유지해요.");

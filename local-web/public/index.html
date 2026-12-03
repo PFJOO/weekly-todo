@@ -20,7 +20,7 @@
     <div class="inner">
       <p class="eyebrow" aria-hidden="true">🎄 CHRISTMAS CAFE EDITION</p>
       <h1><span aria-hidden="true">☕ </span>프랜차이즈 카페 신메뉴</h1>
-      <p class="hint">카페를 눌러 신메뉴를 확인하세요.</p>
+      <p class="hint">출근길 3초 — 오늘 새로 나온 메뉴를 확인하고 마음에 드는 건 ♥ 찜해 두세요.</p>
       <p class="sub" id="updated">불러오는 중...</p>
       <p class="web-only" hidden><a href="/intro">🎄 서비스 소개서 보기</a></p>
     </div>
@@ -28,6 +28,16 @@
 
   <!-- 서버가 꺼졌을 때 등 중요한 안내 (내용이 생기면 스크린리더가 바로 읽어줘요) -->
   <div id="notice" class="notice" role="alert" hidden></div>
+
+  <!-- 새 메뉴 알림 카드 (앱 안 알림: 화면을 열면 알려줘요) -->
+  <section id="news" class="news" aria-label="새 메뉴 알림" hidden></section>
+
+  <!-- 카페 선택: 누르면 바로 그 카페의 신메뉴가 보여요 -->
+  <div class="chips" id="chips" role="group" aria-label="카페 선택과 찜 보기"></div>
+
+  <main id="panel" tabindex="-1" aria-label="선택한 카페의 신메뉴">
+    <div class="state-card" role="status"><span class="spin on" aria-hidden="true"></span><span>신메뉴를 불러오는 중이에요...</span></div>
+  </main>
 
   <!-- 갱신 버튼 영역 -->
   <section class="refresh" aria-labelledby="refreshTitle">
@@ -44,14 +54,8 @@
     <div id="refreshDetail" class="detail" hidden></div>
   </section>
 
-  <!-- 카페 선택: 누르면 바로 그 카페의 신메뉴가 보여요 -->
-  <div class="chips" id="chips" role="group" aria-label="카페 선택"></div>
-
-  <div class="banner" id="banner" hidden></div>
-
-  <main id="panel" tabindex="-1" aria-label="선택한 카페의 신메뉴">
-    <div class="state-card" role="status"><span class="spin on" aria-hidden="true"></span><span>신메뉴를 불러오는 중이에요...</span></div>
-  </main>
+  <!-- 내 사용 기록: 이 기기 안에만 저장돼요 (app.js 가 채워요) -->
+  <section id="usage" class="usage" aria-labelledby="usageTitle" hidden></section>
 
   <p class="foot">
     · 신메뉴 정보는 각 카페 <b>공식 사이트</b>에서 가져와요. <span class="local-only">'지금 최신으로 갱신'은 내 컴퓨터의 인터넷으로 접속해요.</span><br>
@@ -62,6 +66,12 @@
     <span class="web-only" hidden>· 이 웹 버전은 <b>읽기 전용</b>이에요. 신메뉴 목록은 3시간마다 자동으로 확인해서, 바뀌면 이 화면에 반영돼요.<br>
     · 투썸플레이스·컴포즈커피는 공식 사이트가 클라우드 서버의 접속을 막아서, 개발자의 PC에서 갱신할 때만 최신이 돼요.</span>
   </p>
+
+  <!-- 찜·알림 같은 짧은 안내를 스크린리더가 읽어 주는 자리 -->
+  <p id="liveMsg" class="sr-only" role="status" aria-live="polite"></p>
+
+  <!-- 메뉴 상세 창: 내용은 app.js 가 채워요 -->
+  <dialog id="detail" class="detail-dialog" aria-labelledby="dTitle"></dialog>
 
   <noscript><p class="state-card">이 화면은 자바스크립트가 필요해요. 브라우저 설정에서 자바스크립트를 켜 주세요.</p></noscript>
 
