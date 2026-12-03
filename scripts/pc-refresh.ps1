@@ -2,11 +2,13 @@
 # Refreshes the cafe new-menu data FROM THIS PC and pushes it to GitHub.
 # Why: Twosome and Compose block GitHub's cloud servers, but accept a home PC.
 # It works on its OWN copy of the repo (never touches your working folder):
-#   %LOCALAPPDATA%\CafeMenuBot\repo
-# Log: %LOCALAPPDATA%\CafeMenuBot\refresh.log
+#   C:\Users\Public\CafeMenuBot\repo
+# Log: C:\Users\Public\CafeMenuBot\refresh.log
+# NOTE: the folder MUST have an ASCII-only path. A path with Korean letters (for example under
+#       C:\Users\<Korean name>\AppData) makes Task Scheduler fail to start this script (exit 0xFFFD0000).
 # (Kept ASCII-only on purpose: Windows PowerShell 5.1 misreads UTF-8 text in scripts.)
 param(
-  [string]$Base = (Join-Path $env:LOCALAPPDATA 'CafeMenuBot'),
+  [string]$Base = 'C:\Users\Public\CafeMenuBot',
   [string]$NodePath = '',
   [string]$GitPath = ''
 )

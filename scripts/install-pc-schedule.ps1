@@ -12,7 +12,8 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$Base = Join-Path $env:LOCALAPPDATA 'CafeMenuBot'
+# ASCII-only path on purpose: Task Scheduler cannot start the job from a folder whose path has Korean letters.
+$Base = 'C:\Users\Public\CafeMenuBot'
 $RepoCopy = Join-Path $Base 'repo'
 $Job = Join-Path $Base 'pc-refresh.ps1'
 
@@ -48,7 +49,7 @@ if (-not (Test-Path (Join-Path $RepoCopy '.git'))) {
 
 Copy-Item -Force (Join-Path $PSScriptRoot 'pc-refresh.ps1') $Job
 
-$arg = '-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "{0}" -NodePath "{1}" -GitPath "{2}"' -f $Job, $node, $git
+$arg = '-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "{0}" -Base "{3}" -NodePath "{1}" -GitPath "{2}"' -f $Job, $node, $git, $Base
 $action   = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument $arg
 $trigger  = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(2) -RepetitionInterval (New-TimeSpan -Hours $EveryHours)
 $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
