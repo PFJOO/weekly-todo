@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:46:17.614Z",
+  "generatedAt": "2026-12-03T01:52:21.687Z",
   "brands": [
     {
       "id": "starbucks",
@@ -8,8 +8,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요.",
       "status": "ok",
-      "checkedAt": "2026-12-02T01:46:17.614Z",
-      "lastOk": "2026-12-02T01:46:17.614Z",
+      "checkedAt": "2026-12-03T01:52:21.687Z",
+      "lastOk": "2026-12-03T01:52:21.687Z",
       "items": [
         {
           "key": "sb-9200000006412",
@@ -540,17 +540,6 @@
           "firstSeen": null
         },
         {
-          "key": "sb-9300000006750",
-          "name": "SS 남산마루 단테 스트랩 텀블러 355ml",
-          "en": "",
-          "desc": "한국의 전통 회화와 남산 풍경을 담은 챰과, 한국 전통 매듭을 모티프로 현대적으로 풀어낸 SS 남산마루 단테 스트랩 텀블러 355ml입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006750%5D_20261124105913344.jpg",
-          "category": "지역/매장 특화",
-          "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-12-02"
-        },
-        {
           "key": "sb-9300000006749",
           "name": "SS 남산마루 모카 텀블러 444ml",
           "en": "",
@@ -560,6 +549,50 @@
           "released": "2026-11-27",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
           "firstSeen": "2026-11-29"
+        },
+        {
+          "key": "sb-9300000006748",
+          "name": "SS 단풍 마중 조이 텀블러 473ml",
+          "en": "",
+          "desc": "노랗게 물든 단풍이 아름다운 남산의 가을 풍경을 담아낸 SS 단풍 마중 조이 텀블러 473ml입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006748%5D_20261124105359027.jpg",
+          "category": "지역/매장 특화",
+          "released": "2026-11-27",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "firstSeen": "2026-12-03"
+        },
+        {
+          "key": "sb-9300000006747",
+          "name": "SS 벚꽃 나들이 조이 텀블러 473ml",
+          "en": "",
+          "desc": "벚꽃이 만개한 남산의 봄 풍경을 담아낸 SS 벚꽃 나들이 조이 텀블러 473ml입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006747%5D_20261124105141229.jpg",
+          "category": "지역/매장 특화",
+          "released": "2026-11-27",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "firstSeen": "2026-12-03"
+        },
+        {
+          "key": "sb-9300000006746",
+          "name": "SS 야경 달빛 조이 텀블러 473ml",
+          "en": "",
+          "desc": "남산 케이블카에서 바라본 서울 야경을 담아낸 SS 야경 달빛 조이 텀블러 473ml입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006746%5D_20261124104924872.jpg",
+          "category": "지역/매장 특화",
+          "released": "2026-11-27",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "firstSeen": "2026-12-03"
+        },
+        {
+          "key": "sb-9300000006238",
+          "name": "광장마켓 에코백",
+          "en": "",
+          "desc": "[광장마켓 특화 MD] 광장시장의 활기찬 모습을 일러스트로 한눈에 담은 광장마켓 에코백입니다",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2025/10/%5B9300000006238%5D_20251031095712191.jpg",
+          "category": "지역/매장 특화",
+          "released": "2025-11-06",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "firstSeen": "2026-12-03"
         },
         {
           "key": "sb-9300000006904",
@@ -584,26 +617,15 @@
           "firstSeen": "2026-11-27"
         },
         {
-          "key": "sb-9300000006753",
-          "name": "남산마루 스노우글로브 데미머그89ml(Night)",
+          "key": "sb-9300000006929",
+          "name": "SS 스위트 헬로키티 코나 텀블러 237ml",
           "en": "",
-          "desc": "남산의 몽환적인 밤 풍경을 담아낸 남산마루 스노우글로브 데미 머그 89ml(Night)입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006753%5D_20261124110607006.jpg",
-          "category": "지역/매장 특화",
-          "released": "2026-11-27",
+          "desc": "레드 컬러에 니트 슬리브와 헬로키티 피규어가 포인트인 237ml 용량의 코나 텀블러입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006929%5D_20261125095003997.jpg",
+          "category": "음료",
+          "released": "2026-12-02",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-12-02"
-        },
-        {
-          "key": "sb-9300000006752",
-          "name": "남산마루 시온 머그 355ml",
-          "en": "",
-          "desc": "남산의 낮과 밤 풍경을 담아낸 남산마루 시온 머그 355ml입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006752%5D_20261124110341491.jpg",
-          "category": "지역/매장 특화",
-          "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "firstSeen": "2026-12-02"
+          "firstSeen": "2026-12-03"
         },
         {
           "key": "sb-9300000006925",
@@ -636,8 +658,8 @@
       "mode": "official",
       "note": "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-02T01:46:17.614Z",
-      "lastOk": "2026-12-02T01:46:17.614Z",
+      "checkedAt": "2026-12-03T01:52:21.687Z",
+      "lastOk": "2026-12-03T01:52:21.687Z",
       "items": [
         {
           "key": "ed-ICED 대추 수정과",
@@ -736,9 +758,64 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-02T01:46:17.614Z",
-      "lastOk": "2026-12-02T01:46:17.614Z",
+      "checkedAt": "2026-12-03T01:52:21.687Z",
+      "lastOk": "2026-12-03T01:52:21.687Z",
       "items": [
+        {
+          "key": "pk-미니언즈 초코바나나 라떼 HOT",
+          "name": "미니언즈 초코바나나 라떼 HOT",
+          "en": "MINIONS CHOCO BANANA LATTE",
+          "desc": "진하고 달콤한 초코바나나 라떼에 코코볼, 마시멜로우, 바나나젤리를 더해 따뜻하고 풍성한 식감을 즐기는 라떼",
+          "image": "https://paikdabang.com/wp-content/uploads/2026/12/%EC%B4%88%EC%BD%94%EB%B0%94%EB%82%98%EB%82%98-%EB%9D%BC%EB%96%BC_HOT-450x588.png",
+          "category": "신메뉴",
+          "released": null,
+          "url": "https://paikdabang.com/menu/menu_new/",
+          "firstSeen": "2026-12-03"
+        },
+        {
+          "key": "pk-미니언즈 초코바나나 라떼 ICED",
+          "name": "미니언즈 초코바나나 라떼 ICED",
+          "en": "MINIONS CHOCO BANANA LATTE",
+          "desc": "시원한 초코바나나 라떼에 바삭한 코코볼, 쫄깃한 바나나젤리, 마시멜로우를 듬뿍 올려 씹는 재미를 살린 라떼",
+          "image": "https://paikdabang.com/wp-content/uploads/2026/12/%EC%B4%88%EC%BD%94%EB%B0%94%EB%82%98%EB%82%98-%EB%9D%BC%EB%96%BC_ICED-450x588.png",
+          "category": "신메뉴",
+          "released": null,
+          "url": "https://paikdabang.com/menu/menu_new/",
+          "firstSeen": "2026-12-03"
+        },
+        {
+          "key": "pk-미니언즈 초코바나나 쉐이크",
+          "name": "미니언즈 초코바나나 쉐이크",
+          "en": "MINIONS CHOCO BANANA SHAKE",
+          "desc": "달콤하고 시원한 초코바나나 쉐이크에 코코볼, 마시멜로우, 바나나젤리로 바삭함과 쫄깃함을 한 번에 담은 쉐이크",
+          "image": "https://paikdabang.com/wp-content/uploads/2026/12/%EC%B4%88%EC%BD%94%EB%B0%94%EB%82%98%EB%82%98-%EC%89%90%EC%9D%B4%ED%81%AC-450x588.png",
+          "category": "신메뉴",
+          "released": null,
+          "url": "https://paikdabang.com/menu/menu_new/",
+          "firstSeen": "2026-12-03"
+        },
+        {
+          "key": "pk-미니언즈 초코바나나 소프트",
+          "name": "미니언즈 초코바나나 소프트",
+          "en": "MINIONS CHOCO BANANA SOFT",
+          "desc": "부드러운 바닐라향 아이스크림에 달콤한 소스와 바삭한 코코볼, 쫀득한 바나나젤리, 달콤한 마시멜로우를 토핑하여 다채로운 식감을 더한 아이스크림",
+          "image": "https://paikdabang.com/wp-content/uploads/2026/12/%EC%B4%88%EC%BD%94%EB%B0%94%EB%82%98%EB%82%98-%EC%95%84%EC%9D%B4%EC%8A%A4%ED%81%AC%EB%A6%BC-%EC%86%8C%ED%94%84%ED%8A%B8-450x588.png",
+          "category": "신메뉴",
+          "released": null,
+          "url": "https://paikdabang.com/menu/menu_new/",
+          "firstSeen": "2026-12-03"
+        },
+        {
+          "key": "pk-미니언즈 초코바나나 요거트 아이스크림",
+          "name": "미니언즈 초코바나나 요거트 아이스크림",
+          "en": "MINIONS CHOCO BANANA YOGURT ICE CREAM",
+          "desc": "상큼한 요거트아이스크림에 달콤한 소스와 바삭한 코코볼, 쫀득한 바나나젤리, 달콤한 마시멜로우를 토핑하여 다채로운 식감을 더한 아이스크림",
+          "image": "https://paikdabang.com/wp-content/uploads/2026/12/%EC%B4%88%EC%BD%94%EB%B0%94%EB%82%98%EB%82%98-%EC%95%84%EC%9D%B4%EC%8A%A4%ED%81%AC%EB%A6%BC-%EC%9A%94%EA%B1%B0%ED%8A%B8-450x588.png",
+          "category": "신메뉴",
+          "released": null,
+          "url": "https://paikdabang.com/menu/menu_new/",
+          "firstSeen": "2026-12-03"
+        },
         {
           "key": "pk-씨앗호떡라떼 (HOT)",
           "name": "씨앗호떡라떼 (HOT)",
@@ -806,83 +883,6 @@
           "firstSeen": null
         },
         {
-          "key": "pk-떠먹는 티라미수",
-          "name": "떠먹는 티라미수",
-          "en": "SPOONABLE TIRAMISU",
-          "desc": "부드러운 크림과 촉촉한 시트에 진한 커피 풍미를 더해, 달콤하고 풍부한 맛을 간편하게 즐길 수 있는 떠먹는 티라미수",
-          "image": "https://paikdabang.com/wp-content/uploads/2026/11/%EB%96%A0%EB%A8%B9%EB%8A%94-%ED%8B%B0%EB%9D%BC%EB%AF%B8%EC%88%98-450x588.png",
-          "category": "신메뉴",
-          "released": null,
-          "url": "https://paikdabang.com/menu/menu_new/",
-          "firstSeen": null
-        },
-        {
-          "key": "pk-시그니처 딥크림라떼 (HOT)",
-          "name": "시그니처 딥크림라떼 (HOT)",
-          "en": "SIGNATURE DEEPCREAM LATTE",
-          "desc": "서울우유 생크림(국산 유크림 100%)을 더해, 더 풍미있는 시그니처딥크림라떼 *고카페인 함유)어린이/임산부 및 카페인에 민감한 사람은 섭취에 주의(1잔당 약 293.6mg)",
-          "image": "https://paikdabang.com/wp-content/uploads/2026/11/%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EB%94%A5%ED%81%AC%EB%A6%BC%EB%9D%BC%EB%96%BC-HOT-450x588.png",
-          "category": "신메뉴",
-          "released": null,
-          "url": "https://paikdabang.com/menu/menu_new/",
-          "firstSeen": null
-        },
-        {
-          "key": "pk-시그니처 딥크림라떼 (ICED)",
-          "name": "시그니처 딥크림라떼 (ICED)",
-          "en": "SIGNATURE DEEPCREAM LATTE",
-          "desc": "서울우유 생크림(국산 유크림 100%)을 더해, 더 풍미있는 시그니처딥크림라떼 *고카페인 함유)어린이/임산부 및 카페인에 민감한 사람은 섭취에 주의(1잔당 약 193.4mg)",
-          "image": "https://paikdabang.com/wp-content/uploads/2026/11/%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EB%94%A5%ED%81%AC%EB%A6%BC%EB%9D%BC%EB%96%BC-ICED-450x588.png",
-          "category": "신메뉴",
-          "released": null,
-          "url": "https://paikdabang.com/menu/menu_new/",
-          "firstSeen": null
-        },
-        {
-          "key": "pk-디카페인 시그니처 딥크림라떼 (HOT)",
-          "name": "디카페인 시그니처 딥크림라떼 (HOT)",
-          "en": "DECAF SIGNATURE DEEPCREAM LATTE",
-          "desc": "카페인 부담은 덜고 서울우유 생크림(국산 유크림 100%)을 더해, 더 풍미있는 시그니처딥크림라떼 *카페인 함유)어린이/임산부 및 카페인에 민감한 사람은 섭취에 주의(1잔당 약 0.8mg)",
-          "image": "https://paikdabang.com/wp-content/uploads/2026/11/%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EB%94%A5%ED%81%AC%EB%A6%BC%EB%9D%BC%EB%96%BC-HOT-450x588.png",
-          "category": "신메뉴",
-          "released": null,
-          "url": "https://paikdabang.com/menu/menu_new/",
-          "firstSeen": null
-        },
-        {
-          "key": "pk-디카페인 시그니처 딥크림라떼 (ICED)",
-          "name": "디카페인 시그니처 딥크림라떼 (ICED)",
-          "en": "DECAF SIGNATURE DEEPCREAM LATTE",
-          "desc": "카페인 부담은 덜고 서울우유 생크림(국산 유크림 100%)을 더해, 더 풍미있는 시그니처딥크림라떼 *카페인 함유)어린이/임산부 및 카페인에 민감한 사람은 섭취에 주의(1잔당 약 1.1mg)",
-          "image": "https://paikdabang.com/wp-content/uploads/2026/11/%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EB%94%A5%ED%81%AC%EB%A6%BC%EB%9D%BC%EB%96%BC-ICED-450x588.png",
-          "category": "신메뉴",
-          "released": null,
-          "url": "https://paikdabang.com/menu/menu_new/",
-          "firstSeen": null
-        },
-        {
-          "key": "pk-스몰사이즈 시그니처 딥크림라떼 (ICED)",
-          "name": "스몰사이즈 시그니처 딥크림라떼 (ICED)",
-          "en": "SMALL SIGNATURE DEEPCREAM LATTE",
-          "desc": "서울우유 생크림(국산 유크림 100%)을 더해, 더 풍미있는 시그니처딥크림라떼 *고카페인 함유)어린이/임산부 및 카페인에 민감한 사람은 섭취에 주의(1잔당 약 116.1mg)",
-          "image": "https://paikdabang.com/wp-content/uploads/2026/11/%EC%8A%A4%EB%AA%B0-%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EB%94%A5%ED%81%AC%EB%A6%BC%EB%9D%BC%EB%96%BC-ICED-450x588.png",
-          "category": "신메뉴",
-          "released": null,
-          "url": "https://paikdabang.com/menu/menu_new/",
-          "firstSeen": null
-        },
-        {
-          "key": "pk-디카페인 스몰사이즈 시그니처 딥크림라떼 (ICED)",
-          "name": "디카페인 스몰사이즈 시그니처 딥크림라떼 (ICED)",
-          "en": "DECAF SMALL SIGNATURE DEEPCREAM LATTE",
-          "desc": "카페인 부담은 덜고 서울우유 생크림(국산 유크림 100%)을 더해, 더 풍미있는 시그니처딥크림라떼 *카페인 함유)어린이/임산부 및 카페인에 민감한 사람은 섭취에 주의(1잔당 약 0.7mg)",
-          "image": "https://paikdabang.com/wp-content/uploads/2026/11/%EC%8A%A4%EB%AA%B0-%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EB%94%A5%ED%81%AC%EB%A6%BC%EB%9D%BC%EB%96%BC-ICED-450x588.png",
-          "category": "신메뉴",
-          "released": null,
-          "url": "https://paikdabang.com/menu/menu_new/",
-          "firstSeen": null
-        },
-        {
           "key": "pk-고메버터소금빵",
           "name": "고메버터소금빵",
           "en": "",
@@ -913,8 +913,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 60일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-02T01:46:17.614Z",
-      "lastOk": "2026-12-02T01:46:17.614Z",
+      "checkedAt": "2026-12-03T01:52:21.687Z",
+      "lastOk": "2026-12-03T01:52:21.687Z",
       "items": [
         {
           "key": "mg-딥 초코 체리 프라페",
@@ -992,7 +992,7 @@
       "note": "공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 12개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "error",
       "error": "컴포즈 메뉴 페이지를 하나도 읽지 못했어요",
-      "checkedAt": "2026-12-02T01:46:17.614Z",
+      "checkedAt": "2026-12-03T01:52:21.687Z",
       "lastOk": "2026-11-26T07:44:23.423Z",
       "items": [
         {
@@ -1137,7 +1137,7 @@
       "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
       "status": "error",
       "error": "HTTP 403 (https://mo.twosome.co.kr/mn/menuInfoListAjax.json)",
-      "checkedAt": "2026-12-02T01:46:17.614Z",
+      "checkedAt": "2026-12-03T01:52:21.687Z",
       "lastOk": "2026-11-26T07:44:23.423Z",
       "items": [
         {
@@ -1259,7 +1259,7 @@
       "mode": "unsupported",
       "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
       "status": "unsupported",
-      "checkedAt": "2026-12-02T01:46:17.614Z",
+      "checkedAt": "2026-12-03T01:52:21.687Z",
       "items": []
     }
   ]
