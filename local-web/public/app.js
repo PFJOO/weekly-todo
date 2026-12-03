@@ -20,6 +20,10 @@ const ACK_KEY = "cafe-ack-v1";              // (세션) '확인했어요'를 눌
 const DAYS_KEY = "cafe-visit-days-v1";      // 방문한 날짜 목록 (한국 날짜 기준)
 const DAYS_KEEP = 60;                       // 방문 날짜는 최근 60일까지만 보관
 const MINI_MAX = 6;                         // 알림 카드에 보여줄 대표 메뉴 수
+const NOTES_KEY = "cafe-price-notes-v1";   // 내 가격 메모 { "브랜드id|메뉴key": { a: 금액, d: "YYYY-MM-DD" } }
+const NOTE_MAX = 1000000;                  // 메모로 받는 가격의 위쪽 한도(원)
+const NOTE_OLD_DAYS = 60;                  // 이 기간보다 오래된 메모는 'N일 전 메모'로 보여요
+const REF_OLD_DAYS = 90;                   // 이 기간보다 오래된 참고 가격 기사에는 '오래된 자료' 안내를 붙여요
 const FAVS_ID = "__favs";
 const NUTRI = [                             // [데이터 이름, 화면 라벨, 단위]
   ["kcal", "칼로리", "kcal"], ["sugar_g", "당류", "g"], ["caffeine_mg", "카페인", "mg"],
@@ -59,6 +63,7 @@ const S = {
   prevVisit: null,       // 이번 방문 전의 방문 시각(ISO). 첫 방문이면 null
   acked: false,          // 알림 카드를 '확인했어요'로 접었는가(세션 동안)
   opener: null,          // 상세 창을 열기 전에 포커스가 있던 곳
+  notes: {},             // 내 가격 메모 { "브랜드id|key": { a, d } }
 };
 
 // ---------- 작은 도구들 ----------
@@ -362,7 +367,7 @@ function renderAlert() {
         th.append(img);
       } else th.textContent = "☕";
       const tx = el("span", "mtext");
-      tx.append(el("span", "mname", String(e.i.name || "이름 없음")), el("span", "mbrand", (e.follow ? "🔔 " : "") + (e.b.name || e.b.id)));
+      tx.append(el("span", "mname", String(e.i.name || "이름 없음")), priceSlot(e.b.id, e.i), el("span", "mbrand", (e.follow ? "🔔 " : "") + (e.b.name || e.b.id)));
       mb.append(th, tx);
       mb.onclick = () => openDetail(e.b, e.i, mb);
       li.append(mb);
@@ -385,6 +390,152 @@ function renderAlert() {
     announce("새 메뉴 알림을 확인했어요.");
   };
   box.append(ok);
+}
+
+// ---------- 가격: 참고 가격(기사 출처) + 내 가격 메모 ----------
+// 공식 사이트는 가격을 알려주지 않아요. 그래서 화면의 가격은 항상 '누가 알려준 값인지' 구분해서 보여줘요.
+//  · 참고 가격: data 의 item.refPrice (금액과 출처가 갖춰진 것만 보여줘요)
+//  · 내 가격 메모: 내가 직접 확인해 적은 값 (이 기기의 브라우저에만 저장돼요)
+const won = (n) => n.toLocaleString("ko-KR") + "원";
+function validRef(i) {
+  const r = i && i.refPrice;
+  if (!r || typeof r !== "object") return null;
+  const s = r.source;
+  if (typeof r.amount !== "number" || !isFinite(r.amount) || r.amount <= 0) return null;
+  if (!s || typeof s !== "object" || !s.publisher || !isHttps(s.url)) return null;
+  return r;
+}
+function readNotes() {   // 깨진 값은 걸러내요
+  const o = readMap(NOTES_KEY), out = {};
+  Object.keys(o).forEach((k) => {
+    const v = o[k];
+    if (v && typeof v === "object" && Number.isInteger(v.a) && v.a >= 1 && v.a <= NOTE_MAX && parseDay(v.d)) out[k] = { a: v.a, d: v.d };
+  });
+  return out;
+}
+function noteOf(bid, key) { return S.notes[bid + "|" + key] || null; }
+function noteCount() { return Object.keys(S.notes).length; }
+function saveNotes() {   // 저장이 막혀 있으면 false (이번 화면에서만 기억해요)
+  const text = JSON.stringify(S.notes);
+  safeSet(NOTES_KEY, text);
+  return safeGet(NOTES_KEY) === text;
+}
+// 카드용 작은 가격 줄: 내 메모가 있으면 그것을, 없으면 '참고' 값을 보여줘요 (둘 다 없으면 null)
+function priceLine(bid, i) {
+  const n = noteOf(bid, i.key), r = validRef(i);
+  if (n) return el("span", "pline mine", "내 메모 " + won(n.a));
+  if (r) return el("span", "pline ref", "참고 " + won(r.amount));
+  return null;
+}
+function priceSlot(bid, i) {   // 나중에 메모가 바뀌어도 그 자리만 고치도록 자리를 만들어 둬요
+  const slot = el("span", "pslot");
+  slot.dataset.pid = bid + "|" + i.key;
+  const l = priceLine(bid, i);
+  if (l) slot.append(l);
+  return slot;
+}
+function syncPriceUi() {
+  document.querySelectorAll(".pslot[data-pid]").forEach((slot) => {
+    const [bid, ...rest] = slot.dataset.pid.split("|");
+    const key = rest.join("|");
+    const b = S.data && S.data.brands.find((x) => x.id === bid);
+    const it = b && b.items.find((x) => x.key === key);
+    slot.textContent = "";
+    const l = it && priceLine(bid, it);
+    if (l) slot.append(l);
+  });
+  renderUsage();
+}
+function noteAgeText(n) {
+  const d = daysAgo(n.d);
+  if (d !== null && d > NOTE_OLD_DAYS) return d + "일 전 메모 (가격이 바뀌었을 수 있어요)";
+  return n.d.slice(5).replace("-", "/") + " 확인";   // 예: 12/03 확인
+}
+// 상세 창의 가격 영역
+function buildPriceBox(b, i) {
+  const box = el("section", "d-price");
+  box.setAttribute("aria-label", "가격 정보");
+
+  const r = validRef(i);
+  if (r) {
+    const s = r.source;
+    const ref = el("div", "ref-box");
+    let main = "참고 가격 " + won(r.amount);
+    if (r.unit && r.unit !== "원") main += " / " + String(r.unit);
+    if (r.basis) main += " (" + String(r.basis) + ")";
+    ref.append(el("p", "ref-main", main));
+    const when = parseDay(s.publishedAt) ? fmtLongDay(s.publishedAt) : "";
+    ref.append(el("p", "ref-src", "출처: " + String(s.publisher) + (when ? " · " + when : "") + " · 공식 사이트 값이 아니에요. 매장마다 다를 수 있어요."));
+    const age = daysAgo(s.publishedAt);
+    if (age !== null && age > REF_OLD_DAYS) ref.append(el("p", "ref-src", "오래된 자료일 수 있어요."));
+    const a = el("a", "ref-link", "기사 보기 ↗");
+    a.href = s.url; a.target = "_blank"; a.rel = "noopener noreferrer";
+    if (s.title) a.setAttribute("aria-label", "기사 보기 (새 탭): " + String(s.title));
+    ref.append(a);
+    box.append(ref);
+  }
+
+  // 내 가격 메모
+  const memo = el("div", "memo-box");
+  const lab = el("label", "memo-label", "내 가격 메모 (내가 확인한 가격)");
+  lab.htmlFor = "noteInput";
+  const row = el("div", "memo-row");
+  const inp = el("input", "memo-input");
+  inp.id = "noteInput"; inp.type = "number"; inp.min = "1"; inp.max = String(NOTE_MAX); inp.step = "1";
+  inp.setAttribute("inputmode", "numeric");
+  inp.setAttribute("autocomplete", "off");
+  inp.setAttribute("aria-describedby", "noteErr");
+  const unit = el("span", "memo-unit", "원");
+  unit.setAttribute("aria-hidden", "true");
+  const save = el("button", "btn small", "저장"); save.type = "button";
+  const clear = el("button", "btn small", "지우기"); clear.type = "button";
+  row.append(inp, unit, save, clear);
+  const err = el("p", "memo-err"); err.id = "noteErr";      // 잘못 입력하면 여기에 안내가 나와요 (role=alert)
+  err.setAttribute("role", "alert");
+  const saved = el("p", "memo-saved");
+  memo.append(lab, row, err, saved);
+  box.append(memo);
+
+  const paint = () => {
+    const n = noteOf(b.id, i.key);
+    saved.textContent = n ? "내 메모 " + won(n.a) + " · " + noteAgeText(n) : "아직 적어 둔 메모가 없어요.";
+    clear.disabled = !n;
+  };
+  const showErr = (t) => {
+    err.textContent = t;
+    inp.setAttribute("aria-invalid", t ? "true" : "false");
+  };
+  const doSave = () => {
+    const raw = inp.value.trim();
+    const isInt = /^\d+$/.test(raw);
+    if (!isInt) { showErr("숫자만 입력해 주세요 (예: 6300)"); inp.focus(); return; }
+    if (Number(raw) < 1 || Number(raw) > NOTE_MAX) { showErr("1원에서 1,000,000원 사이의 숫자를 입력해 주세요"); inp.focus(); return; }
+    showErr("");
+    S.notes[b.id + "|" + i.key] = { a: Number(raw), d: koreaToday() };
+    const kept = saveNotes();
+    inp.value = "";
+    paint(); syncPriceUi();
+    if (!kept) showErr("이 브라우저는 저장이 막혀 있어요. 이 화면을 닫으면 메모가 사라져요.");
+    announce("내 가격 메모를 저장했어요: " + won(S.notes[b.id + "|" + i.key].a));
+  };
+  save.onclick = doSave;
+  clear.onclick = () => {
+    if (!noteOf(b.id, i.key)) return;
+    delete S.notes[b.id + "|" + i.key];
+    saveNotes();
+    showErr("");
+    inp.value = "";
+    paint(); syncPriceUi();
+    inp.focus();   // 눌렀던 버튼이 꺼지면서 포커스를 잃지 않게 입력칸으로 옮겨요
+    announce("내 가격 메모를 지웠어요.");
+  };
+  inp.addEventListener("keydown", (ev) => { if (ev.key === "Enter") { ev.preventDefault(); doSave(); } });   // Esc 는 기본 동작(창 닫기)을 그대로 써요
+  inp.addEventListener("input", () => { if (err.textContent) showErr(""); });
+  paint();
+
+  // 항상 남겨 두는 한 줄
+  box.append(el("p", "price", "가격은 공식 사이트에 없어요. 공식 앱·매장에서 확인해 주세요."));
+  return box;
 }
 
 // ---------- 찜 · 관심 카페 ----------
@@ -683,6 +834,7 @@ function buildCard(b, i, showBrand) {
   const body = el("span", "body");
   body.append(badgesFor(b, i));
   body.append(el("span", "name", String(i.name || "이름 없음")));
+  body.append(priceSlot(b.id, i));
   if (i.en) body.append(el("span", "en", String(i.en)));
   const day = fmtDay(i.released);
   const meta = [showBrand ? (b.name || b.id) : "", cleanCategory(i.category), day ? (b.mode === "estimated" ? "사이트 등록 " + day : day + " 출시") : ""].filter(Boolean).join(" · ");
@@ -814,7 +966,7 @@ function openDetail(b, i, opener) {
   } else {
     body.append(el("p", "nonutri", "영양정보: 이 카페는 공식 사이트에서 가져오지 못했어요"));
   }
-  body.append(el("p", "price", "가격: 공식 앱·매장에서 확인해 주세요"));
+  body.append(buildPriceBox(b, i));
 
   const acts = el("div", "d-actions");
   const link = isHttp(i.detailUrl) ? i.detailUrl : (isHttp(i.url) ? i.url : (isHttp(b.site) ? b.site : ""));
@@ -849,7 +1001,7 @@ function usageSummary() {
 }
 function usageLine() {
   const u = usageSummary();
-  return "방문일수 " + u.n + " / 찜 " + S.favs.length + " / 관심 카페 " + S.follows.length + " / 첫 방문 " + (u.first || "기록 없음");
+  return "방문일수 " + u.n + " / 찜 " + S.favs.length + " / 가격메모 " + noteCount() + " / 관심 카페 " + S.follows.length + " / 첫 방문 " + (u.first || "기록 없음");
 }
 function renderUsage() {
   const box = $("usage");
@@ -862,8 +1014,8 @@ function renderUsage() {
   h.id = "usageTitle";
   box.append(h);
   const p = el("p", "u-main");
-  if (u.n <= 1) p.textContent = "첫 방문이에요 · 찜 " + S.favs.length + "개 · 관심 카페 " + S.follows.length + "곳";
-  else p.textContent = "이 기기에서 방문한 날 " + u.n + "일 (첫 방문 " + fmtMD(u.first) + " · 가장 최근 " + fmtMD(u.last) + ") · 찜 " + S.favs.length + "개 · 관심 카페 " + S.follows.length + "곳";
+  if (u.n <= 1) p.textContent = "첫 방문이에요 · 찜 " + S.favs.length + "개 · 가격 메모 " + noteCount() + "개 · 관심 카페 " + S.follows.length + "곳";
+  else p.textContent = "이 기기에서 방문한 날 " + u.n + "일 (첫 방문 " + fmtMD(u.first) + " · 가장 최근 " + fmtMD(u.last) + ") · 찜 " + S.favs.length + "개 · 가격 메모 " + noteCount() + "개 · 관심 카페 " + S.follows.length + "곳";
   box.append(p);
   box.append(el("p", "note", "이 기록은 이 기기 안에만 저장되고 서버로 보내지 않아요. 개인정보를 모으지 않아요."));
   const row = el("div", "u-row");
@@ -1182,6 +1334,7 @@ async function init() {
 S.favs = readList(FAV_KEY);
 S.favNames = readMap(NAMES_KEY);
 S.follows = readList(FOLLOW_KEY);
+S.notes = readNotes();
 initVisit();
 setupDialog();
 renderRefresh();

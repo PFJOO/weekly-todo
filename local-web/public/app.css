@@ -269,7 +269,30 @@ body.modal-open { overflow: hidden; }
 .nutri th { font-weight: normal; color: var(--muted); }
 .nutri td { text-align: right; font-weight: bold; font-variant-numeric: tabular-nums; }
 .nonutri, .price { font-size: 14px; color: var(--muted); }
-.price { color: var(--text); }
+.price { color: var(--text); margin-top: 8px; }
+
+/* 가격 표시: 참고(기사) 값은 점선, 내 메모는 실선으로 구분해요. 공식 값처럼 보이지 않게 해요 */
+.pslot { display: block; }
+.pslot:empty { display: none; }
+.pline { display: inline-block; font-size: 12px; line-height: 1.5; padding: 0 7px; border-radius: 6px; border: 1px dashed var(--muted); color: var(--muted); }
+.pline.mine { border: 1px solid var(--accent); color: var(--accent); font-weight: bold; }
+.mtext .pslot { margin: 1px 0; }
+.d-price { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); }
+.ref-box { margin-bottom: 10px; padding: 8px 10px; border: 1px dashed var(--muted); border-radius: 8px; }
+.ref-box p { margin: 2px 0; }
+.ref-main { font-size: 16px; font-weight: bold; }
+.ref-src { font-size: 13px; color: var(--muted); }
+.ref-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; }
+.memo-box { margin-bottom: 4px; }
+.memo-label { display: block; font-size: 14px; font-weight: bold; margin-bottom: 4px; }
+.memo-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.memo-input { width: 9em; max-width: 100%; min-height: 44px; padding: 0 10px; border-radius: 8px; border: 2px solid var(--line); background: var(--bg); color: var(--text); font: inherit; font-size: 16px; }
+.memo-input[aria-invalid="true"] { border-color: var(--new); }
+.memo-unit { font-size: 14px; color: var(--muted); }
+.memo-err { margin: 4px 0 0; font-size: 14px; font-weight: bold; color: var(--new); }
+.memo-err:empty { display: none; }
+.memo-saved { font-size: 14px; color: var(--ok); }
+.btn[disabled] { opacity: .5; }
 .d-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 
 /* 내 사용 기록 */

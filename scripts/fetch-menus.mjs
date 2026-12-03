@@ -10,6 +10,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = resolve(ROOT, "data", "menus.json");
+const REF_PRICES = resolve(ROOT, "data", "reference-prices.json");   // 공개 자료(보도)에서 사람이 확인해 적어 둔 '참고 가격'
 
 // ★ 바꿔도 되는 설정
 const RECENT_DAYS_FOR_ESTIMATE = 60;   // 메가커피처럼 공식 NEW 표시가 없을 때 '최근 등록'으로 볼 기간(일)
@@ -364,6 +365,22 @@ export async function runCollector({ onBrand } = {}) {
   const brands = [];
   const summary = [];
 
+  // 참고 가격: 공식 사이트에는 가격이 없어서, 보도 등 공개 자료에서 사람이 확인한 값을 출처와 함께 붙여요.
+  // 공식 값이 아니므로 화면에서 '참고'로 구분해 보여줘요. 파일이 없거나 깨져도 수집은 계속해요.
+  const refMap = new Map();
+  try {
+    const ref = JSON.parse(await readFile(REF_PRICES, "utf8"));
+    for (const r of ref.items || []) {
+      if (r && r.brand && r.name && Number.isFinite(r.amount) && typeof r.source?.url === "string" && r.source.url.startsWith("https://")) {
+        refMap.set(r.brand + "|" + r.name, {
+          amount: r.amount,
+          basis: r.basis || "",
+          source: { publisher: r.source.publisher || "", title: r.source.title || "", url: r.source.url, publishedAt: r.source.publishedAt || "" },
+        });
+      }
+    }
+  } catch { /* 참고 가격 파일이 없어도 괜찮아요 */ }
+
   for (const b of BRANDS) {
     const old = prev?.brands?.find((x) => x.id === b.id);
     const base = { id: b.id, name: b.name, site: b.site, mode: b.mode, note: b.note };
@@ -387,6 +404,7 @@ export async function runCollector({ onBrand } = {}) {
         ...i,
         // 처음 우리가 발견한 날. 기준선으로 처리한 메뉴는 null(= 기존 메뉴)
         firstSeen: oldByKey.has(i.key) ? oldByKey.get(i.key).firstSeen : (baseline ? null : today),
+        ...(refMap.has(b.id + "|" + i.name) ? { refPrice: refMap.get(b.id + "|" + i.name) } : {}),
       }));
       brands.push({ ...base, status: "ok", checkedAt: now, lastOk: now, items });
       const row = { id: b.id, name: b.name, status: "ok", count: items.length };
