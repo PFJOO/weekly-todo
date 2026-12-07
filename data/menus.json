@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:20:11.346Z",
+  "generatedAt": "2026-12-07T05:02:47.387Z",
   "brands": [
     {
       "id": "starbucks",
@@ -8,8 +8,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요.",
       "status": "ok",
-      "checkedAt": "2026-12-07T00:20:11.346Z",
-      "lastOk": "2026-12-07T00:20:11.346Z",
+      "checkedAt": "2026-12-07T05:02:47.387Z",
+      "lastOk": "2026-12-07T05:02:47.387Z",
       "items": [
         {
           "key": "sb-9200000006412",
@@ -761,8 +761,8 @@
       "mode": "official",
       "note": "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-07T00:20:11.346Z",
-      "lastOk": "2026-12-07T00:20:11.346Z",
+      "checkedAt": "2026-12-07T05:02:47.387Z",
+      "lastOk": "2026-12-07T05:02:47.387Z",
       "items": [
         {
           "key": "ed-ICED 대추 수정과",
@@ -861,8 +861,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-07T00:20:11.346Z",
-      "lastOk": "2026-12-07T00:20:11.346Z",
+      "checkedAt": "2026-12-07T05:02:47.387Z",
+      "lastOk": "2026-12-07T05:02:47.387Z",
       "items": [
         {
           "key": "pk-미니언즈 초코바나나 라떼 HOT",
@@ -1016,8 +1016,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 60일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-07T00:20:11.346Z",
-      "lastOk": "2026-12-07T00:20:11.346Z",
+      "checkedAt": "2026-12-07T05:02:47.387Z",
+      "lastOk": "2026-12-07T05:02:47.387Z",
       "items": [
         {
           "key": "mg-딥 초코 체리 프라페",
@@ -1072,8 +1072,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 12개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-07T00:20:11.346Z",
-      "lastOk": "2026-12-07T00:20:11.346Z",
+      "checkedAt": "2026-12-07T05:02:47.387Z",
+      "lastOk": "2026-12-07T05:02:47.387Z",
       "items": [
         {
           "key": "cp-대추쌍화차",
@@ -1266,7 +1266,7 @@
           "name": "쿠키앤크림레이어박스",
           "en": "",
           "desc": "",
-          "image": "https://composecoffee.com/files/attach/images/272857/332/350/ecd253b790136d59494f02903eacecb5.jpg",
+          "image": "https://composecoffee.com/files/attach/images/272857/332/350/d4f11476925df55ed35fcac41a1435f1.jpg",
           "category": "추천메뉴",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
@@ -1286,7 +1286,7 @@
           "name": "티라미수레이어박스",
           "en": "",
           "desc": "",
-          "image": "https://composecoffee.com/files/attach/images/272857/330/350/d0a60bd300db6bb2a87a37630454f15c.jpg",
+          "image": "https://composecoffee.com/files/attach/images/272857/330/350/7749ea545da4ff3895fb35da71dfc842.jpg",
           "category": "추천메뉴",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
@@ -1306,7 +1306,7 @@
           "name": "돌체케이크",
           "en": "",
           "desc": "",
-          "image": "https://composecoffee.com/files/attach/images/272857/328/350/b724467428db9584ea2131997e6c1a49.jpg",
+          "image": "https://composecoffee.com/files/attach/images/272857/328/350/95dab0165e4b1a4e0b36b9e8dcbb03a7.jpg",
           "category": "추천메뉴",
           "released": null,
           "url": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
@@ -1330,8 +1330,8 @@
       "mode": "official",
       "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-07T00:20:11.346Z",
-      "lastOk": "2026-12-07T00:20:11.346Z",
+      "checkedAt": "2026-12-07T05:02:47.387Z",
+      "lastOk": "2026-12-07T05:02:47.387Z",
       "items": [
         {
           "key": "ts-10193884",
@@ -1495,7 +1495,7 @@
       "mode": "unsupported",
       "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
       "status": "unsupported",
-      "checkedAt": "2026-12-07T00:20:11.346Z",
+      "checkedAt": "2026-12-07T05:02:47.387Z",
       "items": []
     }
   ]
