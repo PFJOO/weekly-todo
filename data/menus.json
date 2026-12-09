@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:02:43.646Z",
+  "generatedAt": "2026-12-09T20:19:09.747Z",
   "brands": [
     {
       "id": "starbucks",
@@ -8,8 +8,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요.",
       "status": "ok",
-      "checkedAt": "2026-12-09T08:02:43.646Z",
-      "lastOk": "2026-12-09T08:02:43.646Z",
+      "checkedAt": "2026-12-09T20:19:09.747Z",
+      "lastOk": "2026-12-09T20:19:09.747Z",
       "items": [
         {
           "key": "sb-9200000006412",
@@ -761,8 +761,8 @@
       "mode": "official",
       "note": "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-09T08:02:43.646Z",
-      "lastOk": "2026-12-09T08:02:43.646Z",
+      "checkedAt": "2026-12-09T20:19:09.747Z",
+      "lastOk": "2026-12-09T20:19:09.747Z",
       "items": [
         {
           "key": "ed-ICED 대추 수정과",
@@ -861,8 +861,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-09T08:02:43.646Z",
-      "lastOk": "2026-12-09T08:02:43.646Z",
+      "checkedAt": "2026-12-09T20:19:09.747Z",
+      "lastOk": "2026-12-09T20:19:09.747Z",
       "items": [
         {
           "key": "pk-미니언즈 초코바나나 라떼 HOT",
@@ -1038,30 +1038,85 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 60일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-09T08:02:43.646Z",
-      "lastOk": "2026-12-09T08:02:43.646Z",
+      "checkedAt": "2026-12-09T20:19:09.747Z",
+      "lastOk": "2026-12-09T20:19:09.747Z",
       "items": [
         {
-          "key": "mg-딥 초코 체리 프라페",
-          "name": "딥 초코 체리 프라페",
-          "en": "Deep Chocolate Cherry Frappe",
+          "key": "mg-딸기라떼",
+          "name": "딸기라떼",
+          "en": "Strawberry Latte",
           "desc": "",
-          "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261021185329_1792576409658_TSL3J4XMIy.png",
+          "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261209235021_1796827821083_mDglkbQYs9.jpg",
           "category": "ICE",
-          "released": "2026-10-21",
+          "released": "2026-12-09",
           "url": "https://www.mega-mgccoffee.com/menu/",
-          "firstSeen": null
+          "firstSeen": "2026-12-10"
         },
         {
-          "key": "mg-쫀득 모찌 밀크티",
-          "name": "쫀득 모찌 밀크티",
-          "en": "Chewy Mochi Milk Tea",
+          "key": "mg-딸기라떼 밀크프라페",
+          "name": "딸기라떼 밀크프라페",
+          "en": "Strawberry Latte Milk Frappe",
           "desc": "",
-          "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261021185621_1792576581002_NyaJL6AVnt.png",
+          "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261209193740_1796812660931_hQXrPP0lph.jpg",
           "category": "ICE",
-          "released": "2026-10-21",
+          "released": "2026-12-09",
           "url": "https://www.mega-mgccoffee.com/menu/",
-          "firstSeen": null
+          "firstSeen": "2026-12-10"
+        },
+        {
+          "key": "mg-아몬드크림 하우스밀크 라떼",
+          "name": "아몬드크림 하우스밀크 라떼",
+          "en": "Almond Cream House Milk Latte",
+          "desc": "",
+          "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261209194153_1796812913529_cOjZDk7Z1b.jpg",
+          "category": "ICE",
+          "released": "2026-12-09",
+          "url": "https://www.mega-mgccoffee.com/menu/",
+          "firstSeen": "2026-12-10"
+        },
+        {
+          "key": "mg-(HOT)MGC X 정관장 꿀홍삼차",
+          "name": "(HOT)MGC X 정관장 꿀홍삼차",
+          "en": "MGC X JUNG KWAN JANG Honey Red Ginseng Tea",
+          "desc": "",
+          "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261209194401_1796813041071_X0_QzXIhau.jpg",
+          "category": "HOT",
+          "released": "2026-12-09",
+          "url": "https://www.mega-mgccoffee.com/menu/",
+          "firstSeen": "2026-12-10"
+        },
+        {
+          "key": "mg-(ICE)MGC X 정관장 꿀홍삼차",
+          "name": "(ICE)MGC X 정관장 꿀홍삼차",
+          "en": "MGC X JUNG KWAN JANG Honey Red Ginseng Tea",
+          "desc": "",
+          "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261209194604_1796813164672_ysI8i3aXrI.jpg",
+          "category": "ICE",
+          "released": "2026-12-09",
+          "url": "https://www.mega-mgccoffee.com/menu/",
+          "firstSeen": "2026-12-10"
+        },
+        {
+          "key": "mg-(HOT/)MGC X 정관장 꿀홍삼메리카노",
+          "name": "(HOT/)MGC X 정관장 꿀홍삼메리카노",
+          "en": "MGC X JUNG KWAN JANG Honey Red Ginseng Americano",
+          "desc": "",
+          "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261209194747_1796813267787_PuJYbgDVM8.jpg",
+          "category": "HOT",
+          "released": "2026-12-09",
+          "url": "https://www.mega-mgccoffee.com/menu/",
+          "firstSeen": "2026-12-10"
+        },
+        {
+          "key": "mg-(ICE)MGC X 정관장 꿀홍삼메리카노",
+          "name": "(ICE)MGC X 정관장 꿀홍삼메리카노",
+          "en": "MGC X JUNG KWAN JANG Honey Red Ginseng Americano",
+          "desc": "",
+          "image": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261209194926_1796813366024_JdCM4xOeUq.jpg",
+          "category": "ICE",
+          "released": "2026-12-09",
+          "url": "https://www.mega-mgccoffee.com/menu/",
+          "firstSeen": "2026-12-10"
         },
         {
           "key": "mg-매실 모과차",
@@ -1093,8 +1148,9 @@
       "site": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 12개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
-      "status": "ok",
-      "checkedAt": "2026-12-09T08:02:43.646Z",
+      "status": "error",
+      "error": "컴포즈 메뉴 페이지를 하나도 읽지 못했어요",
+      "checkedAt": "2026-12-09T20:19:09.747Z",
       "lastOk": "2026-12-09T08:02:43.646Z",
       "items": [
         {
@@ -1351,8 +1407,9 @@
       "site": "https://mo.twosome.co.kr/mn/menuInfoList.do",
       "mode": "official",
       "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
-      "status": "ok",
-      "checkedAt": "2026-12-09T08:02:43.646Z",
+      "status": "error",
+      "error": "HTTP 403 (https://mo.twosome.co.kr/mn/menuInfoListAjax.json)",
+      "checkedAt": "2026-12-09T20:19:09.747Z",
       "lastOk": "2026-12-09T08:02:43.646Z",
       "items": [
         {
@@ -1517,7 +1574,7 @@
       "mode": "unsupported",
       "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
       "status": "unsupported",
-      "checkedAt": "2026-12-09T08:02:43.646Z",
+      "checkedAt": "2026-12-09T20:19:09.747Z",
       "items": []
     }
   ]
