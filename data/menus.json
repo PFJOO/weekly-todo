@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:02:50.342Z",
+  "generatedAt": "2026-12-16T05:02:50.918Z",
   "brands": [
     {
       "id": "starbucks",
@@ -8,8 +8,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요.",
       "status": "ok",
-      "checkedAt": "2026-12-16T02:02:50.342Z",
-      "lastOk": "2026-12-16T02:02:50.342Z",
+      "checkedAt": "2026-12-16T05:02:50.918Z",
+      "lastOk": "2026-12-16T05:02:50.918Z",
       "items": [
         {
           "key": "sb-9200000006412",
@@ -773,8 +773,8 @@
       "mode": "official",
       "note": "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-16T02:02:50.342Z",
-      "lastOk": "2026-12-16T02:02:50.342Z",
+      "checkedAt": "2026-12-16T05:02:50.918Z",
+      "lastOk": "2026-12-16T05:02:50.918Z",
       "items": [
         {
           "key": "ed-ICED 홀리데이 애플뱅쇼",
@@ -906,9 +906,42 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-16T02:02:50.342Z",
-      "lastOk": "2026-12-16T02:02:50.342Z",
+      "checkedAt": "2026-12-16T05:02:50.918Z",
+      "lastOk": "2026-12-16T05:02:50.918Z",
       "items": [
+        {
+          "key": "pk-고소한 인절미과자",
+          "name": "고소한 인절미과자",
+          "en": "SAVORY INJEOLMI SNACK",
+          "desc": "혀끝에서 부드럽게 녹는 고소한 인절미 과자",
+          "image": "https://paikdabang.com/wp-content/uploads/2026/12/%EA%B3%A0%EC%86%8C%ED%95%9C-%EC%9D%B8%EC%A0%88%EB%AF%B8%EA%B3%BC%EC%9E%90-450x588.png",
+          "category": "신메뉴",
+          "released": null,
+          "url": "https://paikdabang.com/menu/menu_new/",
+          "firstSeen": "2026-12-16"
+        },
+        {
+          "key": "pk-포도젤리 초코볼",
+          "name": "포도젤리 초코볼",
+          "en": "GRAPE JELLY CHOCO BALL",
+          "desc": "달콤한 초코볼 속 상큼하고 쫀득한 포도 젤리가 더해진 포도젤리 초코볼",
+          "image": "https://paikdabang.com/wp-content/uploads/2026/12/%ED%8F%AC%EB%8F%84%EC%A0%A4%EB%A6%AC-450x588.png",
+          "category": "신메뉴",
+          "released": null,
+          "url": "https://paikdabang.com/menu/menu_new/",
+          "firstSeen": "2026-12-16"
+        },
+        {
+          "key": "pk-생크림 초코파이",
+          "name": "생크림 초코파이",
+          "en": "FRESH CREAM CHOCO PIE",
+          "desc": "부드러운 크림과 초콜릿 풍미가 잘 어우러진 생크림 초코파이",
+          "image": "https://paikdabang.com/wp-content/uploads/2026/12/%EC%83%9D%ED%81%AC%EB%A6%BC-%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4-450x588.png",
+          "category": "신메뉴",
+          "released": null,
+          "url": "https://paikdabang.com/menu/menu_new/",
+          "firstSeen": "2026-12-16"
+        },
         {
           "key": "pk-미니언즈 초코바나나 라떼 HOT",
           "name": "미니언즈 초코바나나 라떼 HOT",
@@ -1083,8 +1116,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 60일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-16T02:02:50.342Z",
-      "lastOk": "2026-12-16T02:02:50.342Z",
+      "checkedAt": "2026-12-16T05:02:50.918Z",
+      "lastOk": "2026-12-16T05:02:50.918Z",
       "items": [
         {
           "key": "mg-딸기라떼",
@@ -1194,8 +1227,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 12개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-16T02:02:50.342Z",
-      "lastOk": "2026-12-16T02:02:50.342Z",
+      "checkedAt": "2026-12-16T05:02:50.918Z",
+      "lastOk": "2026-12-16T05:02:50.918Z",
       "items": [
         {
           "key": "cp-대추쌍화차",
@@ -1452,8 +1485,8 @@
       "mode": "official",
       "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-16T02:02:50.342Z",
-      "lastOk": "2026-12-16T02:02:50.342Z",
+      "checkedAt": "2026-12-16T05:02:50.918Z",
+      "lastOk": "2026-12-16T05:02:50.918Z",
       "items": [
         {
           "key": "ts-10193884",
@@ -1617,7 +1650,7 @@
       "mode": "unsupported",
       "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
       "status": "unsupported",
-      "checkedAt": "2026-12-16T02:02:50.342Z",
+      "checkedAt": "2026-12-16T05:02:50.918Z",
       "items": []
     }
   ]
