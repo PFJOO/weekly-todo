@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:02:45.018Z",
+  "generatedAt": "2026-12-16T16:54:17.579Z",
   "brands": [
     {
       "id": "starbucks",
@@ -8,8 +8,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요.",
       "status": "ok",
-      "checkedAt": "2026-12-16T08:02:45.018Z",
-      "lastOk": "2026-12-16T08:02:45.018Z",
+      "checkedAt": "2026-12-16T16:54:17.579Z",
+      "lastOk": "2026-12-16T16:54:17.579Z",
       "items": [
         {
           "key": "sb-9200000006412",
@@ -240,6 +240,27 @@
           "firstSeen": null
         },
         {
+          "key": "sb-9200000007426",
+          "name": "논알코올 위스키 배럴 에이지드 콜드 브루",
+          "en": "",
+          "desc": "위스키 배럴에서 숙성한 콜롬비아 커피의 깊은 풍미와 바닐라 빈의 은은한 달콤함을 즐길 수 있는 콜드 브루",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9200000007426%5D_20261204154619182.jpg",
+          "category": "콜드 브루",
+          "released": "2026-12-17",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007426",
+          "nutrition": {
+            "kcal": 40,
+            "sugar_g": 6,
+            "caffeine_mg": 160,
+            "protein_g": 1,
+            "fat_g": 0,
+            "sodium_mg": 0,
+            "carbs_g": 9
+          },
+          "firstSeen": "2026-12-17"
+        },
+        {
           "key": "sb-9200000007353",
           "name": "사랑채 누룽지 카페 라떼",
           "en": "",
@@ -259,6 +280,27 @@
             "carbs_g": 58
           },
           "firstSeen": "2026-11-27"
+        },
+        {
+          "key": "sb-9200000007491",
+          "name": "스타벅스 리치 밀크 카페 라떼",
+          "en": "",
+          "desc": "고소한 우유의 감칠맛과 부드러운 바닐라 풍미를 스타벅스만의 블렌딩 밀크로 완성한 새로운 데일리 라떼",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9200000007491%5D_20261202134353706.jpg",
+          "category": "라떼",
+          "released": "2026-12-17",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007491",
+          "nutrition": {
+            "kcal": 285,
+            "sugar_g": 17,
+            "caffeine_mg": 75,
+            "protein_g": 9,
+            "fat_g": 18,
+            "sodium_mg": 100,
+            "carbs_g": 21
+          },
+          "firstSeen": "2026-12-17"
         },
         {
           "key": "sb-9200000006840",
@@ -773,8 +815,8 @@
       "mode": "official",
       "note": "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-16T08:02:45.018Z",
-      "lastOk": "2026-12-16T08:02:45.018Z",
+      "checkedAt": "2026-12-16T16:54:17.579Z",
+      "lastOk": "2026-12-16T16:54:17.579Z",
       "items": [
         {
           "key": "ed-ICED 홀리데이 애플뱅쇼",
@@ -906,8 +948,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-16T08:02:45.018Z",
-      "lastOk": "2026-12-16T08:02:45.018Z",
+      "checkedAt": "2026-12-16T16:54:17.579Z",
+      "lastOk": "2026-12-16T16:54:17.579Z",
       "items": [
         {
           "key": "pk-고소한 인절미과자",
@@ -1116,8 +1158,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 60일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-16T08:02:45.018Z",
-      "lastOk": "2026-12-16T08:02:45.018Z",
+      "checkedAt": "2026-12-16T16:54:17.579Z",
+      "lastOk": "2026-12-16T16:54:17.579Z",
       "items": [
         {
           "key": "mg-딸기라떼",
@@ -1226,8 +1268,9 @@
       "site": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 12개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
-      "status": "ok",
-      "checkedAt": "2026-12-16T08:02:45.018Z",
+      "status": "error",
+      "error": "컴포즈 메뉴 페이지를 하나도 읽지 못했어요",
+      "checkedAt": "2026-12-16T16:54:17.579Z",
       "lastOk": "2026-12-16T08:02:45.018Z",
       "items": [
         {
@@ -1484,8 +1527,9 @@
       "site": "https://mo.twosome.co.kr/mn/menuInfoList.do",
       "mode": "official",
       "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
-      "status": "ok",
-      "checkedAt": "2026-12-16T08:02:45.018Z",
+      "status": "error",
+      "error": "HTTP 403 (https://mo.twosome.co.kr/mn/menuInfoListAjax.json)",
+      "checkedAt": "2026-12-16T16:54:17.579Z",
       "lastOk": "2026-12-16T08:02:45.018Z",
       "items": [
         {
@@ -1650,7 +1694,7 @@
       "mode": "unsupported",
       "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
       "status": "unsupported",
-      "checkedAt": "2026-12-16T08:02:45.018Z",
+      "checkedAt": "2026-12-16T16:54:17.579Z",
       "items": []
     }
   ]
