@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:04:49.123Z",
+  "generatedAt": "2026-12-21T04:50:18.113Z",
   "brands": [
     {
       "id": "starbucks",
@@ -8,8 +8,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요.",
       "status": "ok",
-      "checkedAt": "2026-12-21T00:04:49.123Z",
-      "lastOk": "2026-12-21T00:04:49.123Z",
+      "checkedAt": "2026-12-21T04:50:18.113Z",
+      "lastOk": "2026-12-21T04:50:18.113Z",
       "items": [
         {
           "key": "sb-9200000006412",
@@ -814,8 +814,9 @@
       "site": "https://www.ediya.com/contents/drink.html",
       "mode": "official",
       "note": "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요.",
-      "status": "ok",
-      "checkedAt": "2026-12-21T00:04:49.123Z",
+      "status": "error",
+      "error": "fetch failed",
+      "checkedAt": "2026-12-21T04:50:18.113Z",
       "lastOk": "2026-12-21T00:04:49.123Z",
       "items": [
         {
@@ -948,8 +949,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-21T00:04:49.123Z",
-      "lastOk": "2026-12-21T00:04:49.123Z",
+      "checkedAt": "2026-12-21T04:50:18.113Z",
+      "lastOk": "2026-12-21T04:50:18.113Z",
       "items": [
         {
           "key": "pk-고소한 인절미과자",
@@ -1158,8 +1159,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 60일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-21T00:04:49.123Z",
-      "lastOk": "2026-12-21T00:04:49.123Z",
+      "checkedAt": "2026-12-21T04:50:18.113Z",
+      "lastOk": "2026-12-21T04:50:18.113Z",
       "items": [
         {
           "key": "mg-딸기라떼",
@@ -1257,8 +1258,9 @@
       "site": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 12개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
-      "status": "ok",
-      "checkedAt": "2026-12-21T00:04:49.123Z",
+      "status": "error",
+      "error": "컴포즈 메뉴 페이지를 하나도 읽지 못했어요",
+      "checkedAt": "2026-12-21T04:50:18.113Z",
       "lastOk": "2026-12-21T00:04:49.123Z",
       "items": [
         {
@@ -1515,8 +1517,9 @@
       "site": "https://mo.twosome.co.kr/mn/menuInfoList.do",
       "mode": "official",
       "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
-      "status": "ok",
-      "checkedAt": "2026-12-21T00:04:49.123Z",
+      "status": "error",
+      "error": "HTTP 403 (https://mo.twosome.co.kr/mn/menuInfoListAjax.json)",
+      "checkedAt": "2026-12-21T04:50:18.113Z",
       "lastOk": "2026-12-21T00:04:49.123Z",
       "items": [
         {
@@ -1681,7 +1684,7 @@
       "mode": "unsupported",
       "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
       "status": "unsupported",
-      "checkedAt": "2026-12-21T00:04:49.123Z",
+      "checkedAt": "2026-12-21T04:50:18.113Z",
       "items": []
     }
   ]
