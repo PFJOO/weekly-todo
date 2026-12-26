@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:31:46.040Z",
+  "generatedAt": "2026-12-26T17:31:11.671Z",
   "brands": [
     {
       "id": "starbucks",
@@ -8,8 +8,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요.",
       "status": "ok",
-      "checkedAt": "2026-12-25T18:31:46.040Z",
-      "lastOk": "2026-12-25T18:31:46.040Z",
+      "checkedAt": "2026-12-26T17:31:11.671Z",
+      "lastOk": "2026-12-26T17:31:11.671Z",
       "items": [
         {
           "key": "sb-9200000006412",
@@ -261,27 +261,6 @@
           "firstSeen": "2026-12-17"
         },
         {
-          "key": "sb-9200000007353",
-          "name": "사랑채 누룽지 카페 라떼",
-          "en": "",
-          "desc": "국내산 쌀로 만든 누룽지의 깊은 풍미와 에스프레소의 조화가 매력적인 음료로, 정성껏 차린 밥상으로 소중한 사람을 대접하는 한국의 문화 스토리를 담은 라떼입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9200000007353%5D_20261110104946185.jpg",
-          "category": "라떼",
-          "released": "2026-11-27",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007353",
-          "nutrition": {
-            "kcal": 385,
-            "sugar_g": 41,
-            "caffeine_mg": 75,
-            "protein_g": 7,
-            "fat_g": 14,
-            "sodium_mg": 190,
-            "carbs_g": 58
-          },
-          "firstSeen": "2026-11-27"
-        },
-        {
           "key": "sb-9200000007491",
           "name": "스타벅스 리치 밀크 카페 라떼",
           "en": "",
@@ -386,30 +365,6 @@
           "firstSeen": null
         },
         {
-          "key": "sb-9300000006960",
-          "name": "남산 블루밍 바움쿠헨",
-          "en": "",
-          "desc": "남산의 푸르름을 형상화한 케이크로, 나무결 모양의 바움쿠헨에 달콤 쌉싸름한 말차 가나슈를 샌드한 디저트입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006960%5D_20261105140421073.jpg",
-          "category": "(CF)Crafted Food",
-          "released": "2026-11-26",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006960",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006961",
-          "name": "남산 스노우 바움쿠헨",
-          "en": "",
-          "desc": "눈 내린 남산의 설경을 형상화한 케이크로, 나무결 모양의 바움쿠헨에 달콤하고 진한 화이트 가나슈를 샌드한 디저트입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006961%5D_20261105140528721.jpg",
-          "category": "(CF)Crafted Food",
-          "released": "2026-11-26",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006961",
-          "firstSeen": null
-        },
-        {
           "key": "sb-9300000006287",
           "name": "딸기 촉촉 초콜릿 생크림 케이크",
           "en": "",
@@ -446,30 +401,6 @@
           "firstSeen": null
         },
         {
-          "key": "sb-9300000006988",
-          "name": "유자 약과",
-          "en": "",
-          "desc": "유자청을 넣은 향긋한 약과에 유자 필링으로 산뜻한 풍미를 더한 디저트입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006988%5D_20261105140848776.jpg",
-          "category": "(CF)Crafted Food",
-          "released": "2026-11-26",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006988",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006986",
-          "name": "조청 버터 바이트",
-          "en": "",
-          "desc": "귀여운 베어리스타 모양에 조청의 은은한 달콤함과 버터의 고소한 풍미를 담은 디저트입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006986%5D_20261105140613482.jpg",
-          "category": "(CF)Crafted Food",
-          "released": "2026-11-26",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006986",
-          "firstSeen": null
-        },
-        {
           "key": "sb-9300000006953",
           "name": "트리 베어리 오너먼트 케이크",
           "en": "",
@@ -491,30 +422,6 @@
           "released": "2026-11-09",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
           "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006954",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006989",
-          "name": "현미 약과",
-          "en": "",
-          "desc": "쫀득한 약과에 현미 필링으로 고소한 맛과 바삭한 식감을 살린 디저트입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006989%5D_20261105141010183.jpg",
-          "category": "(CF)Crafted Food",
-          "released": "2026-11-26",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006989",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006987",
-          "name": "흑임자 피낭시에",
-          "en": "",
-          "desc": "흑임자의 고소한 향이 특징인 부드러운 식감의 피낭시에입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006987%5D_20261105140753857.jpg",
-          "category": "(CF)Crafted Food",
-          "released": "2026-11-26",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006987",
           "firstSeen": null
         },
         {
@@ -781,8 +688,8 @@
       "mode": "official",
       "note": "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-25T18:31:46.040Z",
-      "lastOk": "2026-12-25T18:31:46.040Z",
+      "checkedAt": "2026-12-26T17:31:11.671Z",
+      "lastOk": "2026-12-26T17:31:11.671Z",
       "items": [
         {
           "key": "ed-ICED 홀리데이 애플뱅쇼",
@@ -826,8 +733,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-25T18:31:46.040Z",
-      "lastOk": "2026-12-25T18:31:46.040Z",
+      "checkedAt": "2026-12-26T17:31:11.671Z",
+      "lastOk": "2026-12-26T17:31:11.671Z",
       "items": [
         {
           "key": "pk-고소한 인절미과자",
@@ -1036,8 +943,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 60일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-25T18:31:46.040Z",
-      "lastOk": "2026-12-25T18:31:46.040Z",
+      "checkedAt": "2026-12-26T17:31:11.671Z",
+      "lastOk": "2026-12-26T17:31:11.671Z",
       "items": [
         {
           "key": "mg-딸기라떼",
@@ -1137,7 +1044,7 @@
       "note": "공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 12개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "error",
       "error": "컴포즈 메뉴 페이지를 하나도 읽지 못했어요",
-      "checkedAt": "2026-12-25T18:31:46.040Z",
+      "checkedAt": "2026-12-26T17:31:11.671Z",
       "lastOk": "2026-12-24T02:10:37.220Z",
       "items": [
         {
@@ -1396,7 +1303,7 @@
       "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
       "status": "error",
       "error": "HTTP 403 (https://mo.twosome.co.kr/mn/menuInfoListAjax.json)",
-      "checkedAt": "2026-12-25T18:31:46.040Z",
+      "checkedAt": "2026-12-26T17:31:11.671Z",
       "lastOk": "2026-12-24T02:10:37.220Z",
       "items": [
         {
@@ -1561,7 +1468,7 @@
       "mode": "unsupported",
       "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
       "status": "unsupported",
-      "checkedAt": "2026-12-25T18:31:46.040Z",
+      "checkedAt": "2026-12-26T17:31:11.671Z",
       "items": []
     }
   ]
