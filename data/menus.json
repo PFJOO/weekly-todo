@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:00:28.971Z",
+  "generatedAt": "2026-12-27T19:30:31.376Z",
   "brands": [
     {
       "id": "starbucks",
@@ -8,8 +8,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요.",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:00:28.971Z",
-      "lastOk": "2026-12-27T05:00:28.971Z",
+      "checkedAt": "2026-12-27T19:30:31.376Z",
+      "lastOk": "2026-12-27T19:30:31.376Z",
       "items": [
         {
           "key": "sb-9200000006412",
@@ -365,16 +365,16 @@
           "firstSeen": null
         },
         {
-          "key": "sb-9300000006287",
-          "name": "딸기 촉촉 초콜릿 생크림 케이크",
+          "key": "sb-9300000007091",
+          "name": "딸기 단팥 카스텔라 샌드",
           "en": "",
-          "desc": "신선한 생딸기와 달콤한 초콜릿 생크림을 가득 담은 케이크입니다. 진한 가나슈 생크림과 다크 초콜릿을 듬뿍 토핑한 달콤하고 촉촉한 케이크입니다. (중량 640g, 지름 15cm)",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/10/%5B9300000006287%5D_20261029162310671.jpg",
-          "category": "홀케이크(크리스마스)",
-          "released": "2026-11-09",
+          "desc": "일본 과일 산도 열풍을 이끈 ‘다이와슈퍼’와 스타벅스가 만나 완성한 달콤한 딸기 샌드입니다. 부드럽고 촉촉한 카스텔라 속 상큼한 국내산 제철 딸기와 달콤한 단팥 앙금, 고소한 저지 우유 크림을 가득 채워냈습니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000007091%5D_20261222084937741.jpg",
+          "category": "샌드위치",
+          "released": "2026-12-28",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006287",
-          "firstSeen": null
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000007091",
+          "firstSeen": "2026-12-28"
         },
         {
           "key": "sb-9300000006955",
@@ -387,63 +387,6 @@
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
           "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006955",
           "firstSeen": "2026-12-14"
-        },
-        {
-          "key": "sb-9300000006952",
-          "name": "스노우 딸기 치즈 케이크",
-          "en": "",
-          "desc": "진한 풍미의 바스크 치즈 케이크와 부드러운 생크림, 상큼한 딸기 콩포트가 어우러진 케이크입니다. 겨울 시즌 제철 생딸기를 풍성하게 담아 연말파티에서 함께 나눠먹기 좋은 케이크입니다. (중량 1,100g, 가로 19.5cm, 세로 13.5cm)",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006952%5D_20261104081103469.jpg",
-          "category": "홀케이크(크리스마스)",
-          "released": "2026-11-09",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006952",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006953",
-          "name": "트리 베어리 오너먼트 케이크",
-          "en": "",
-          "desc": "케이크 상단의 귀여운 트리 베어리스타 오너먼트 장식이 돋보이는 케이크입니다. 부드러운 우유 생크림과 상큼한 딸기 요거트 크림, 달콤한 딸기 콩포트가 조화로운 케이크입니다. (중량 460g, 지름 14cm)",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006953%5D_20261104141344112.jpg",
-          "category": "홀케이크(크리스마스)",
-          "released": "2026-11-09",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006953",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006954",
-          "name": "헬로키티 굴뚝쿠헨",
-          "en": "",
-          "desc": "정성스럽게 구운 바움쿠헨 속에 슈크림과 상큼한 딸기를 가득 담은 굴뚝 모양의 바움쿠헨 케이크입니다. 산타 모자를 쓴 헬로키티 장식으로 홀리데이 무드를 느낄 수 있는 케이크입니다. (중량 608g, 높이 17cm)",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006954%5D_20261104141834643.jpg",
-          "category": "홀케이크(크리스마스)",
-          "released": "2026-11-09",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006954",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006892",
-          "name": "누텔라 바게트 소금빵",
-          "en": "",
-          "desc": "고소한 버터 풍미의 소금빵에 진하고 달콤한 누텔라 스프레드를 더한 바게트 소금빵입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006892%5D_20261118084636904.jpg",
-          "category": "패스츄리",
-          "released": "2026-10-21",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006892",
-          "nutrition": {
-            "kcal": 369,
-            "sugar_g": 15,
-            "caffeine_mg": 0,
-            "protein_g": 7,
-            "fat_g": 17,
-            "sodium_mg": 490,
-            "carbs_g": 47
-          },
-          "firstSeen": null
         },
         {
           "key": "sb-9300000006895",
@@ -678,6 +621,99 @@
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
           "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006907",
           "firstSeen": null
+        },
+        {
+          "key": "sb-9300000006892",
+          "name": "누텔라 바게트 소금빵",
+          "en": "",
+          "desc": "고소한 버터 풍미의 소금빵에 진하고 달콤한 누텔라 스프레드를 더한 바게트 소금빵입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006892%5D_20261118084636904.jpg",
+          "category": "패스츄리",
+          "released": "2026-10-21",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006892",
+          "nutrition": {
+            "kcal": 369,
+            "sugar_g": 15,
+            "caffeine_mg": 0,
+            "protein_g": 7,
+            "fat_g": 17,
+            "sodium_mg": 490,
+            "carbs_g": 47
+          },
+          "firstSeen": null
+        },
+        {
+          "key": "sb-9300000007037",
+          "name": "당근 마스카포네 크림치즈 케이크",
+          "en": "",
+          "desc": "고소한 당근과 피칸이 들어간 촉촉한 시트 사이에 진하고 풍미 있는 마스카포네 치즈 크림을 층층이 쌓아 올린 케이크입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000007037%5D_20261214104735186.jpg",
+          "category": "조각케이크",
+          "released": "2026-12-28",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000007037",
+          "firstSeen": "2026-12-28"
+        },
+        {
+          "key": "sb-9300000007038",
+          "name": "럭키 밀키 양 케이크",
+          "en": "",
+          "desc": "귀여운 양을 닮은 촉촉한 카스텔라에 부드럽고 달콤한 딸기 우유 크림을 듬뿍 채우고, 고소한 우유 크림과 화이트 초콜릿을 더해 완성한 새해 맞이 양의 해 케이크입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000007038%5D_20261214104515012.jpg",
+          "category": "조각케이크",
+          "released": "2026-12-28",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000007038",
+          "firstSeen": "2026-12-28"
+        },
+        {
+          "key": "sb-9300000007049",
+          "name": "숀더쉽 쿠키 슈",
+          "en": "",
+          "desc": "숀의 사랑스러운 모습을 그대로 담아낸 디저트로, 달콤한 쿠키 앤 크림 필링을 가득 채운 쿠키 슈에 화이트 코팅을 입혀 식감을 더했습니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000007049%5D_20261215084802498.jpg",
+          "category": "마카롱",
+          "released": "2026-12-28",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000007049",
+          "firstSeen": "2026-12-28"
+        },
+        {
+          "key": "sb-9300000006998",
+          "name": "잠봉 고다치즈 슬랩 샌드위치",
+          "en": "",
+          "desc": "폭신하고 부드러운 치아바타 슬랩에 담백한 잠봉과 고소한 고다 치즈, 매콤 달콤한 특제 소스를 더해 감칠맛을 살린 샌드위치입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006998%5D_20261214105056467.jpg",
+          "category": "샌드위치",
+          "released": "2026-12-28",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006998",
+          "firstSeen": "2026-12-28"
+        },
+        {
+          "key": "sb-9300000006997",
+          "name": "치킨 & 토마토 올리브 슬랩 샌드위치",
+          "en": "",
+          "desc": "올리브가 콕콕 박힌 치아바타 슬랩에 신선한 토마토와 루꼴라 페스토에 버무린 닭가슴살이 어우러진 다채로운 풍미의 샌드위치입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006997%5D_20261217143827489.jpg",
+          "category": "샌드위치",
+          "released": "2026-12-28",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006997",
+          "firstSeen": "2026-12-28"
+        },
+        {
+          "key": "sb-9300000007032",
+          "name": "케이준 화이트 소시지 브레드",
+          "en": "",
+          "desc": "쫄깃한 빵 속 담백하고 깔끔한 육향의 화이트 소시지와 부드러운 매쉬드 포테이토를 담고, 치즈와 케이준 소스로 맛을 더해 풍부한 풍미와 감칠맛을 즐길 수 있는 간식빵입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000007032%5D_20261214105303913.jpg",
+          "category": "패스츄리",
+          "released": "2026-12-28",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000007032",
+          "firstSeen": "2026-12-28"
         }
       ]
     },
@@ -688,8 +724,8 @@
       "mode": "official",
       "note": "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:00:28.971Z",
-      "lastOk": "2026-12-27T05:00:28.971Z",
+      "checkedAt": "2026-12-27T19:30:31.376Z",
+      "lastOk": "2026-12-27T19:30:31.376Z",
       "items": [
         {
           "key": "ed-ICED 홀리데이 애플뱅쇼",
@@ -733,8 +769,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:00:28.971Z",
-      "lastOk": "2026-12-27T05:00:28.971Z",
+      "checkedAt": "2026-12-27T19:30:31.376Z",
+      "lastOk": "2026-12-27T19:30:31.376Z",
       "items": [
         {
           "key": "pk-고소한 인절미과자",
@@ -943,8 +979,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 60일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-27T05:00:28.971Z",
-      "lastOk": "2026-12-27T05:00:28.971Z",
+      "checkedAt": "2026-12-27T19:30:31.376Z",
+      "lastOk": "2026-12-27T19:30:31.376Z",
       "items": [
         {
           "key": "mg-딸기라떼",
@@ -1033,7 +1069,7 @@
       "note": "공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 12개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "error",
       "error": "컴포즈 메뉴 페이지를 하나도 읽지 못했어요",
-      "checkedAt": "2026-12-27T05:00:28.971Z",
+      "checkedAt": "2026-12-27T19:30:31.376Z",
       "lastOk": "2026-12-24T02:10:37.220Z",
       "items": [
         {
@@ -1292,7 +1328,7 @@
       "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
       "status": "error",
       "error": "HTTP 403 (https://mo.twosome.co.kr/mn/menuInfoListAjax.json)",
-      "checkedAt": "2026-12-27T05:00:28.971Z",
+      "checkedAt": "2026-12-27T19:30:31.376Z",
       "lastOk": "2026-12-24T02:10:37.220Z",
       "items": [
         {
@@ -1457,7 +1493,7 @@
       "mode": "unsupported",
       "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
       "status": "unsupported",
-      "checkedAt": "2026-12-27T05:00:28.971Z",
+      "checkedAt": "2026-12-27T19:30:31.376Z",
       "items": []
     }
   ]
