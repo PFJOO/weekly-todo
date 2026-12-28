@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:30:31.376Z",
+  "generatedAt": "2026-12-28T00:12:00.404Z",
   "brands": [
     {
       "id": "starbucks",
@@ -8,8 +8,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요.",
       "status": "ok",
-      "checkedAt": "2026-12-27T19:30:31.376Z",
-      "lastOk": "2026-12-27T19:30:31.376Z",
+      "checkedAt": "2026-12-28T00:12:00.404Z",
+      "lastOk": "2026-12-28T00:12:00.404Z",
       "items": [
         {
           "key": "sb-9200000006412",
@@ -724,8 +724,8 @@
       "mode": "official",
       "note": "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-27T19:30:31.376Z",
-      "lastOk": "2026-12-27T19:30:31.376Z",
+      "checkedAt": "2026-12-28T00:12:00.404Z",
+      "lastOk": "2026-12-28T00:12:00.404Z",
       "items": [
         {
           "key": "ed-ICED 홀리데이 애플뱅쇼",
@@ -769,8 +769,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-27T19:30:31.376Z",
-      "lastOk": "2026-12-27T19:30:31.376Z",
+      "checkedAt": "2026-12-28T00:12:00.404Z",
+      "lastOk": "2026-12-28T00:12:00.404Z",
       "items": [
         {
           "key": "pk-고소한 인절미과자",
@@ -979,8 +979,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 60일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-27T19:30:31.376Z",
-      "lastOk": "2026-12-27T19:30:31.376Z",
+      "checkedAt": "2026-12-28T00:12:00.404Z",
+      "lastOk": "2026-12-28T00:12:00.404Z",
       "items": [
         {
           "key": "mg-딸기라떼",
@@ -1067,10 +1067,9 @@
       "site": "https://composecoffee.com/index.php?mid=compose&act=dispCafemenuGalleryList&category_srl=301298",
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 12개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
-      "status": "error",
-      "error": "컴포즈 메뉴 페이지를 하나도 읽지 못했어요",
-      "checkedAt": "2026-12-27T19:30:31.376Z",
-      "lastOk": "2026-12-24T02:10:37.220Z",
+      "status": "ok",
+      "checkedAt": "2026-12-28T00:12:00.404Z",
+      "lastOk": "2026-12-28T00:12:00.404Z",
       "items": [
         {
           "key": "cp-대추쌍화차",
@@ -1326,10 +1325,9 @@
       "site": "https://mo.twosome.co.kr/mn/menuInfoList.do",
       "mode": "official",
       "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
-      "status": "error",
-      "error": "HTTP 403 (https://mo.twosome.co.kr/mn/menuInfoListAjax.json)",
-      "checkedAt": "2026-12-27T19:30:31.376Z",
-      "lastOk": "2026-12-24T02:10:37.220Z",
+      "status": "ok",
+      "checkedAt": "2026-12-28T00:12:00.404Z",
+      "lastOk": "2026-12-28T00:12:00.404Z",
       "items": [
         {
           "key": "ts-10193884",
@@ -1374,115 +1372,6 @@
           "released": null,
           "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
           "firstSeen": null
-        },
-        {
-          "key": "ts-30702597",
-          "name": "크림탑 스초생(크초생)",
-          "en": "Cream Top Strawberry Chocolate Cream Cake",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702597_01_01_20261112080246.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null,
-          "refPrice": {
-            "amount": 42000,
-            "basis": "정상가(홀케이크). 사전예약 할인 전 가격",
-            "source": {
-              "publisher": "ZDNet Korea",
-              "title": "스초생 띄운 투썸, 올 연말엔 '크초생' 민다...가격·맛은?",
-              "url": "https://zdnet.co.kr/view/?no=20261117155554",
-              "publishedAt": "2026-11-17"
-            }
-          }
-        },
-        {
-          "key": "ts-30702612",
-          "name": "패딩 베어",
-          "en": "Puffer Bear",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702612_01_01_20261027120412.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        },
-        {
-          "key": "ts-30702432",
-          "name": "윈터 스노우맨",
-          "en": "Winter Snowman",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702432_01_01_20261027120434.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": "2026-12-03"
-        },
-        {
-          "key": "ts-30702613",
-          "name": "스트로베리 썰매",
-          "en": "Strawberry Sleigh",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702613_01_01_20261027013331.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": "2026-12-03"
-        },
-        {
-          "key": "ts-30702614",
-          "name": "윈터 레드 베리",
-          "en": "Winter Red Berry",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702614_01_01_20261027013358.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": "2026-12-03"
-        },
-        {
-          "key": "ts-30702615",
-          "name": "윈터 딥 쇼콜라",
-          "en": "Winter Deep Chocolat",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702615_01_01_20261027013418.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        },
-        {
-          "key": "ts-30702616",
-          "name": "화이트 스노우 생크림",
-          "en": "White Snow Fresh Cream Cake",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702616_01_01_20261027014230.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        },
-        {
-          "key": "ts-30702430",
-          "name": "브라우니 루돌프",
-          "en": "Brownie Rudolph",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702430_01_01_20261027014343.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
-        },
-        {
-          "key": "ts-30702157",
-          "name": "스트로베리 요거트 트리",
-          "en": "Strawberry Yogurt Tree",
-          "desc": "",
-          "image": "https://mo.twosome.co.kr/menu_image/P_MA_Z_TSPLC_MENU_REG/1000/1000/PITEM/30702157_01_01_20261027014406.jpg?width=600&height=600&q=100",
-          "category": "홀케이크 · 홀케이크",
-          "released": null,
-          "url": "https://mo.twosome.co.kr/mn/menuInfoList.do",
-          "firstSeen": null
         }
       ]
     },
@@ -1493,7 +1382,7 @@
       "mode": "unsupported",
       "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
       "status": "unsupported",
-      "checkedAt": "2026-12-27T19:30:31.376Z",
+      "checkedAt": "2026-12-28T00:12:00.404Z",
       "items": []
     }
   ]
