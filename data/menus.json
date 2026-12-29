@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:00:27.266Z",
+  "generatedAt": "2026-12-29T17:00:47.617Z",
   "brands": [
     {
       "id": "starbucks",
@@ -8,8 +8,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요.",
       "status": "ok",
-      "checkedAt": "2026-12-28T11:00:27.266Z",
-      "lastOk": "2026-12-28T11:00:27.266Z",
+      "checkedAt": "2026-12-29T17:00:47.617Z",
+      "lastOk": "2026-12-29T17:00:47.617Z",
       "items": [
         {
           "key": "sb-9200000007426",
@@ -415,7 +415,7 @@
           "en": "",
           "desc": "크리스마스 시즌 꾸준히 사랑받는 스테디 셀러 상품으로 딸기 모자를 쓴 눈사람 모양 바움쿠헨 안에 부드러운 바닐라 슈크림이 가득 들어 있는 케이크입니다.",
           "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000004969%5D_20261106134711628.jpg",
-          "category": "조각케이크",
+          "category": "음료",
           "released": "2026-11-13",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
           "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000004969",
@@ -724,8 +724,8 @@
       "mode": "official",
       "note": "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-28T11:00:27.266Z",
-      "lastOk": "2026-12-28T11:00:27.266Z",
+      "checkedAt": "2026-12-29T17:00:47.617Z",
+      "lastOk": "2026-12-29T17:00:47.617Z",
       "items": [
         {
           "key": "ed-ICED 홀리데이 애플뱅쇼",
@@ -769,8 +769,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-28T11:00:27.266Z",
-      "lastOk": "2026-12-28T11:00:27.266Z",
+      "checkedAt": "2026-12-29T17:00:47.617Z",
+      "lastOk": "2026-12-29T17:00:47.617Z",
       "items": [
         {
           "key": "pk-고소한 인절미과자",
@@ -979,8 +979,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 60일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-28T11:00:27.266Z",
-      "lastOk": "2026-12-28T11:00:27.266Z",
+      "checkedAt": "2026-12-29T17:00:47.617Z",
+      "lastOk": "2026-12-29T17:00:47.617Z",
       "items": [
         {
           "key": "mg-딸기라떼",
@@ -1069,7 +1069,7 @@
       "note": "공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 12개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "error",
       "error": "컴포즈 메뉴 페이지를 하나도 읽지 못했어요",
-      "checkedAt": "2026-12-28T11:00:27.266Z",
+      "checkedAt": "2026-12-29T17:00:47.617Z",
       "lastOk": "2026-12-28T08:02:59.383Z",
       "items": [
         {
@@ -1328,7 +1328,7 @@
       "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
       "status": "error",
       "error": "HTTP 403 (https://mo.twosome.co.kr/mn/menuInfoListAjax.json)",
-      "checkedAt": "2026-12-28T11:00:27.266Z",
+      "checkedAt": "2026-12-29T17:00:47.617Z",
       "lastOk": "2026-12-28T08:02:59.383Z",
       "items": [
         {
@@ -1384,7 +1384,7 @@
       "mode": "unsupported",
       "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
       "status": "unsupported",
-      "checkedAt": "2026-12-28T11:00:27.266Z",
+      "checkedAt": "2026-12-29T17:00:47.617Z",
       "items": []
     }
   ]
