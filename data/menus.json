@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:08:06.329Z",
+  "generatedAt": "2026-12-31T21:15:25.507Z",
   "brands": [
     {
       "id": "starbucks",
@@ -8,9 +8,113 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 표시와 출시일을 그대로 가져와요.",
       "status": "ok",
-      "checkedAt": "2026-12-31T14:08:06.329Z",
-      "lastOk": "2026-12-31T14:08:06.329Z",
+      "checkedAt": "2026-12-31T21:15:25.507Z",
+      "lastOk": "2026-12-31T21:15:25.507Z",
       "items": [
+        {
+          "key": "sb-9200000003252",
+          "name": "더블 에스프레소 크림 라떼",
+          "en": "",
+          "desc": "달콤한 바닐라와 진한 에스프레소의 조화에 부드러운 커피 크림을 더해 한 잔 가득 풍성한 커피의 풍미를 즐길 수 있는 라떼",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9200000003252%5D_20261214101131189.jpg",
+          "category": "라떼",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000003252",
+          "nutrition": {
+            "kcal": 275,
+            "sugar_g": 31,
+            "caffeine_mg": 90,
+            "protein_g": 8,
+            "fat_g": 12,
+            "sodium_mg": 120,
+            "carbs_g": 34
+          },
+          "firstSeen": "2027-01-01"
+        },
+        {
+          "key": "sb-9200000007392",
+          "name": "선라이즈 유스베리 티",
+          "en": "",
+          "desc": "새해 첫 일출의 설렘과 희망에서 영감을 받은 티로 오렌지, 자몽, 레몬 3가지 과일의 상큼달콤한 풍미에 톡톡 씹히는 알로에 토핑을 더한 시트러스 과일 티",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9200000007392%5D_20261214103440124.jpg",
+          "category": "아이스 티",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007392",
+          "nutrition": {
+            "kcal": 175,
+            "sugar_g": 42,
+            "caffeine_mg": 4,
+            "protein_g": 1,
+            "sodium_mg": 25,
+            "carbs_g": 43
+          },
+          "firstSeen": "2027-01-01"
+        },
+        {
+          "key": "sb-9200000007386",
+          "name": "숀더쉽 블랙 라떼",
+          "en": "",
+          "desc": "흑임자와 약콩으로 귀여운 숀의 컬러를 담아낸 고소하고 담백한 논커피 음료. 건초더미에 빠진 숀을 연상시키는 카다이프 토핑으로 바삭한 식감을 더해 남녀노소 즐길 수 있는 곡물 라떼",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9200000007386%5D_20261215083952228.jpg",
+          "category": "기타",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007386",
+          "nutrition": {
+            "kcal": 355,
+            "sugar_g": 38,
+            "caffeine_mg": 0,
+            "protein_g": 7,
+            "fat_g": 15,
+            "sodium_mg": 230,
+            "carbs_g": 47
+          },
+          "firstSeen": "2027-01-01"
+        },
+        {
+          "key": "sb-9200000007401",
+          "name": "스타벅스 뉴이어 라이스 크림 라떼",
+          "en": "",
+          "desc": "새해의 풍요와 복을 기원하는 마음을 담아, 정성껏 수확한 국내산 쌀로 만든 누룽지의 깊고 구수한 풍미에 에스프레소를 더해 한 해의 시작을 친숙한 맛으로 새롭게 풀어낸 라떼",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9200000007401%5D_20261214093900100.jpg",
+          "category": "라떼",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007401",
+          "nutrition": {
+            "kcal": 330,
+            "sugar_g": 39,
+            "caffeine_mg": 75,
+            "protein_g": 7,
+            "fat_g": 11,
+            "sodium_mg": 170,
+            "carbs_g": 50
+          },
+          "firstSeen": "2027-01-01"
+        },
+        {
+          "key": "sb-9200000007385",
+          "name": "통바나나 딸기 라떼",
+          "en": "",
+          "desc": "주문과 동시에 생 바나나 1개를 통째로 갈아 넣고, 딸기의 상큼함을 더해 신선하고 든든하게 즐길 수 있는 스타벅스만의 바나나 딸기 음료",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9200000007385%5D_20261214103716863.jpg",
+          "category": "기타",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007385",
+          "nutrition": {
+            "kcal": 230,
+            "sugar_g": 30,
+            "caffeine_mg": 0,
+            "protein_g": 5,
+            "fat_g": 3.5,
+            "sodium_mg": 60,
+            "carbs_g": 40
+          },
+          "firstSeen": "2027-01-01"
+        },
         {
           "key": "sb-9200000007426",
           "name": "논알코올 위스키 배럴 에이지드 콜드 브루",
@@ -116,253 +220,24 @@
           "firstSeen": null
         },
         {
-          "key": "sb-9200000007430",
-          "name": "피넛 크림 쿠키 아인슈페너",
+          "key": "sb-9200000007539",
+          "name": "피치 캐모마일 티",
           "en": "",
-          "desc": "제주의 고소함을 가득 담은 시그니처 피넛 아인슈페너의 등장! 진한 땅콩 풍미에 에스프레소를 더하고, 땅콩 크림과 너티 쿠키로 완성한 제주 특화 음료",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9200000007430%5D_20261112161237205.jpg",
-          "category": "라떼",
-          "released": "2026-11-25",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007430",
-          "nutrition": {
-            "kcal": 470,
-            "sugar_g": 33,
-            "caffeine_mg": 75,
-            "protein_g": 11,
-            "fat_g": 29,
-            "sodium_mg": 200,
-            "carbs_g": 42
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9200000006412",
-          "name": "말차 글레이즈드 티 라떼",
-          "en": "",
-          "desc": "글레이즈드의 색다른 변신! 쌉싸름한 말차와 달콤한 글레이즈드 소스를 넣어 조화롭게 즐기기 좋은 비주얼과 맛의 티 라떼 음료",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9200000006412%5D_20261118095415218.jpg",
-          "category": "티 라떼",
-          "released": "2026-09-29",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000006412",
-          "nutrition": {
-            "kcal": 310,
-            "sugar_g": 29,
-            "caffeine_mg": 65,
-            "protein_g": 9,
-            "fat_g": 16,
-            "sodium_mg": 180,
-            "carbs_g": 32
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9200000002259",
-          "name": "블랙 글레이즈드 라떼",
-          "en": "",
-          "desc": "돌아온 블랙 글레이즈드 라떼! 짙고 풍부한 커피와 달콤하고 부드러운 글레이즈드 폼의 조화가 돋보이는 음료",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9200000002259%5D_20261118094553100.jpg",
-          "category": "라떼",
-          "released": "2026-08-26",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000002259",
-          "nutrition": {
-            "kcal": 345,
-            "sugar_g": 35,
-            "caffeine_mg": 75,
-            "protein_g": 9,
-            "fat_g": 17,
-            "sodium_mg": 200,
-            "carbs_g": 39
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9200000007324",
-          "name": "살구 조이풀 메들리 티 라떼",
-          "en": "",
-          "desc": "은은한 자스민향과 살구 풍미가 부드럽게 어우러져 부담 없이 즐기기 좋은 티 라떼 *조이풀 메들리 티 : 블랙 티에 자스민 그린 티, 우롱 티가 블렌딩되어 살구와 같은 밝고 산뜻한 풍미가 은은하게 퍼지는 티",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9200000007324%5D_20261118101715628.jpg",
-          "category": "티 라떼",
-          "released": "2026-10-21",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007324",
-          "nutrition": {
-            "kcal": 300,
-            "sugar_g": 36,
-            "caffeine_mg": 80,
-            "protein_g": 6,
-            "fat_g": 14,
-            "sodium_mg": 90,
-            "carbs_g": 38
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9200000006514",
-          "name": "윈터 스카치 바닐라 라떼",
-          "en": "",
-          "desc": "달콤하고 묵직한 버터 스카치 소스와 부드러운 커피 크림이 진한 에스프레소와 어우러져 풍미 좋은 커피의 맛을 느낄 수 있는 음료입니다. 크리스마스 시즌에 다시 돌아온 윈터 스카치 바닐라 라떼를 즐겨보세요.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9200000006514%5D_20261118100737495.jpg",
-          "category": "라떼",
-          "released": "2026-10-22",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000006514",
-          "nutrition": {
-            "kcal": 285,
-            "sugar_g": 28,
-            "caffeine_mg": 100,
-            "protein_g": 8,
-            "fat_g": 13,
-            "sodium_mg": 180,
-            "carbs_g": 34
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9200000006555",
-          "name": "클래식 뱅쇼 히비스커스 티",
-          "en": "",
-          "desc": "크리스마스 무드를 즐기기 좋은 티 타입 뱅쇼 진한 레드 와인 베이스에 다양한 과일과 히비스커스 티를 사용하여 스타벅스 스타일로 해석한 카페인 프리 뱅쇼입니다. 뱅쇼 베이스에 과일을 절인 토핑이 어우러져 완성된 깊고 진한 맛을 즐겨보세요.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9200000006555%5D_20261118101535282.jpg",
+          "desc": "달콤한 복숭아와 풍부한 캐모마일 풍미가 조화로운 티 음료",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9200000007539%5D_20261221134714853.png",
           "category": "브루드 티",
-          "released": "2026-10-21",
+          "released": "2027-01-01",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000006555",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007539",
           "nutrition": {
-            "kcal": 210,
-            "sugar_g": 44,
+            "kcal": 185,
+            "sugar_g": 37,
             "caffeine_mg": 0,
             "protein_g": 0,
-            "sodium_mg": 10,
-            "carbs_g": 52
+            "sodium_mg": 30,
+            "carbs_g": 45
           },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-128198",
-          "name": "토피 넛 라떼",
-          "en": "",
-          "desc": "크리스마스 시즌을 대표하는 토피 넛 라떼가 돌아왔습니다! 은은한 버터 향의 토피와 고소한 견과류의 풍미에, 브라운 토피 넛 토핑으로 더욱 특색있게 돌아온 토피 넛 라떼와 함께 크리스마스를 즐겨보세요.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B128198%5D_20261118090620732.jpg",
-          "category": "라떼",
-          "released": "2026-10-22",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=128198",
-          "nutrition": {
-            "kcal": 285,
-            "sugar_g": 31,
-            "caffeine_mg": 75,
-            "protein_g": 8,
-            "fat_g": 13,
-            "sodium_mg": 220,
-            "carbs_g": 33
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9200000007178",
-          "name": "퓨어 말차",
-          "en": "",
-          "desc": "깨끗한 정수에 100% 제주산 녹찻잎을 곱게 갈아 완성한 말차. 차광 재배한 제주산 녹찻잎을 곱게 갈아 말차 본연의 깔끔한 맛과 향을 즐길 수 있는 음료.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9200000007178%5D_20261118095659040.jpg",
-          "category": "브루드 티",
-          "released": "2026-08-28",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007178",
-          "nutrition": {
-            "kcal": 10,
-            "sugar_g": 0,
-            "caffeine_mg": 75,
-            "protein_g": 1,
-            "sodium_mg": 5,
-            "carbs_g": 2
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9200000007181",
-          "name": "퓨어 호지차",
-          "en": "",
-          "desc": "깨끗한 정수에 100% 국내산 호지차만을 담은 음료. 호지차 본연의 고소한 풍미와 깊은 향을 즐길 수 있습니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9200000007181%5D_20261118095608275.jpg",
-          "category": "브루드 티",
-          "released": "2026-08-28",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007181",
-          "nutrition": {
-            "kcal": 10,
-            "sugar_g": 0,
-            "caffeine_mg": 25,
-            "protein_g": 1,
-            "sodium_mg": 0,
-            "carbs_g": 2
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9200000007330",
-          "name": "헬로키티 토피 초콜릿",
-          "en": "",
-          "desc": "사랑스러운 헬로키티와 함께 찾아온 크리스마스 시즌 초콜릿 음료. 고소한 토피와 진한 초콜릿, 헬로키티의 레드 리본과 함께 겨울을 따스하게 즐겨보세요.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9200000007330%5D_20261104085911057.jpg",
-          "category": "초콜릿",
-          "released": "2026-11-18",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007330",
-          "nutrition": {
-            "kcal": 335,
-            "sugar_g": 36,
-            "caffeine_mg": 11,
-            "protein_g": 9,
-            "fat_g": 17,
-            "sodium_mg": 190,
-            "carbs_g": 37
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9200000007161",
-          "name": "호지 글레이즈드 티 라떼",
-          "en": "",
-          "desc": "국내산 호지차로 만든 티 라떼에 글레이즈드 폼을 올린 음료. 고소한 호지차에 치즈 풍미를 더한 글레이즈드 폼이 어우러져 색다른 맛을 즐길 수 있는 음료.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9200000007161%5D_20261118084651159.jpg",
-          "category": "티 라떼",
-          "released": "2026-08-28",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007161",
-          "nutrition": {
-            "kcal": 330,
-            "sugar_g": 35,
-            "caffeine_mg": 20,
-            "protein_g": 10,
-            "fat_g": 15,
-            "sodium_mg": 130,
-            "carbs_g": 40
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9200000007336",
-          "name": "홀리데이 캐모마일 릴렉서",
-          "en": "",
-          "desc": "향긋한 캐모마일과 리치, 레몬그라스의 새콤달콤한 조합이 어우러진 티 음료. 다시 찾아온 캐모마일 릴렉서에 크리스마스 무드를 담은 히비스커스 티로 다채로운 풍미를 더했습니다. 알로에 토핑의 매력적인 식감과 함께 새로워진 맛을 즐겨보세요.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9200000007336%5D_20261104124358308.jpg",
-          "category": "브루드 티",
-          "released": "2026-11-18",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9200000007336",
-          "nutrition": {
-            "kcal": 220,
-            "sugar_g": 40,
-            "caffeine_mg": 1,
-            "protein_g": 0,
-            "fat_g": 0,
-            "sodium_mg": 15,
-            "carbs_g": 54
-          },
-          "firstSeen": null
+          "firstSeen": "2027-01-01"
         },
         {
           "key": "sb-9300000007091",
@@ -389,245 +264,11 @@
           "firstSeen": "2026-12-14"
         },
         {
-          "key": "sb-9300000006895",
-          "name": "누텔라 촉촉 생크림 케이크",
-          "en": "",
-          "desc": "촉촉한 초코 카스텔라 안에 달콤 고소한 헤이즐넛 생크림을 가득 채우고, 누텔라 스프레드와 초콜릿을 더해 소중한 이들과 함께 기념하기 좋은 미니 홀케이크입니다. 생일, 기념일은 물론 감사의 마음을 전할 때도 가볍게 즐기기 좋은 사이즈입니다. (지름 11.5cm, 중량 260g)",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006895%5D_20261118084047398.jpg",
-          "category": "조각케이크",
-          "released": "2026-10-21",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006895",
-          "nutrition": {
-            "kcal": 978,
-            "sugar_g": 75,
-            "caffeine_mg": 0,
-            "protein_g": 16,
-            "fat_g": 54,
-            "sodium_mg": 310,
-            "carbs_g": 107
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000004969",
-          "name": "눈사람 바움쿠헨",
-          "en": "",
-          "desc": "크리스마스 시즌 꾸준히 사랑받는 스테디 셀러 상품으로 딸기 모자를 쓴 눈사람 모양 바움쿠헨 안에 부드러운 바닐라 슈크림이 가득 들어 있는 케이크입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000004969%5D_20261106134711628.jpg",
-          "category": "음료",
-          "released": "2026-11-13",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000004969",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006906",
-          "name": "다크 초코 쿠키 바스켓",
-          "en": "",
-          "desc": "진한 초콜릿 색의 쿠키에 밀크초콜릿을 더해 더욱 진한 코코아의 풍미를 느낄 수 있는 초코 쿠키입니다. 바스켓에 달린 메시지택에 마음을 적어 선물해보세요.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006906%5D_20261104130259809.jpg",
-          "category": "쿠키",
-          "released": "2026-11-13",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006906",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006922",
-          "name": "딸기 생크림 레이어 케이크",
-          "en": "",
-          "desc": "부드러운 생크림과 촉촉한 시트, 신선한 딸기가 층층이 레이어된 클래식한 매력을 담아 소중한 이들과 함께 기념하기 좋은 미니 홀케이크입니다. 생일, 기념일은 물론 감사의 마음을 전할 때도 가볍게 즐기기 좋은 사이즈입니다. (가로 10cm, 세로8.5cm, 중량 260g)",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006922%5D_20261104125242247.jpg",
-          "category": "조각케이크",
-          "released": "2026-11-13",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006922",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006893",
-          "name": "루돌프 쿠키 치즈 케이크",
-          "en": "",
-          "desc": "달콤 고소한 쿠키가 올라간 진한 치즈 케이크에 상큼한 블랙사파이어 필링을 채운 루돌프 모양의 깨먹는 케이크입니다. * 루돌프 쿠키 치즈 케이크 즐기는 TIP ㆍ상단 쿠키를 먼저 포크로 조각낸 후, 옆면 띠지를 제거하고 드시면 더욱 편하게 즐기실 수 있습니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006893%5D_20261118083845290.jpg",
-          "category": "조각케이크",
-          "released": "2026-10-21",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006893",
-          "nutrition": {
-            "kcal": 1028,
-            "sugar_g": 80,
-            "caffeine_mg": 0,
-            "protein_g": 10,
-            "fat_g": 72,
-            "sodium_mg": 904,
-            "carbs_g": 85
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006829",
-          "name": "무화과 잠봉 루꼴라 샌드위치",
-          "en": "",
-          "desc": "담백한 루스틱 브레드에 발사믹이 더해진 무화과 리플잼, 부드러운 리코타 치즈와 잠봉을 더한 샌드위치입니다. 루꼴라에 로메인을 더해 더욱 풍성하고 신선한 식감을 즐길 수 있으며, 크랜베리를 추가해 한층 더 상큼달콤한 맛을 느낄 수 있습니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006829%5D_20261104125944122.jpg",
-          "category": "샌드위치",
-          "released": "2026-11-13",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006829",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006947",
-          "name": "미니 슈톨렌",
-          "en": "",
-          "desc": "부담 없이 즐길 수 있는 미니 사이즈 슈톨렌으로, 숙성된 건과일과 향긋한 향신료, 마지팬이 어우러진 깊은 풍미를 즐길 수 있는 홀리데이 한정 디저트입니다. * 슈톨렌 이란? 독일에서 크리스마스를 기다리며 즐기는 대표적인 시즌 디저트입니다. 한 조각씩 얇게 잘라 커피 또는 티와 곁들이면 더욱 맛있게 즐길 수 있습니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006947%5D_20261104130124804.jpg",
-          "category": "마카롱",
-          "released": "2026-11-13",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006947",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006885",
-          "name": "비프 멜트 바게트 샌드위치",
-          "en": "",
-          "desc": "지난 겨울 사랑 받았던 그 맛 그대로, 한 층 더 완벽해진 풍미로 돌아온 샌드위치입니다. 겉바속촉 바게트, 진한 육향의 비프 필링, 고소한 콜비잭 치즈, 달큰하게 구운 어니언 & 파프리카의 조화를 느껴보세요.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006885%5D_20261118084457001.jpg",
-          "category": "샌드위치",
-          "released": "2026-10-21",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006885",
-          "nutrition": {
-            "kcal": 474,
-            "sugar_g": 6,
-            "caffeine_mg": 0,
-            "protein_g": 16,
-            "fat_g": 26,
-            "sodium_mg": 847,
-            "carbs_g": 44
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006894",
-          "name": "산타 레드벨벳 치즈 케이크",
-          "en": "",
-          "desc": "산타를 닮은 레드벨벳 치즈 케이크로 깊은 맛의 레드벨벳 시트와 부드러운 크림치즈를 더한 진한 풍미의 치즈 케이크입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006894%5D_20261118081525753.jpg",
-          "category": "조각케이크",
-          "released": "2026-10-21",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006894",
-          "nutrition": {
-            "kcal": 640,
-            "sugar_g": 47,
-            "caffeine_mg": 0,
-            "protein_g": 4,
-            "fat_g": 48,
-            "sodium_mg": 440,
-            "carbs_g": 48
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006888",
-          "name": "스노우맨 마카롱",
-          "en": "",
-          "desc": "귀여운 눈사람 모양의 겨울 시즌 마카롱으로, 진한 초콜릿과 고소한 프랄린이 어우러져 달콤한 풍미를 즐길 수 있습니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006888%5D_20261118085900589.jpg",
-          "category": "마카롱",
-          "released": "2026-10-21",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006888",
-          "nutrition": {
-            "kcal": 172,
-            "sugar_g": 20,
-            "caffeine_mg": 0,
-            "protein_g": 3,
-            "fat_g": 8,
-            "sodium_mg": 15,
-            "carbs_g": 22
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006141",
-          "name": "오너먼트 볼 초콜릿(레드)",
-          "en": "",
-          "desc": "크리스마스 장식을 할 수 있는 오너먼트 볼 틴 케이스에 담은 초콜릿으로, 고소한 헤이즐넛 밀크 초콜릿과 상큼한 블루베리 초콜릿을 함께 즐길 수 있는 시즌 한정 제품입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006141%5D_20261104130514272.jpg",
-          "category": "초콜릿",
-          "released": "2026-11-13",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006141",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006949",
-          "name": "오너먼트 볼 초콜릿(화이트)",
-          "en": "",
-          "desc": "크리스마스 장식을 할 수 있는 오너먼트 볼 틴 케이스에 담은 초콜릿으로, 고소한 헤이즐넛 밀크 초콜릿과 상큼한 블루베리 초콜릿을 함께 즐길 수 있는 시즌 한정 제품입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006949%5D_20261104130723427.jpg",
-          "category": "초콜릿",
-          "released": "2026-11-13",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006949",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006896",
-          "name": "트리 말차 크런치 케이크",
-          "en": "",
-          "desc": "트리를 닮은 말차 케이크로 꾸덕하고 진한 풍미의 말차 가나슈 크림과 부드러운 말차 크림, 초콜릿 크런치가 층층이 레이어드 된 케이크입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006896%5D_20261118083625140.jpg",
-          "category": "조각케이크",
-          "released": "2026-10-21",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006896",
-          "nutrition": {
-            "kcal": 288,
-            "sugar_g": 23,
-            "caffeine_mg": 0,
-            "protein_g": 3,
-            "fat_g": 20,
-            "sodium_mg": 140,
-            "carbs_g": 24
-          },
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006948",
-          "name": "헬로키티 마카롱",
-          "en": "",
-          "desc": "헬로키티의 사랑스러운 얼굴을 그대로 담은 마카롱으로, 은은한 카라멜 풍미의 필링과 새콤달콤한 사과잼이 어우러진 매력적인 디저트입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006948%5D_20261104090354735.jpg",
-          "category": "마카롱",
-          "released": "2026-11-13",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006948",
-          "firstSeen": null
-        },
-        {
-          "key": "sb-9300000006907",
-          "name": "헬로키티 애플시나몬 쿠키 틴 세트",
-          "en": "",
-          "desc": "달콤한 애플잼이 들어간 은은한 시나몬향이 느껴지는 쿠키입니다. 하우스 모양 틴에 쿠키가 10개 들어있습니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006907%5D_20261104090230296.jpg",
-          "category": "쿠키",
-          "released": "2026-11-13",
-          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
-          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006907",
-          "firstSeen": null
-        },
-        {
           "key": "sb-9300000006892",
           "name": "누텔라 바게트 소금빵",
           "en": "",
           "desc": "고소한 버터 풍미의 소금빵에 진하고 달콤한 누텔라 스프레드를 더한 바게트 소금빵입니다.",
-          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/%5B9300000006892%5D_20261118084636904.jpg",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006892%5D_20261231084900502.jpg",
           "category": "패스츄리",
           "released": "2026-10-21",
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
@@ -683,7 +324,7 @@
           "key": "sb-9300000006998",
           "name": "잠봉 고다치즈 슬랩 샌드위치",
           "en": "",
-          "desc": "폭신하고 부드러운 치아바타 슬랩에 담백한 잠봉과 고소한 고다 치즈, 매콤 달콤한 특제 소스를 더해 감칠맛을 살린 샌드위치입니다.",
+          "desc": "폭신하고 부드러운 치아바타 슬랩에 담백한 잠봉과 고소한 고다 치즈, 매콤 달콤한 특제 소스를 더해 감칠맛을 살린 샌드위치입니다. ※ 슬랩이란 영어로 '두껍고 넓은 조각'을 뜻하며, 겉은 바삭하고 속은 부드러운 식감과 고소한 풍미가 특징인 빵입니다.",
           "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006998%5D_20261214105056467.jpg",
           "category": "샌드위치",
           "released": "2026-12-28",
@@ -695,7 +336,7 @@
           "key": "sb-9300000006997",
           "name": "치킨 & 토마토 올리브 슬랩 샌드위치",
           "en": "",
-          "desc": "올리브가 콕콕 박힌 치아바타 슬랩에 신선한 토마토와 루꼴라 페스토에 버무린 닭가슴살이 어우러진 다채로운 풍미의 샌드위치입니다.",
+          "desc": "올리브가 콕콕 박힌 치아바타 슬랩에 신선한 토마토와 루꼴라 페스토에 버무린 닭가슴살이 어우러진 다채로운 풍미의 샌드위치입니다. ※ 슬랩이란 영어로 '두껍고 넓은 조각'을 뜻하며, 겉은 바삭하고 속은 부드러운 식감과 고소한 풍미가 특징인 빵입니다.",
           "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006997%5D_20261217143827489.jpg",
           "category": "샌드위치",
           "released": "2026-12-28",
@@ -714,6 +355,114 @@
           "url": "https://www.starbucks.co.kr/menu/drink_list.do",
           "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000007032",
           "firstSeen": "2026-12-28"
+        },
+        {
+          "key": "sb-9300000006981",
+          "name": "럭키쉽 액막이 키체인",
+          "en": "",
+          "desc": "포근한 양 인형과 행운을 불러주는 복숭아나무 참이 달려 있는 럭키쉽 액막이 키체인입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006981%5D_20261214112429657.jpg",
+          "category": "기타",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006981",
+          "firstSeen": "2027-01-01"
+        },
+        {
+          "key": "sb-9300000006984",
+          "name": "숀더쉽 슬리브 스트랩",
+          "en": "",
+          "desc": "음료를 간편하게 휴대할 수 있어 이동 시 편리한 슬리브 스트랩입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006984%5D_20261215143737182.jpg",
+          "category": "기타",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006984",
+          "firstSeen": "2027-01-01"
+        },
+        {
+          "key": "sb-9300000006980",
+          "name": "숀더쉽 코스터",
+          "en": "",
+          "desc": "숀더쉽의 여유로운 포즈를 담은 코스터입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006980%5D_20261215142647357.jpg",
+          "category": "코스터",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006980",
+          "firstSeen": "2027-01-01"
+        },
+        {
+          "key": "sb-9300000006982",
+          "name": "숀더쉽 키체인",
+          "en": "",
+          "desc": "바리스타로 변신한 숀더쉽 키체인입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006982%5D_20261215142822944.jpg",
+          "category": "기타",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006982",
+          "firstSeen": "2027-01-01"
+        },
+        {
+          "key": "sb-9300000006992",
+          "name": "코리아 컬렉션 베어리스타 키체인_레드",
+          "en": "",
+          "desc": "한국의 전통 색상 중 뜨거운 열정의 의미를 담은 레드 베어리스타 키체인입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006992%5D_20261214123927709.jpg",
+          "category": "기타",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006992",
+          "firstSeen": "2027-01-01"
+        },
+        {
+          "key": "sb-9300000006990",
+          "name": "코리아 컬렉션 베어리스타 키체인_블랙",
+          "en": "",
+          "desc": "한국의 전통 색상 중 깊은 지혜의 의미를 담은 블랙 베어리스타 키체인입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006990%5D_20261214112714867.jpg",
+          "category": "기타",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006990",
+          "firstSeen": "2027-01-01"
+        },
+        {
+          "key": "sb-9300000006991",
+          "name": "코리아 컬렉션 베어리스타 키체인_블루",
+          "en": "",
+          "desc": "한국의 전통 색상 중 끊임없는 성장의 의미를 담은 블루 베어리스타 키체인입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006991%5D_20261214123552306.jpg",
+          "category": "기타",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006991",
+          "firstSeen": "2027-01-01"
+        },
+        {
+          "key": "sb-9300000006993",
+          "name": "코리아 컬렉션 베어리스타 키체인_옐로우",
+          "en": "",
+          "desc": "한국의 전통 색상 중 따뜻한 안정성의 의미를 담은 옐로우 베어리스타 키체인입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006993%5D_20261214124442035.jpg",
+          "category": "기타",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006993",
+          "firstSeen": "2027-01-01"
+        },
+        {
+          "key": "sb-9300000006994",
+          "name": "코리아 컬렉션 베어리스타 키체인_화이트",
+          "en": "",
+          "desc": "한국의 전통 색상 중 흔들림 없는 결단력의 의미를 담은 화이트 베어리스타 키체인입니다.",
+          "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2026/12/%5B9300000006994%5D_20261214125205504.jpg",
+          "category": "기타",
+          "released": "2027-01-01",
+          "url": "https://www.starbucks.co.kr/menu/drink_list.do",
+          "detailUrl": "https://www.starbucks.co.kr/menu/drink_view.do?product_cd=9300000006994",
+          "firstSeen": "2027-01-01"
         }
       ]
     },
@@ -724,8 +473,8 @@
       "mode": "official",
       "note": "공식 메뉴판에서 NEW 아이콘이 붙은 메뉴만 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-31T14:08:06.329Z",
-      "lastOk": "2026-12-31T14:08:06.329Z",
+      "checkedAt": "2026-12-31T21:15:25.507Z",
+      "lastOk": "2026-12-31T21:15:25.507Z",
       "items": [
         {
           "key": "ed-ICED 홀리데이 애플뱅쇼",
@@ -769,8 +518,8 @@
       "mode": "official",
       "note": "공식 사이트의 '신메뉴' 페이지 목록을 그대로 가져와요. 출시일은 공개되지 않아요.",
       "status": "ok",
-      "checkedAt": "2026-12-31T14:08:06.329Z",
-      "lastOk": "2026-12-31T14:08:06.329Z",
+      "checkedAt": "2026-12-31T21:15:25.507Z",
+      "lastOk": "2026-12-31T21:15:25.507Z",
       "items": [
         {
           "key": "pk-고소한 인절미과자",
@@ -979,8 +728,8 @@
       "mode": "estimated",
       "note": "공식 사이트에 신메뉴 표시가 없어요. 메뉴 이미지가 최근 60일 안에 올라온 메뉴를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "ok",
-      "checkedAt": "2026-12-31T14:08:06.329Z",
-      "lastOk": "2026-12-31T14:08:06.329Z",
+      "checkedAt": "2026-12-31T21:15:25.507Z",
+      "lastOk": "2026-12-31T21:15:25.507Z",
       "items": [
         {
           "key": "mg-딸기라떼",
@@ -1069,7 +818,7 @@
       "note": "공식 사이트에 신메뉴 표시와 등록일이 없어요. 메뉴마다 붙는 등록 번호가 큰(최근 등록된) 순서로 12개를 '신메뉴로 추정'해서 보여줘요. 실제와 다를 수 있어요.",
       "status": "error",
       "error": "컴포즈 메뉴 페이지를 하나도 읽지 못했어요",
-      "checkedAt": "2026-12-31T14:08:06.329Z",
+      "checkedAt": "2026-12-31T21:15:25.507Z",
       "lastOk": "2026-12-31T08:03:09.928Z",
       "items": [
         {
@@ -1328,7 +1077,7 @@
       "note": "공식 메뉴판의 'New' 배지가 붙은 메뉴만 가져와요. 굿즈(텀블러 등)는 뺐어요. 출시일은 공개되지 않아요.",
       "status": "error",
       "error": "HTTP 403 (https://mo.twosome.co.kr/mn/menuInfoListAjax.json)",
-      "checkedAt": "2026-12-31T14:08:06.329Z",
+      "checkedAt": "2026-12-31T21:15:25.507Z",
       "lastOk": "2026-12-31T08:03:09.928Z",
       "items": [
         {
@@ -1384,7 +1133,7 @@
       "mode": "unsupported",
       "note": "공식 메뉴판에 신메뉴 표시가 없어서 자동으로 구분할 수 없어요. 공식 사이트에서 직접 확인해 주세요.",
       "status": "unsupported",
-      "checkedAt": "2026-12-31T14:08:06.329Z",
+      "checkedAt": "2026-12-31T21:15:25.507Z",
       "items": []
     }
   ]
